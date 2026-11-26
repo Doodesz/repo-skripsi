@@ -104,16 +104,16 @@ $$\text{Shortfall} = \text{Metric}_{\text{Full}} - \text{Metric}_{\text{Sliced}}
 ### A. Validation Scheme B: 15-Fold Leave-One-Subject-Out (LOSO) Cross-Validation Shortfall
 *Measures true subject-independent generalization shortfall without inter-subject data leakage:*
 
-| Classifier Model | Full Modality LOSO Acc (155 feats) | Sliced Sensor LOSO Acc (62 feats) | LOSO Acc Shortfall ($\Delta$) | LOSO Retention Rate | Full LOSO Bal Acc | Sliced LOSO Bal Acc | Full LOSO Macro F1 | Sliced LOSO Macro F1 | Full C0 / C1 F1 | Sliced C0 / C1 F1 |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Random Forest (`max_depth=4`, Alkurdi)** | **74.43%** | **71.14%** | **+3.29%** | **95.57%** | 74.90% | **71.22%** | 0.7434 | **0.7093** | 0.7281 / 0.7587 | **0.6846 / 0.7339** |
-| **Random Forest (`max_depth=25`)** | 73.72% | **69.87%** | **+3.85%** | **94.77%** | 74.11% | **69.62%** | 0.7361 | **0.6951** | 0.7191 / 0.7532 | **0.6621 / 0.7281** |
-| **SVM Linear ($C=1.0$)** | 64.96% | **63.17%** | **+1.79%** | **97.25%** | 64.64% | **63.00%** | 0.6455 | **0.6285** | 0.6074 / 0.6836 | **0.5935 / 0.6634** |
-| **SVM Linear ($C=0.9$)** | 64.98% | **63.15%** | **+1.83%** | **97.18%** | 64.70% | **62.98%** | 0.6459 | **0.6282** | 0.6088 / 0.6830 | **0.5934 / 0.6631** |
-| **LDA** | 62.66% | **67.62%** | **-4.96% (Gain)** | **107.91%** | 62.70% | **67.94%** | 0.6244 | **0.6749** | 0.5952 / 0.6535 | **0.6549 / 0.6950** |
-| **XGBoost** | 74.14% | **66.37%** | **+7.77%** | **89.52%** | 74.24% | **66.18%** | 0.7394 | **0.6604** | 0.7168 / 0.7621 | **0.6265 / 0.6942** |
-| **SVM (RBF)** | 72.04% | **63.91%** | **+8.13%** | **88.71%** | 71.59% | **63.35%** | 0.7158 | **0.6334** | 0.6797 / 0.7519 | **0.5878 / 0.6790** |
-| **KNN ($k=5$)** | 67.64% | **58.32%** | **+9.32%** | **86.21%** | 68.53% | **57.26%** | 0.6763 | **0.5728** | 0.6703 / 0.6823 | **0.5062 / 0.6393** |
+| Classifier Model                           | Full Modality LOSO Acc (155 feats) | Sliced Sensor LOSO Acc (62 feats) | LOSO Acc Shortfall ($\Delta$) | LOSO Retention Rate | Full LOSO Bal Acc | Sliced LOSO Bal Acc | Full LOSO Macro F1 | Sliced LOSO Macro F1 | Full C0 / C1 F1 |  Sliced C0 / C1 F1  |
+| ------------------------------------------ | :--------------------------------: | :-------------------------------: | :---------------------------: | :-----------------: | :---------------: | :-----------------: | :----------------: | :------------------: | :-------------: | :-----------------: |
+| **Random Forest (`max_depth=4`, Alkurdi)** |             **74.43%**             |            **71.14%**             |          **+3.29%**           |     **95.57%**      |      74.90%       |     **71.22%**      |       0.7434       |      **0.7093**      | 0.7281 / 0.7587 | **0.6846 / 0.7339** |
+| **Random Forest (`max_depth=25`)**         |               73.72%               |            **69.87%**             |          **+3.85%**           |     **94.77%**      |      74.11%       |     **69.62%**      |       0.7361       |      **0.6951**      | 0.7191 / 0.7532 | **0.6621 / 0.7281** |
+| **SVM Linear ($C=1.0$)**                   |               64.96%               |            **63.17%**             |          **+1.79%**           |     **97.25%**      |      64.64%       |     **63.00%**      |       0.6455       |      **0.6285**      | 0.6074 / 0.6836 | **0.5935 / 0.6634** |
+| **SVM Linear ($C=0.9$)**                   |               64.98%               |            **63.15%**             |          **+1.83%**           |     **97.18%**      |      64.70%       |     **62.98%**      |       0.6459       |      **0.6282**      | 0.6088 / 0.6830 | **0.5934 / 0.6631** |
+| **LDA**                                    |               62.66%               |            **67.62%**             |       **-4.96% (Gain)**       |     **107.91%**     |      62.70%       |     **67.94%**      |       0.6244       |      **0.6749**      | 0.5952 / 0.6535 | **0.6549 / 0.6950** |
+| **XGBoost**                                |               74.14%               |            **66.37%**             |          **+7.77%**           |     **89.52%**      |      74.24%       |     **66.18%**      |       0.7394       |      **0.6604**      | 0.7168 / 0.7621 | **0.6265 / 0.6942** |
+| **SVM (RBF)**                              |               72.04%               |            **63.91%**             |          **+8.13%**           |     **88.71%**      |      71.59%       |     **63.35%**      |       0.7158       |      **0.6334**      | 0.6797 / 0.7519 | **0.5878 / 0.6790** |
+| **KNN ($k=5$)**                            |               67.64%               |            **58.32%**             |          **+9.32%**           |     **86.21%**      |      68.53%       |     **57.26%**      |       0.6763       |      **0.5728**      | 0.6703 / 0.6823 | **0.5062 / 0.6393** |
 
 ---
 
@@ -187,13 +187,13 @@ To quantify the exact marginal contribution of each sensor modality $M \in \{\te
 
 Evaluated across all **4,095 windows** on the full 155-feature standardized model artifacts:
 
-| Classifier Model | Rank 1 Modality | Rank 2 Modality | Rank 3 Modality | Rank 4 Modality | Rank 5 Modality | Rank 6 Modality | Rank 7 Modality |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Random Forest (`max_depth=25`)** | **EDA (62.13%)** | **ACC (20.27%)** | ECG (6.48%) | TEMP (5.91%) | EMG (2.82%) | BVP (1.35%) | RESP (1.03%) |
-| **SVM (RBF Kernel)** | **EDA (39.13%)** | **ACC (28.10%)** | ECG (11.63%) | TEMP (8.47%) | RESP (5.40%) | EMG (3.86%) | BVP (3.41%) |
-| **SVM Linear ($C=1.0$)** | **EDA (38.96%)** | **ACC (17.37%)** | EMG (12.64%) | TEMP (11.01%) | ECG (10.35%) | BVP (5.52%) | RESP (4.16%) |
-| **LDA** | **EDA (38.97%)** | **ACC (23.43%)** | ECG (14.09%) | EMG (8.16%) | TEMP (7.49%) | BVP (3.95%) | RESP (3.90%) |
-| **KNN ($k=5$)** | **ACC (62.33%)** | **EDA (28.25%)** | ECG (3.15%) | TEMP (2.56%) | EMG (1.57%) | RESP (1.29%) | BVP (0.85%) |
+| Classifier Model                   | Rank 1 Modality  | Rank 2 Modality  | Rank 3 Modality | Rank 4 Modality | Rank 5 Modality | Rank 6 Modality | Rank 7 Modality |
+| ---------------------------------- | :--------------: | :--------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| **Random Forest (`max_depth=25`)** | **EDA (62.13%)** | **ACC (20.27%)** |   ECG (6.48%)   |  TEMP (5.91%)   |   EMG (2.82%)   |   BVP (1.35%)   |  RESP (1.03%)   |
+| **SVM (RBF Kernel)**               | **EDA (39.13%)** | **ACC (28.10%)** |  ECG (11.63%)   |  TEMP (8.47%)   |  RESP (5.40%)   |   EMG (3.86%)   |   BVP (3.41%)   |
+| **SVM Linear ($C=1.0$)**           | **EDA (38.96%)** | **ACC (17.37%)** |  EMG (12.64%)   |  TEMP (11.01%)  |  ECG (10.35%)   |   BVP (5.52%)   |  RESP (4.16%)   |
+| **LDA**                            | **EDA (38.97%)** | **ACC (23.43%)** |  ECG (14.09%)   |   EMG (8.16%)   |  TEMP (7.49%)   |   BVP (3.95%)   |  RESP (3.90%)   |
+| **KNN ($k=5$)**                    | **ACC (62.33%)** | **EDA (28.25%)** |   ECG (3.15%)   |  TEMP (2.56%)   |   EMG (1.57%)   |  RESP (1.29%)   |   BVP (0.85%)   |
 
 #### Detailed Metric Breakdown per Architecture (6th Try):
 
@@ -324,16 +324,16 @@ Following the initial discovery that shrinking from 3 wrist sensors (ACC+EDA+TEM
 
 $$\text{Shortfall vs Full} = \text{Acc}_{\text{Full}} - \text{Acc}_{\text{Pair}} \quad\Big|\quad \text{Retention Rate} = \frac{\text{Acc}_{\text{Pair}}}{\text{Acc}_{\text{Full}}} \times 100\%$$
 
-| Classifier Model | Full Suite (155 feats) | Sliced Suite (62 feats: ACC+EDA+TEMP) | Pair A: EDA + ACC (56 feats) | Pair B: EDA + TEMP (20 feats) | Pair C: ACC + TEMP (48 feats) [NO EDA] | Winning Pair | Winning Pair vs. Full Shortfall | Winning Pair vs. Sliced Gain |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Random Forest (`max_depth=25`)** | 73.72% | 69.87% | **73.11%** | 69.50% | 60.88% | **Pair A (EDA+ACC)** | **+0.61%** (99.18% retention) | **+3.24% gain** |
-| **Random Forest (`max_depth=4`, Alkurdi)** | 74.43% | 71.14% | **72.33%** | 67.99% | 58.39% | **Pair A (EDA+ACC)** | **+2.10%** (97.18% retention) | **+1.19% gain** |
-| **LDA** | 62.66% | 67.62% | 70.70% | **71.18%** | 60.61% | **Pair B (EDA+TEMP)** | **-8.52% (Gain)** | **+3.56% gain** |
-| **XGBoost** | 74.14% | 66.37% | **68.69%** | 66.86% | 60.63% | **Pair A (EDA+ACC)** | **+5.45%** (92.65% retention) | **+2.32% gain** |
-| **SVM (RBF)** | 72.04% | 63.91% | 66.72% | **69.21%** | 57.09% | **Pair B (EDA+TEMP)** | **+2.83%** (96.07% retention) | **+5.30% gain** |
-| **SVM Linear ($C=1.0$)** | 64.96% | 63.17% | 65.47% | **68.55%** | 55.43% | **Pair B (EDA+TEMP)** | **-3.59% (Gain)** | **+5.38% gain** |
-| **SVM Linear ($C=0.9$)** | 64.98% | 63.15% | 65.45% | **68.60%** | 55.41% | **Pair B (EDA+TEMP)** | **-3.62% (Gain)** | **+5.45% gain** |
-| **KNN ($k=5$)** | 67.64% | 58.32% | 62.88% | **66.62%** | 54.73% | **Pair B (EDA+TEMP)** | **+1.02%** (98.49% retention) | **+8.30% gain** |
+| Classifier Model                           | Full Suite (155 feats) | Sliced Suite (62 feats: ACC+EDA+TEMP) | Pair A: EDA + ACC (56 feats) | Pair B: EDA + TEMP (20 feats) | Pair C: ACC + TEMP (48 feats) [NO EDA] |     Winning Pair      | Winning Pair vs. Full Shortfall | Winning Pair vs. Sliced Gain |
+| ------------------------------------------ | :--------------------: | :-----------------------------------: | :--------------------------: | :---------------------------: | :------------------------------------: | :-------------------: | :-----------------------------: | :--------------------------: |
+| **Random Forest (`max_depth=25`)**         |         73.72%         |                69.87%                 |          **73.11%**          |            69.50%             |                 60.88%                 | **Pair A (EDA+ACC)**  |  **+0.61%** (99.18% retention)  |       **+3.24% gain**        |
+| **Random Forest (`max_depth=4`, Alkurdi)** |         74.43%         |                71.14%                 |          **72.33%**          |            67.99%             |                 58.39%                 | **Pair A (EDA+ACC)**  |  **+2.10%** (97.18% retention)  |       **+1.19% gain**        |
+| **LDA**                                    |         62.66%         |                67.62%                 |            70.70%            |          **71.18%**           |                 60.61%                 | **Pair B (EDA+TEMP)** |        **-8.52% (Gain)**        |       **+3.56% gain**        |
+| **XGBoost**                                |         74.14%         |                66.37%                 |          **68.69%**          |            66.86%             |                 60.63%                 | **Pair A (EDA+ACC)**  |  **+5.45%** (92.65% retention)  |       **+2.32% gain**        |
+| **SVM (RBF)**                              |         72.04%         |                63.91%                 |            66.72%            |          **69.21%**           |                 57.09%                 | **Pair B (EDA+TEMP)** |  **+2.83%** (96.07% retention)  |       **+5.30% gain**        |
+| **SVM Linear ($C=1.0$)**                   |         64.96%         |                63.17%                 |            65.47%            |          **68.55%**           |                 55.43%                 | **Pair B (EDA+TEMP)** |        **-3.59% (Gain)**        |       **+5.38% gain**        |
+| **SVM Linear ($C=0.9$)**                   |         64.98%         |                63.15%                 |            65.45%            |          **68.60%**           |                 55.41%                 | **Pair B (EDA+TEMP)** |        **-3.62% (Gain)**        |       **+5.45% gain**        |
+| **KNN ($k=5$)**                            |         67.64%         |                58.32%                 |            62.88%            |          **66.62%**           |                 54.73%                 | **Pair B (EDA+TEMP)** |  **+1.02%** (98.49% retention)  |       **+8.30% gain**        |
 
 ---
 

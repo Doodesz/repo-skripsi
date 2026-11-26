@@ -335,43 +335,43 @@ Across the 4,095 fully contained 60-second windows (shifted by 6s across 15 subj
 ### C. 2-Class Benchmark Evaluation Results
 
 #### 1. Validation Scheme A (Naive Random Split 80/20 — Demonstrating Data Leakage)
-| Model | Accuracy | Balanced Acc | Macro F1 | Class 0 F1 | Class 1 F1 | Fit Time |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Random Forest (`max_depth=25`)** | **100.00%** | **100.00%** | **1.0000** | 1.0000 | 1.0000 | 2.46s |
-| **SVM (RBF)** | **100.00%** | **100.00%** | **1.0000** | 1.0000 | 1.0000 | 0.39s |
-| **XGBoost** | **99.76%** | **99.78%** | **0.9975** | 0.9973 | 0.9978 | 2.17s |
-| **KNN ($k=5$)** | **99.39%** | **99.45%** | **0.9938** | 0.9932 | 0.9945 | 0.28s |
-| **SVM Linear ($C=1.0$)** | **96.58%** | **96.51%** | **0.9654** | 0.9614 | 0.9693 | 0.39s |
-| **SVM Linear ($C=0.9$)** | **96.58%** | **96.51%** | **0.9654** | 0.9614 | 0.9693 | 0.30s |
-| **Random Forest (`max_depth=4`, Alkurdi)** | **96.21%** | **96.57%** | **0.9619** | 0.9590 | 0.9648 | 1.49s |
-| **LDA** | **93.77%** | **93.82%** | **0.9371** | 0.9308 | 0.9434 | 0.08s |
+| Model                                      |  Accuracy   | Balanced Acc |  Macro F1  | Class 0 F1 | Class 1 F1 | Fit Time |
+| :----------------------------------------- | :---------: | :----------: | :--------: | :--------: | :--------: | :------: |
+| **Random Forest (`max_depth=25`)**         | **100.00%** | **100.00%**  | **1.0000** |   1.0000   |   1.0000   |  2.46s   |
+| **SVM (RBF)**                              | **100.00%** | **100.00%**  | **1.0000** |   1.0000   |   1.0000   |  0.39s   |
+| **XGBoost**                                | **99.76%**  |  **99.78%**  | **0.9975** |   0.9973   |   0.9978   |  2.17s   |
+| **KNN ($k=5$)**                            | **99.39%**  |  **99.45%**  | **0.9938** |   0.9932   |   0.9945   |  0.28s   |
+| **SVM Linear ($C=1.0$)**                   | **96.58%**  |  **96.51%**  | **0.9654** |   0.9614   |   0.9693   |  0.39s   |
+| **SVM Linear ($C=0.9$)**                   | **96.58%**  |  **96.51%**  | **0.9654** |   0.9614   |   0.9693   |  0.30s   |
+| **Random Forest (`max_depth=4`, Alkurdi)** | **96.21%**  |  **96.57%**  | **0.9619** |   0.9590   |   0.9648   |  1.49s   |
+| **LDA**                                    | **93.77%**  |  **93.82%**  | **0.9371** |   0.9308   |   0.9434   |  0.08s   |
 
 #### 2. Validation Scheme B (15-Fold Leave-One-Subject-Out CV — Subject-Independent Generalization)
-| Model | Pooled Acc | Balanced Acc | Macro F1 | Class 0 F1 (No Anx) | Class 1 F1 (Anx Inc) | Macro-Subj Acc |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Random Forest (`max_depth=4`, Alkurdi)** | **74.43%** | **74.90%** | **0.7434** | **0.7281** | **0.7587** | **74.40%** |
-| **XGBoost** | **74.14%** | **74.24%** | **0.7394** | **0.7168** | **0.7621** | **74.19%** |
-| **Random Forest (`max_depth=25`)** | **73.72%** | **74.11%** | **0.7361** | **0.7191** | **0.7532** | **73.71%** |
-| **SVM (RBF)** | **72.04%** | **71.59%** | **0.7158** | **0.6797** | **0.7519** | **71.91%** |
-| **KNN ($k=5$)** | **67.64%** | **68.53%** | **0.6763** | **0.6703** | **0.6823** | **67.43%** |
-| **SVM Linear ($C=0.9$)** | **64.98%** | **64.70%** | **0.6459** | **0.6088** | **0.6830** | **64.81%** |
-| **SVM Linear ($C=1.0$)** | **64.96%** | **64.64%** | **0.6455** | **0.6074** | **0.6836** | **64.79%** |
-| **LDA** | **62.66%** | **62.70%** | **0.6244** | **0.5952** | **0.6535** | **62.58%** |
+| Model                                      | Pooled Acc | Balanced Acc |  Macro F1  | Class 0 F1 (No Anx) | Class 1 F1 (Anx Inc) | Macro-Subj Acc |
+| :----------------------------------------- | :--------: | :----------: | :--------: | :-----------------: | :------------------: | :------------: |
+| **Random Forest (`max_depth=4`, Alkurdi)** | **74.43%** |  **74.90%**  | **0.7434** |     **0.7281**      |      **0.7587**      |   **74.40%**   |
+| **XGBoost**                                | **74.14%** |  **74.24%**  | **0.7394** |     **0.7168**      |      **0.7621**      |   **74.19%**   |
+| **Random Forest (`max_depth=25`)**         | **73.72%** |  **74.11%**  | **0.7361** |     **0.7191**      |      **0.7532**      |   **73.71%**   |
+| **SVM (RBF)**                              | **72.04%** |  **71.59%**  | **0.7158** |     **0.6797**      |      **0.7519**      |   **71.91%**   |
+| **KNN ($k=5$)**                            | **67.64%** |  **68.53%**  | **0.6763** |     **0.6703**      |      **0.6823**      |   **67.43%**   |
+| **SVM Linear ($C=0.9$)**                   | **64.98%** |  **64.70%**  | **0.6459** |     **0.6088**      |      **0.6830**      |   **64.81%**   |
+| **SVM Linear ($C=1.0$)**                   | **64.96%** |  **64.64%**  | **0.6455** |     **0.6074**      |      **0.6836**      |   **64.79%**   |
+| **LDA**                                    | **62.66%** |  **62.70%**  | **0.6244** |     **0.5952**      |      **0.6535**      |   **62.58%**   |
 
 ---
 
 ### D. Direct Side-by-Side Comparison: 2-Class vs. 3-Class Formulation
 
-| Dimension / Metric | 3-Class Setup (`3class/`) | 2-Class Setup (`2class/`) | Comparative Takeaway |
-| :--- | :---: | :---: | :--- |
-| **Class Definitions** | Class 0: $\Delta_{\text{sum}} < -1$<br>Class 1: $-1 \le \Delta_{\text{sum}} \le 1$<br>Class 2: $\Delta_{\text{sum}} > 1$ | Class 0: $\Delta_{\text{sum}} \le 0$<br>Class 1: $\Delta_{\text{sum}} > 0$ | 2-class eliminates the ambiguous intermediate buffer zone. |
-| **Cohort Distribution** | 27.1% / 25.1% / 47.8% | **43.6% / 56.4%** | 2-class achieves a near-optimal balance without synthetic balancing. |
-| **Zero-Inflation Status** | Resolved (15/15 have Class 2) | **Resolved (15/15 have Class 1)** | Both setups eliminate historical zero-inflation completely. |
-| **Scheme A Peak Accuracy** | 100.00% (RF depth 25) | 100.00% (RF depth 25, SVM RBF) | Confirms heavy temporal data leakage in random window splitting. |
-| **LOSO Peak Accuracy** | **57.24%** (XGBoost) | **74.43%** (Random Forest depth 4) | **+17.19% gain** in raw accuracy due to binary decision boundary. |
-| **LOSO Peak Balanced Acc** | **55.93%** (XGBoost) | **74.90%** (Random Forest depth 4) | **+18.97% gain** in cross-subject balanced classification. |
-| **LOSO Peak Macro F1** | **0.5593** (XGBoost) | **0.7434** (Random Forest depth 4) | **+0.1841 gain** in macro F1 across classes. |
-| **Class Sensitivity Balance** | C0 F1: ~0.55, C1 F1: ~0.32, C2 F1: ~0.80 | **C0 F1: 0.7281, C1 F1: 0.7587** | 2-class achieves balanced sensitivity across both affective states. |
+| Dimension / Metric            |                                                3-Class Setup (`3class/`)                                                 |                         2-Class Setup (`2class/`)                          | Comparative Takeaway                                                 |
+| :---------------------------- | :----------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------: | :------------------------------------------------------------------- |
+| **Class Definitions**         | Class 0: $\Delta_{\text{sum}} < -1$<br>Class 1: $-1 \le \Delta_{\text{sum}} \le 1$<br>Class 2: $\Delta_{\text{sum}} > 1$ | Class 0: $\Delta_{\text{sum}} \le 0$<br>Class 1: $\Delta_{\text{sum}} > 0$ | 2-class eliminates the ambiguous intermediate buffer zone.           |
+| **Cohort Distribution**       |                                                  27.1% / 25.1% / 47.8%                                                   |                             **43.6% / 56.4%**                              | 2-class achieves a near-optimal balance without synthetic balancing. |
+| **Zero-Inflation Status**     |                                              Resolved (15/15 have Class 2)                                               |                     **Resolved (15/15 have Class 1)**                      | Both setups eliminate historical zero-inflation completely.          |
+| **Scheme A Peak Accuracy**    |                                                  100.00% (RF depth 25)                                                   |                       100.00% (RF depth 25, SVM RBF)                       | Confirms heavy temporal data leakage in random window splitting.     |
+| **LOSO Peak Accuracy**        |                                                   **57.24%** (XGBoost)                                                   |                     **74.43%** (Random Forest depth 4)                     | **+17.19% gain** in raw accuracy due to binary decision boundary.    |
+| **LOSO Peak Balanced Acc**    |                                                   **55.93%** (XGBoost)                                                   |                     **74.90%** (Random Forest depth 4)                     | **+18.97% gain** in cross-subject balanced classification.           |
+| **LOSO Peak Macro F1**        |                                                   **0.5593** (XGBoost)                                                   |                     **0.7434** (Random Forest depth 4)                     | **+0.1841 gain** in macro F1 across classes.                         |
+| **Class Sensitivity Balance** |                                         C0 F1: ~0.55, C1 F1: ~0.32, C2 F1: ~0.80                                         |                      **C0 F1: 0.7281, C1 F1: 0.7587**                      | 2-class achieves balanced sensitivity across both affective states.  |
 
 ### E. Methodological Implications
 1. **The Inter-Subject Ambiguity of the Neutral Zone:**
