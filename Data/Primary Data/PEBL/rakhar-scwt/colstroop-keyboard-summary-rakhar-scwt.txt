@@ -1,0 +1,31 @@
+------------------------------------------
+PEBL Numerical Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller
+PEBL Version 2.4
+------------------------------------------
+Subject code: rakhar-scwt
+Time:         Thu Nov 26 16:34:24 2026
+Response condition: keyboard
+------------------------------------------
+Total Errors:           9
+Incongruency Errors:    2
+Random Errors:          7
+Too Slow Errors:        0
+--------------------------------
+
+
+ [C]ongruent, [I]ncongruent, [N]eutral
+       Response time
+ Cond    Mean    N
+--------------------------------
+   C      836.625       56
+   I      1038.96       56
+   N      835.929       56
+       Accuracy
+ Cond    Mean    N
+--------------------------------
+   C      0.892857       56
+   I      0.964286       56
+   N      0.982143       56
+--------------------------------

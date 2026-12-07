@@ -1,0 +1,21 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+rakhar-stai-post,1,1795685683476,q1,q1,Saya merasa kalem (calm),3,5744
+rakhar-stai-post,2,1795685689221,q4,q4,Saya merasa aman (secure),4,3741
+rakhar-stai-post,3,1795685692962,q5,q5,Saya tegang (tense),2,4800
+rakhar-stai-post,4,1795685697762,q6,q6,Saya merasa terkekang (strained),1,4772
+rakhar-stai-post,5,1795685702534,q7,q7,Saya sedang merasa tenang/santai (at ease),3,3698
+rakhar-stai-post,6,1795685706232,q8,q8,Saya merasa kesal/kecewa (upset),1,2484
+rakhar-stai-post,7,1795685708716,q9,q9,Saya sedang cemas terhadap ketidakberuntungan yang dapat terjadi,1,3323
+rakhar-stai-post,8,1795685712040,q10,q10,Saya merasa puas (satisfied),3,2768
+rakhar-stai-post,9,1795685714808,q11,q11,Saya merasa takut (frightened),1,5803
+rakhar-stai-post,10,1795685720611,q12,q12,Saya merasa nyaman (comfortable),3,4473
+rakhar-stai-post,11,1795685725084,q13,q13,Saya merasa percaya diri (self-confident),3,3277
+rakhar-stai-post,12,1795685728361,q14,q14,Saya merasa gugup (nervous),1,6381
+rakhar-stai-post,13,1795685734743,q15,q15,Saya gelisah/gemetar (jittery),2,4291
+rakhar-stai-post,14,1795685739035,q16,q16,Saya merasa bimbang (indecisive),3,4460
+rakhar-stai-post,15,1795685743495,q17,q17,Saya merasa rileks (relaxed),4,2313
+rakhar-stai-post,16,1795685745809,q18,q18,Saya merasa terpenuhi (content),4,2109
+rakhar-stai-post,17,1795685747919,q19,q19,Saya cemas (worried),1,4250
+rakhar-stai-post,18,1795685752169,q20,q20,Saya merasa bingung (confused),1,2427
+rakhar-stai-post,19,1795685754596,q21,q21,Saya merasa stabil/tenang/seimbang (steady),3,2726
+rakhar-stai-post,20,1795685757322,q22,q22,Saya merasa menyenangkan (pleasant),3,1711

@@ -1,0 +1,8 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+FP_c360cbc2-survey,1,1795664733825,q5,q5,Nama,Rizqy J,1525972
+FP_c360cbc2-survey,2,1795664738660,q7,q7,Umur,22,2789
+FP_c360cbc2-survey,3,1795664741450,q9,q9,Kelamin,1,1429
+FP_c360cbc2-survey,4,1795664742879,q1,q1,Apakah Anda penderita buta warna?,2,2096
+FP_c360cbc2-survey,5,1795664744976,q2,q2,Apakah Anda pernah didiagnosa gangguan Aritmia Kardiovaskular?,2,4393
+FP_c360cbc2-survey,6,1795664749369,q3,q3,"Apakah Anda mengonsumsi kafein, nikotin, atau minuman berenergi lainnya 3 jam terakhir?",2,2149
+FP_c360cbc2-survey,7,1795664751518,q4,q4,Apakah Anda setuju data biosinyal Anda (yang akan diambil pada studi ini) dijadikan publik sebagai kontribusi untuk studi kedepannya? (Opsional),1,3700

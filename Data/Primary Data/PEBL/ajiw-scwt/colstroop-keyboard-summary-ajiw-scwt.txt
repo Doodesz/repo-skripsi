@@ -1,0 +1,31 @@
+------------------------------------------
+PEBL Numerical Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller
+PEBL Version 2.4
+------------------------------------------
+Subject code: ajiw-scwt
+Time:         Thu Nov 26 17:00:47 2026
+Response condition: keyboard
+------------------------------------------
+Total Errors:           3
+Incongruency Errors:    0
+Random Errors:          3
+Too Slow Errors:        0
+--------------------------------
+
+
+ [C]ongruent, [I]ncongruent, [N]eutral
+       Response time
+ Cond    Mean    N
+--------------------------------
+   C      726.036       56
+   I      784.875       56
+   N      788.268       56
+       Accuracy
+ Cond    Mean    N
+--------------------------------
+   C      0.964286       56
+   I      1       56
+   N      0.982143       56
+--------------------------------

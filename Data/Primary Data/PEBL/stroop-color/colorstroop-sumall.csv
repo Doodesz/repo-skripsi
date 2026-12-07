@@ -1,0 +1,7 @@
+sub,timestamp,response,duration,errors,congruence_errors,random_errors,too_slows,RTC,RTI,RTN,AccC,AccI,AccN
+FP_c360cbc2-scwt,Thu Nov 26 11:25:02 2026,keyboard,608698,7,2,5,0,883,998.661,890.518,0.964286,0.928571,0.982143
+adwama-scwt,Thu Nov 26 15:42:23 2026,keyboard,676939,7,2,5,0,713.536,739.679,706.964,0.982143,0.946429,0.946429
+adwa-scwt,Thu Nov 26 16:08:21 2026,keyboard,549278,3,0,3,0,546.071,643.5,554.911,0.982143,0.982143,0.982143
+rakhar-scwt,Thu Nov 26 16:34:24 2026,keyboard,609891,9,2,7,0,836.625,1038.96,835.929,0.892857,0.964286,0.982143
+ajiw-scwt,Thu Nov 26 17:00:47 2026,keyboard,598658,3,0,3,0,726.036,784.875,788.268,0.964286,1,0.982143
+lisbet-scwt,Thu Nov 26 17:56:34 2026,keyboard,684671,1,0,0,1,908.286,1145.88,890,0.982143,1,1

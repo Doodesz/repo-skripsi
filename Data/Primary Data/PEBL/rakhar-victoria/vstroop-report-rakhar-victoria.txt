@@ -1,0 +1,22 @@
+------------------------------------------
+PEBL Victoria-Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller & Arthur Kümmer
+PEBL Version 2.4
+------------------------------------------
+Response Order:[blue, green, yellow, red]
+Subject code: rakhar-victoria
+Time:         Thu Nov 26 16:24:02 2026
+------------------------------------------
+
+
+
+(Round 1)   Time taken     Responses  Correct Errors  Intrusions
+--------------------------------------------------------------
+Part D:            40.02          24  24  0  0
+Part W:            38.14          24  24  0  0
+Part C:            52.9           25  24  1  1
+Efficiency(C/D):   1.32192        1.04167   1  inf
+Efficiency(C/W):   1.38716        1.04167   1  inf
+
+------------------------------------------

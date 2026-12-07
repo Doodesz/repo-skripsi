@@ -1,0 +1,21 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+FP_c360cbc2-stai-pre,1,1795664769457,q1,q1,Saya merasa kalem (calm),3,1490345
+FP_c360cbc2-stai-pre,2,1795664770308,q4,q4,Saya merasa aman (secure),3,3211
+FP_c360cbc2-stai-pre,3,1795664773520,q5,q5,Saya tegang (tense),2,2885
+FP_c360cbc2-stai-pre,4,1795664776405,q6,q6,Saya merasa terkekang (strained),1,4030
+FP_c360cbc2-stai-pre,5,1795664780436,q7,q7,Saya sedang merasa tenang/santai (at ease),3,3314
+FP_c360cbc2-stai-pre,6,1795664783750,q8,q8,Saya merasa kesal/kecewa (upset),1,5130
+FP_c360cbc2-stai-pre,7,1795664788880,q9,q9,Saya sedang cemas terhadap ketidakberuntungan yang dapat terjadi,3,5036
+FP_c360cbc2-stai-pre,8,1795664793916,q10,q10,Saya merasa puas (satisfied),2,9379
+FP_c360cbc2-stai-pre,9,1795664807616,q11,q11,Saya merasa takut (frightened),2,897
+FP_c360cbc2-stai-pre,10,1795664808514,q12,q12,Saya merasa nyaman (comfortable),3,10132
+FP_c360cbc2-stai-pre,11,1795664818647,q13,q13,Saya merasa percaya diri (self-confident),3,2571
+FP_c360cbc2-stai-pre,12,1795664821218,q14,q14,Saya merasa gugup (nervous),3,2268
+FP_c360cbc2-stai-pre,13,1795664823486,q15,q15,Saya gelisah/gemetar (jittery),1,3080
+FP_c360cbc2-stai-pre,14,1795664826566,q16,q16,Saya merasa bimbang (indecisive),1,2548
+FP_c360cbc2-stai-pre,15,1795664829114,q17,q17,Saya merasa rileks (relaxed),3,1883
+FP_c360cbc2-stai-pre,16,1795664830997,q18,q18,Saya merasa terpenuhi (content),3,8846
+FP_c360cbc2-stai-pre,17,1795664839844,q19,q19,Saya cemas (worried),2,7992
+FP_c360cbc2-stai-pre,18,1795664847837,q20,q20,Saya merasa bingung (confused),1,2402
+FP_c360cbc2-stai-pre,19,1795664850239,q21,q21,Saya merasa stabil/tenang/seimbang (steady),4,15216
+FP_c360cbc2-stai-pre,20,1795664865456,q22,q22,Saya merasa menyenangkan (pleasant),2,6231

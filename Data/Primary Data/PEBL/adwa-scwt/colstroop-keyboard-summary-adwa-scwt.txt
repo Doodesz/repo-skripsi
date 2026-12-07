@@ -1,0 +1,31 @@
+------------------------------------------
+PEBL Numerical Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller
+PEBL Version 2.4
+------------------------------------------
+Subject code: adwa-scwt
+Time:         Thu Nov 26 16:08:21 2026
+Response condition: keyboard
+------------------------------------------
+Total Errors:           3
+Incongruency Errors:    0
+Random Errors:          3
+Too Slow Errors:        0
+--------------------------------
+
+
+ [C]ongruent, [I]ncongruent, [N]eutral
+       Response time
+ Cond    Mean    N
+--------------------------------
+   C      546.071       56
+   I      643.5       56
+   N      554.911       56
+       Accuracy
+ Cond    Mean    N
+--------------------------------
+   C      0.982143       56
+   I      0.982143       56
+   N      0.982143       56
+--------------------------------

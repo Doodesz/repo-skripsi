@@ -1,0 +1,8 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+rakhar-survey,1,1795684467135,q5,q5,Nama,Rakha,13798
+rakhar-survey,2,1795684480933,q7,q7,Umur,21,7478
+rakhar-survey,3,1795684493638,q9,q9,Kelamin,1,1586
+rakhar-survey,4,1795684495225,q1,q1,Apakah Anda penderita buta warna?,2,5560
+rakhar-survey,5,1795684500785,q2,q2,Apakah Anda pernah didiagnosa gangguan Aritmia Kardiovaskular?,2,13605
+rakhar-survey,6,1795684514390,q3,q3,"Apakah Anda mengonsumsi kafein, nikotin, atau minuman berenergi lainnya 3 jam terakhir?",2,6207
+rakhar-survey,7,1795684520598,q4,q4,Apakah Anda setuju data biosinyal Anda (yang akan diambil pada studi ini) dijadikan publik sebagai kontribusi untuk studi kedepannya? (Opsional),1,5899

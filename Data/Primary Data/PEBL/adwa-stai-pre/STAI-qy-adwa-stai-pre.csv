@@ -1,0 +1,21 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+adwa-stai-pre,1,1795683271705,q1,q1,Saya merasa kalem (calm),3,19828
+adwa-stai-pre,2,1795683291534,q4,q4,Saya merasa aman (secure),3,3730
+adwa-stai-pre,3,1795683295264,q5,q5,Saya tegang (tense),2,5390
+adwa-stai-pre,4,1795683300654,q6,q6,Saya merasa terkekang (strained),2,6822
+adwa-stai-pre,5,1795683307477,q7,q7,Saya sedang merasa tenang/santai (at ease),3,4407
+adwa-stai-pre,6,1795683311884,q8,q8,Saya merasa kesal/kecewa (upset),2,6913
+adwa-stai-pre,7,1795683318797,q9,q9,Saya sedang cemas terhadap ketidakberuntungan yang dapat terjadi,3,19862
+adwa-stai-pre,8,1795683338659,q10,q10,Saya merasa puas (satisfied),3,4526
+adwa-stai-pre,9,1795683343185,q11,q11,Saya merasa takut (frightened),3,3857
+adwa-stai-pre,10,1795683347043,q12,q12,Saya merasa nyaman (comfortable),3,2723
+adwa-stai-pre,11,1795683349767,q13,q13,Saya merasa percaya diri (self-confident),3,7189
+adwa-stai-pre,12,1795683356956,q14,q14,Saya merasa gugup (nervous),2,4606
+adwa-stai-pre,13,1795683361562,q15,q15,Saya gelisah/gemetar (jittery),1,4537
+adwa-stai-pre,14,1795683366099,q16,q16,Saya merasa bimbang (indecisive),3,2444
+adwa-stai-pre,15,1795683368544,q17,q17,Saya merasa rileks (relaxed),3,2661
+adwa-stai-pre,16,1795683371205,q18,q18,Saya merasa terpenuhi (content),3,9107
+adwa-stai-pre,17,1795683380312,q19,q19,Saya cemas (worried),2,5136
+adwa-stai-pre,18,1795683385448,q20,q20,Saya merasa bingung (confused),2,2633
+adwa-stai-pre,19,1795683388081,q21,q21,Saya merasa stabil/tenang/seimbang (steady),3,3169
+adwa-stai-pre,20,1795683391250,q22,q22,Saya merasa menyenangkan (pleasant),3,6372

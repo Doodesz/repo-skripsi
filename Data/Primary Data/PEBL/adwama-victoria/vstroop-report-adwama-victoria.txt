@@ -1,0 +1,22 @@
+------------------------------------------
+PEBL Victoria-Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller & Arthur Kümmer
+PEBL Version 2.4
+------------------------------------------
+Response Order:[yellow, red, blue, green]
+Subject code: adwama-victoria
+Time:         Thu Nov 26 15:30:33 2026
+------------------------------------------
+
+
+
+(Round 1)   Time taken     Responses  Correct Errors  Intrusions
+--------------------------------------------------------------
+Part D:            30.11          24  24  0  0
+Part W:            35.66          24  24  0  0
+Part C:            42.22          24  24  0  0
+Efficiency(C/D):   1.40215        1   1  -nan
+Efficiency(C/W):   1.18398        1   1  -nan
+
+------------------------------------------

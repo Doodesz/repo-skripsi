@@ -1,0 +1,21 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+lisbet-stai-pre,1,1795689162501,q1,q1,Saya merasa kalem (calm),3,18334
+lisbet-stai-pre,2,1795689180835,q4,q4,Saya merasa aman (secure),3,5877
+lisbet-stai-pre,3,1795689186712,q5,q5,Saya tegang (tense),2,2450
+lisbet-stai-pre,4,1795689189162,q6,q6,Saya merasa terkekang (strained),2,5669
+lisbet-stai-pre,5,1795689194832,q7,q7,Saya sedang merasa tenang/santai (at ease),3,3858
+lisbet-stai-pre,6,1795689198691,q8,q8,Saya merasa kesal/kecewa (upset),1,2748
+lisbet-stai-pre,7,1795689201439,q9,q9,Saya sedang cemas terhadap ketidakberuntungan yang dapat terjadi,4,3736
+lisbet-stai-pre,8,1795689205175,q10,q10,Saya merasa puas (satisfied),3,3500
+lisbet-stai-pre,9,1795689208675,q11,q11,Saya merasa takut (frightened),1,2526
+lisbet-stai-pre,10,1795689211202,q12,q12,Saya merasa nyaman (comfortable),3,2800
+lisbet-stai-pre,11,1795689214003,q13,q13,Saya merasa percaya diri (self-confident),3,3007
+lisbet-stai-pre,12,1795689217011,q14,q14,Saya merasa gugup (nervous),2,4886
+lisbet-stai-pre,13,1795689221898,q15,q15,Saya gelisah/gemetar (jittery),1,1697
+lisbet-stai-pre,14,1795689223596,q16,q16,Saya merasa bimbang (indecisive),2,3194
+lisbet-stai-pre,15,1795689226790,q17,q17,Saya merasa rileks (relaxed),3,3464
+lisbet-stai-pre,16,1795689230255,q18,q18,Saya merasa terpenuhi (content),3,3769
+lisbet-stai-pre,17,1795689234025,q19,q19,Saya cemas (worried),3,8253
+lisbet-stai-pre,18,1795689242279,q20,q20,Saya merasa bingung (confused),3,2522
+lisbet-stai-pre,19,1795689244801,q21,q21,Saya merasa stabil/tenang/seimbang (steady),3,5286
+lisbet-stai-pre,20,1795689250087,q22,q22,Saya merasa menyenangkan (pleasant),3,3094
