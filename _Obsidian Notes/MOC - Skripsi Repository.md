@@ -46,6 +46,10 @@ Catatan kronologis perjalanan riset yang merekam temuan empiris, identifikasi an
 - [[2026-11-17 Research Note]] — *Rektifikasi Sampling Rate Spectral Peak Frequency & Pipeline Logging Wear OS:* Penemuan dan perbaikan parameter hardcoded `fs=8` pada `get_peak_freq`, re-ekstraksi 19 fitur spektral berfrekuensi fisik Hertz, dan perancangan awal aplikasi pencatat multi-sensor Wear OS Galaxy Watch dengan buffering RAM dan ekstraksi ADB.
 - [[2026-11-19 Research Note]] — *Mitigasi Sengit Hardware Contention BioActive, TDM Cycling, & Protokol Klinis 3-Fase Wear OS:* Resolusi tuntas interferensi silikon BioActive sensor pada Galaxy Watch (EDA flatlining $1000\,\mu\text{S}$ dan shutdown LED) melalui arsitektur *Time-Division Multiplexing* (EDA 13s $\to$ ECG 13s $\to$ PPG 13s), sinkronisasi Warmup Lock, desain UI Compose 4-layar untuk uji klinis kecemasan (Baseline, Kondisi, Post, Selesai), dan validasi empiris 16.423 baris data dengan retensi 100% sinyal valid EDA, ECG 500 Hz, dan akselerometer kontinu.
 - [[2026-11-23 Research Note]] — *Protokol Eksperimen SCWT, PEBL Computerized Battery, & Victoria Stroop Variant:* Analisis kritis keterbatasan metodologi manual paper-based Stroop (1935), adopsi framework eksperimen terkomputerisasi PEBL (`stroop-color`) dengan logging milisekon bebas artefak bicara, evaluasi nilai kontribusi Victoria Stroop Task (`stroop-vic`) 3-kondisi, serta perumusan roadmap langkah konkret sinkronisasi akuisisi data fisiologis smartwatch.
+- [[2026-12-09 Research Note]] — *Primary Data Signal Preview & Frequency Syncing:* preview sinyal peserta primer dan pembahasan alur preprocessing serta penyelarasan laju sampling dengan WESAD.
+- [[2026-12-10 Research Note]] — *FIR Rate Adaptation & Primary ACC Gaps:* parameter FIR berbasis sampling rate, audit gap timestamp ACC primer, dan perbedaan windowing/rate antara pipeline.
+- [[2026-12-11 Research Note]] — *Primary STAI Evaluation Findings:* evaluasi STAI-6/STAI-20 pada data primer, audit kelengkapan fitur, dan interpretasi hasil yang masih bersifat diagnostik.
+- [[2026-12-11 Primary Data STAI Evaluation Outputs]] — tabel rinci skor kuesioner, audit fase/window, metrik, dan prediksi evaluasi primer.
 
 ---
 
@@ -86,8 +90,8 @@ Dokumentasi teknis kode sumber dan artefak model tersimpan:
 - [[Script 6th Try Pipeline (Alkurdi Alignment)]] — Dokumentasi komprehensif implementasi pipeline termutakhir (`Scripts/6th try/`): sinkronisasi outer-join nanosekon Alkurdi, rektifikasi STAI-6, 155 fitur prediktif, komparasi Scheme A vs Scheme B (LOSO), serta validasi kritis terhadap repositori upstream `_forked`.
 - [[Forked Repository Overview]] — Ikhtisar repositori referensi upstream disertasi `anxietyFB` (Alkurdi et al.).
 - [[Modul Library fb_code]] — Dokumentasi modul pustaka Python pada `_forked/fb_code/` (`feature_extraction.py`, `utils.py`, `ecg.py`, `respiration.py`).
-- [[Data Artefacts Overview]] — Dokumentasi struktur penyimpanan data mentah, data bersih, dan dataset fitur teranotasi (`Data/5th try/`, `Data/6th try/`, `Data/Analysis/`, dan `_forked/data/`).
-- [[Machine Learning Models & Evaluation]] — Analisis performa model ML (Random Forest, XGBoost, SVM, KNN, LDA), pembahasan kritis kebocoran data (*data leakage*), dan analisis inferensi subjek baru via LOSO.
+- [[Data Artefacts Overview]] — Dokumentasi struktur penyimpanan data mentah dan hasil olahan WESAD maupun data primer, termasuk fitur, inferensi/evaluasi, dan dataset full/sliced 2-class.
+- [[Machine Learning Models & Evaluation]] — Analisis performa model ML (Random Forest, XGBoost, SVM, KNN, LDA), pembahasan kritis kebocoran data (*data leakage*), LOSO WESAD, dan batas interpretasi transfer ke data primer.
 
 ---
 

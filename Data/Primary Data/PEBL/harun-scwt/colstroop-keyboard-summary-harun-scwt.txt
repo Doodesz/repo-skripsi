@@ -1,0 +1,31 @@
+------------------------------------------
+PEBL Numerical Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller
+PEBL Version 2.4
+------------------------------------------
+Subject code: harun-scwt
+Time:         Tue Dec  8 15:35:43 2026
+Response condition: keyboard
+------------------------------------------
+Total Errors:           5
+Incongruency Errors:    0
+Random Errors:          5
+Too Slow Errors:        0
+--------------------------------
+
+
+ [C]ongruent, [I]ncongruent, [N]eutral
+       Response time
+ Cond    Mean    N
+--------------------------------
+   C      684.321       56
+   I      710.893       56
+   N      683.554       56
+       Accuracy
+ Cond    Mean    N
+--------------------------------
+   C      0.928571       56
+   I      1       56
+   N      0.982143       56
+--------------------------------

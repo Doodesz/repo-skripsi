@@ -1,0 +1,8 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+harun-survey,1,1796717887653,q5,q5,Nama,Muhammad Fadhil Haroon Diputra,27704
+harun-survey,2,1796717915357,q7,q7,Umur,20,8577
+harun-survey,3,1796717923935,q9,q9,Kelamin,1,1818
+harun-survey,4,1796717925753,q1,q1,Apakah Anda penderita buta warna?,2,2955
+harun-survey,5,1796717928708,q2,q2,Apakah Anda pernah didiagnosa gangguan Aritmia Kardiovaskular?,2,20825
+harun-survey,6,1796717949533,q3,q3,"Apakah Anda mengonsumsi kafein, nikotin, atau minuman berenergi lainnya 3 jam terakhir?",2,8728
+harun-survey,7,1796717958261,q4,q4,Apakah Anda setuju data biosinyal Anda (yang akan diambil pada studi ini) dijadikan publik sebagai kontribusi untuk studi kedepannya? (Opsional),1,10445

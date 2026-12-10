@@ -1,0 +1,21 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+apadmai-stai-pre,1,1795963074018,q1,q1,Saya merasa kalem (calm),1,11470
+apadmai-stai-pre,2,1795963085489,q4,q4,Saya merasa aman (secure),3,4432
+apadmai-stai-pre,3,1795963089922,q5,q5,Saya tegang (tense),3,3582
+apadmai-stai-pre,4,1795963093504,q6,q6,Saya merasa terkekang (strained),2,2638
+apadmai-stai-pre,5,1795963096142,q7,q7,Saya sedang merasa tenang/santai (at ease),3,3359
+apadmai-stai-pre,6,1795963099501,q8,q8,Saya merasa kesal/kecewa (upset),1,2206
+apadmai-stai-pre,7,1795963101707,q9,q9,Saya sedang cemas terhadap ketidakberuntungan yang dapat terjadi,4,3185
+apadmai-stai-pre,8,1795963104893,q10,q10,Saya merasa puas (satisfied),4,1867
+apadmai-stai-pre,9,1795963106760,q11,q11,Saya merasa takut (frightened),4,1633
+apadmai-stai-pre,10,1795963108393,q12,q12,Saya merasa nyaman (comfortable),4,1596
+apadmai-stai-pre,11,1795963109989,q13,q13,Saya merasa percaya diri (self-confident),4,1571
+apadmai-stai-pre,12,1795963111560,q14,q14,Saya merasa gugup (nervous),4,1754
+apadmai-stai-pre,13,1795963113315,q15,q15,Saya gelisah/gemetar (jittery),3,2812
+apadmai-stai-pre,14,1795963116128,q16,q16,Saya merasa bimbang (indecisive),3,2469
+apadmai-stai-pre,15,1795963118598,q17,q17,Saya merasa rileks (relaxed),4,2691
+apadmai-stai-pre,16,1795963121289,q18,q18,Saya merasa terpenuhi (content),3,2507
+apadmai-stai-pre,17,1795963123797,q19,q19,Saya cemas (worried),3,2796
+apadmai-stai-pre,18,1795963126593,q20,q20,Saya merasa bingung (confused),2,2033
+apadmai-stai-pre,19,1795963128626,q21,q21,Saya merasa stabil/tenang/seimbang (steady),1,10071
+apadmai-stai-pre,20,1795963138698,q22,q22,Saya merasa menyenangkan (pleasant),2,6239

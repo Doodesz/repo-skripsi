@@ -1,0 +1,22 @@
+------------------------------------------
+PEBL Victoria-Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller & Arthur Kümmer
+PEBL Version 2.4
+------------------------------------------
+Response Order:[yellow, green, blue, red]
+Subject code: denindra2-victoria
+Time:         Tue Dec  8 16:10:13 2026
+------------------------------------------
+
+
+
+(Round 1)   Time taken     Responses  Correct Errors  Intrusions
+--------------------------------------------------------------
+Part D:            17.86          24  24  0  0
+Part W:            21.06          28  24  4  0
+Part C:            21.68          24  24  0  0
+Efficiency(C/D):   1.21339        1   1  -nan
+Efficiency(C/W):   1.02949        0.857143   1  0
+
+------------------------------------------

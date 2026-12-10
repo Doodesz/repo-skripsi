@@ -1,0 +1,8 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+apadmai-survey,1,1795963023119,q5,q5,Nama,padmaw,5655
+apadmai-survey,2,1795963028775,q7,q7,Umur,22,6734
+apadmai-survey,3,1795963035509,q9,q9,Kelamin,2,3291
+apadmai-survey,4,1795963038801,q1,q1,Apakah Anda penderita buta warna?,2,3213
+apadmai-survey,5,1795963042014,q2,q2,Apakah Anda pernah didiagnosa gangguan Aritmia Kardiovaskular?,1,15198
+apadmai-survey,6,1795963057213,q3,q3,"Apakah Anda mengonsumsi kafein, nikotin, atau minuman berenergi lainnya 3 jam terakhir?",2,7310
+apadmai-survey,7,1795963064523,q4,q4,Apakah Anda setuju data biosinyal Anda (yang akan diambil pada studi ini) dijadikan publik sebagai kontribusi untuk studi kedepannya? (Opsional),2,7591

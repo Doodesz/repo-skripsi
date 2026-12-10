@@ -49,9 +49,14 @@ Scripts/
 │
 ├── 6th try/                        # Rekonsiliasi benchmark Alkurdi et al. (2025)
 │   ├── 2class/                     # Klasifikasi biner terektifikasi (15/15 TSST positif)
-│   │   └── stai_2class_alkurdi_alignment.ipynb # Alignment Alkurdi, Scheme A vs Scheme B (LOSO)
-│   └── 3class/                     # Klasifikasi 3-kelas kontinu (ambang ±1/24)
-│       └── stai_3class_alkurdi_alignment.ipynb # Partisi kontinu tanpa celah ambang
+│   │   ├── stai_2class_alkurdi_alignment.ipynb # Alignment Alkurdi, Scheme A vs Scheme B (LOSO)
+│   │   ├── stai_2class_fs_sync.ipynb # Eksperimen sinkronisasi laju sampling
+│   │   └── Sliced_sensor_modals/    # Ablasi subset sensor wrist-only
+│   ├── 3class/                     # Klasifikasi 3-kelas kontinu (ambang ±1/24)
+│   │   └── stai_3class_alkurdi_alignment.ipynb # Partisi kontinu tanpa celah ambang
+│   └── primary_data_processing/    # Ekstraksi sinyal primer → evaluasi STAI
+│       ├── 0_primary_data_preview.ipynb ... 6a_evaluation.ipynb
+│       └── watch_windowing.py
 │
 ├── Plan-b/                         # Analisis korelasi kontinu & mitigasi penurunan STAI
 │   ├── 01_analyze_stai_drops.py    # Investigasi anomali penurunan skor STAI saat TSST
@@ -111,6 +116,14 @@ Generasi final yang menyelaraskan seluruh metodologi pra-pemrosesan sinyal dan e
 - **Komparasi Skema Validasi:**
   - **Scheme A (Naive Random Split 80/20):** Akurasi mencapai 93%–100% akibat kebocoran data temporal (*data leakage*).
   - **Scheme B (15-Fold Leave-One-Subject-Out):** Mengukur kemampuan generalisasi murni terhadap subjek baru (*unseen subjects*), membuktikan kelayakan ilmiah model untuk skripsi.
+
+#### Ekstensi Data Primer & Variasi Sensor (Desember 2026)
+
+- `Scripts/6th try/primary_data_processing/` menambahkan delapan notebook untuk preview data primer, sinkronisasi laju, rekonstruksi/filtering sinyal, windowing, standardisasi, inferensi model tersimpan, dan evaluasi STAI. `watch_windowing.py` berisi helper windowing wrist-watch.
+- Artefak tahapannya disimpan terpisah di `Data/Primary Data/Signals/`, `Features/`, `Inference/`, dan `Evaluation/`. Pipeline evaluasi primer ini mengaplikasikan model WESAD tersimpan; ini bukan retraining atau validasi primary-data LOSO.
+- Eksperimen 2-kelas WESAD full/sliced disimpan di `Data/6th try/2class_F_S/` dan `Models/6th try/2class_F_S/`. Perubahan notebook memisahkan laju sampling asal/target dan mendukung resampling saat laju berbeda; hasil kedua jalur tidak boleh disamakan dengan eksperimen evaluasi transfer data primer.
+- `Scripts/Utils/validate_pd_signal.ipynb` mengaudit gap timestamp ACC primer. Notebook rekonstruksi alternatif tersedia sebagai eksperimen, tetapi audit gap tidak dengan sendirinya berarti ACC primer direkonstruksi atau gap-nya terbukti mempengaruhi inferensi.
+- Evaluasi primer pertama menemukan hampir seluruh window metrik feature-incomplete setelah normalisasi/inferensi. Catatan hasil dan batas interpretasinya: [[2026-12-11 Research Note]] dan [[2026-12-11 Primary Data STAI Evaluation Outputs]]; rincian gap dan perbedaan rate/windowing: [[2026-12-10 Research Note]].
 
 ### 7. Cabang Riset Alternatif: `Plan-b/`
 - Meneliti hubungan kontinu (*correlation analysis*) antara perubahan fitur fisiologis per subjek dengan perubahan skor STAI.

@@ -1,0 +1,8 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+peteraw-survey,1,1796312014709,q5,q5,Nama,Mabinogion,21694
+peteraw-survey,2,1796312036403,q7,q7,Umur,21,12059
+peteraw-survey,3,1796312048462,q9,q9,Kelamin,1,2567
+peteraw-survey,4,1796312051030,q1,q1,Apakah Anda penderita buta warna?,2,16965
+peteraw-survey,5,1796312067995,q2,q2,Apakah Anda pernah didiagnosa gangguan Aritmia Kardiovaskular?,2,12873
+peteraw-survey,6,1796312080869,q3,q3,"Apakah Anda mengonsumsi kafein, nikotin, atau minuman berenergi lainnya 3 jam terakhir?",2,6214
+peteraw-survey,7,1796312087084,q4,q4,Apakah Anda setuju data biosinyal Anda (yang akan diambil pada studi ini) dijadikan publik sebagai kontribusi untuk studi kedepannya? (Opsional),1,6231

@@ -96,7 +96,34 @@ Untuk komparasi dengan penelitian terdahulu:
 
 ---
 
-## 4. Tautan Terkait
+## 4. Primary-Data Pipeline & Full/Sliced 2-Class Outputs
+
+The current working tree adds a distinct primary-data processing path under `Data/Primary Data/` and `Scripts/6th try/primary_data_processing/`. Its artifacts are separate from the WESAD 6th-try benchmark datasets described above.
+
+```
+Data/Primary Data/
+├── PEBL/                       # Participant task exports, reports, and summaries
+├── Signals/
+│   ├── Raw/                    # Raw watch recordings
+│   ├── Reconstructed/
+│   ├── Filtered/
+│   └── Freq_synced/
+├── Features/
+│   ├── Windowed/               # 14 participant feature pickles
+│   └── Standardized/           # 14 standardized feature pickles
+├── Inference/                  # Per-participant outputs and combined summaries
+└── Evaluation/                 # Metrics, confusion matrices, phase and window audits
+
+Data/6th try/2class_F_S/
+├── Full_sensor_modals/         # 15 WESAD feature pickles
+└── Sliced_sensor_modals/       # 15 WESAD wrist-sensor feature pickles
+```
+
+The corresponding `Models/6th try/2class_F_S/` contains the six full-sensor and six sliced-sensor model artifacts with LOSO/evaluation summaries. The primary-data pipeline also adds eight processing notebooks and `watch_windowing.py`; see [[2026-12-11 Research Note]] for the complete current Git inventory and the evaluation caveats. Evaluation CSVs and inference outputs should not be read as evidence of valid transfer performance while nearly all evaluated windows are marked feature-incomplete.
+
+---
+
+## 5. Tautan Terkait
 - Peta konsep vault: [[MOC - Skripsi Repository]]
 - Evolusi skrip: [[Scripts Pipeline Evolution (1st to 6th Try)]]
 - Model ML: [[Machine Learning Models & Evaluation]]

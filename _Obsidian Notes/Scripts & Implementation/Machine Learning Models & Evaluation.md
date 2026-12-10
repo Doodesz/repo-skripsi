@@ -52,6 +52,10 @@ Models/
 │   │       └── acc_temp/                       # ACC+TEMP (48 fitur)
 │   │           └── stai_2class_schemeA_minimum_acc_temp_*.joblib (6 model)
 │   │
+│   ├── 2class_F_S/                             # Varian full-sensor dan sliced-sensor
+│   │   ├── Full_sensor_modals/                 # 6 model + hasil per-subjek LOSO
+│   │   └── Sliced_sensor_modals/               # 6 model + ringkasan evaluasi/LOSO
+│   │
 │   └── 3class/                                 # Model klasifikasi 3-kelas kontinu (±1/24, 155 fitur)
 │       ├── stai_3class_schemeA_lda_model.joblib
 │       ├── stai_3class_schemeA_random_forest_model.joblib
@@ -137,7 +141,15 @@ Formulasi target: Class 0 ($\Delta < -1/24$, 27.11%), Class 1 ($-1/24 \le \Delta
 
 ---
 
-## 4. Tautan Terkait
+## 4. Evaluasi Transfer ke Data Primer
+
+The working tree adds `Data/Primary Data/Inference/` and `Data/Primary Data/Evaluation/` outputs produced by applying saved WESAD models to primary-data features. These are a separate transfer-evaluation path, not a new primary-data training/LOSO result; consult [[2026-12-11 Research Note]] and [[2026-12-11 Primary Data STAI Evaluation Outputs]] for the outputs and limitations.
+
+The principal validity caveat is input completeness: **2,344 of 2,346** metric windows are flagged incomplete, while normalization replaces non-finite feature values with zero and inference still predicts all rows. Accordingly, do not interpret these scores as established transfer performance or select a winning model from them. Compare them only as preliminary diagnostics until the feature-generation and missing-value handling issues are resolved.
+
+---
+
+## 5. Tautan Terkait
 - Peta konsep utama: [[MOC - Skripsi Repository]]
 - Evolusi skrip: [[Scripts Pipeline Evolution (1st to 6th Try)]]
 - Riset 6th try: [[2026-11-12 Research Note]]

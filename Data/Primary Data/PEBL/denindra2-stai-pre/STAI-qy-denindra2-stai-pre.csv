@@ -1,0 +1,21 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+denindra2-stai-pre,1,1796720655329,q1,q1,Saya merasa kalem (calm),4,6889
+denindra2-stai-pre,2,1796720662218,q4,q4,Saya merasa aman (secure),4,4189
+denindra2-stai-pre,3,1796720666408,q5,q5,Saya tegang (tense),1,3797
+denindra2-stai-pre,4,1796720670205,q6,q6,Saya merasa terkekang (strained),1,5867
+denindra2-stai-pre,5,1796720676072,q7,q7,Saya sedang merasa tenang/santai (at ease),4,4088
+denindra2-stai-pre,6,1796720680161,q8,q8,Saya merasa kesal/kecewa (upset),1,3156
+denindra2-stai-pre,7,1796720683318,q9,q9,Saya sedang cemas terhadap ketidakberuntungan yang dapat terjadi,3,9368
+denindra2-stai-pre,8,1796720692686,q10,q10,Saya merasa puas (satisfied),3,4383
+denindra2-stai-pre,9,1796720697069,q11,q11,Saya merasa takut (frightened),2,5389
+denindra2-stai-pre,10,1796720702459,q12,q12,Saya merasa nyaman (comfortable),3,3544
+denindra2-stai-pre,11,1796720706004,q13,q13,Saya merasa percaya diri (self-confident),2,4592
+denindra2-stai-pre,12,1796720710596,q14,q14,Saya merasa gugup (nervous),2,5721
+denindra2-stai-pre,13,1796720716317,q15,q15,Saya gelisah/gemetar (jittery),2,5743
+denindra2-stai-pre,14,1796720722061,q16,q16,Saya merasa bimbang (indecisive),3,8823
+denindra2-stai-pre,15,1796720730884,q17,q17,Saya merasa rileks (relaxed),3,6482
+denindra2-stai-pre,16,1796720737366,q18,q18,Saya merasa terpenuhi (content),3,7751
+denindra2-stai-pre,17,1796720745118,q19,q19,Saya cemas (worried),2,3617
+denindra2-stai-pre,18,1796720748735,q20,q20,Saya merasa bingung (confused),2,6085
+denindra2-stai-pre,19,1796720754820,q21,q21,Saya merasa stabil/tenang/seimbang (steady),3,8362
+denindra2-stai-pre,20,1796720763183,q22,q22,Saya merasa menyenangkan (pleasant),2,5564

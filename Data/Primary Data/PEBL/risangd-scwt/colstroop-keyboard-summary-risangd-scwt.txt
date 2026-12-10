@@ -1,0 +1,31 @@
+------------------------------------------
+PEBL Numerical Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller
+PEBL Version 2.4
+------------------------------------------
+Subject code: risangd-scwt
+Time:         Fri Nov 27 16:08:15 2026
+Response condition: keyboard
+------------------------------------------
+Total Errors:           20
+Incongruency Errors:    6
+Random Errors:          11
+Too Slow Errors:        3
+--------------------------------
+
+
+ [C]ongruent, [I]ncongruent, [N]eutral
+       Response time
+ Cond    Mean    N
+--------------------------------
+   C      1114.34       56
+   I      1353.27       56
+   N      1174.89       56
+       Accuracy
+ Cond    Mean    N
+--------------------------------
+   C      0.910714       56
+   I      0.839286       56
+   N      0.892857       56
+--------------------------------

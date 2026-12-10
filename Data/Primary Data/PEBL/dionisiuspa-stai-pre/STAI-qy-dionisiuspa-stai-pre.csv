@@ -1,0 +1,21 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+dionisiuspa-stai-pre,1,1795767073384,q1,q1,Saya merasa kalem (calm),2,4365
+dionisiuspa-stai-pre,2,1795767077750,q4,q4,Saya merasa aman (secure),2,5637
+dionisiuspa-stai-pre,3,1795767083388,q5,q5,Saya tegang (tense),4,3766
+dionisiuspa-stai-pre,4,1795767087154,q6,q6,Saya merasa terkekang (strained),3,2711
+dionisiuspa-stai-pre,5,1795767089866,q7,q7,Saya sedang merasa tenang/santai (at ease),2,3315
+dionisiuspa-stai-pre,6,1795767093182,q8,q8,Saya merasa kesal/kecewa (upset),1,2723
+dionisiuspa-stai-pre,7,1795767095905,q9,q9,Saya sedang cemas terhadap ketidakberuntungan yang dapat terjadi,4,2778
+dionisiuspa-stai-pre,8,1795767098683,q10,q10,Saya merasa puas (satisfied),3,3817
+dionisiuspa-stai-pre,9,1795767102500,q11,q11,Saya merasa takut (frightened),2,3135
+dionisiuspa-stai-pre,10,1795767105635,q12,q12,Saya merasa nyaman (comfortable),3,2533
+dionisiuspa-stai-pre,11,1795767108168,q13,q13,Saya merasa percaya diri (self-confident),3,2489
+dionisiuspa-stai-pre,12,1795767110658,q14,q14,Saya merasa gugup (nervous),3,1940
+dionisiuspa-stai-pre,13,1795767112598,q15,q15,Saya gelisah/gemetar (jittery),3,3298
+dionisiuspa-stai-pre,14,1795767115897,q16,q16,Saya merasa bimbang (indecisive),4,3226
+dionisiuspa-stai-pre,15,1795767119124,q17,q17,Saya merasa rileks (relaxed),2,2935
+dionisiuspa-stai-pre,16,1795767122060,q18,q18,Saya merasa terpenuhi (content),3,2273
+dionisiuspa-stai-pre,17,1795767124333,q19,q19,Saya cemas (worried),3,1515
+dionisiuspa-stai-pre,18,1795767125848,q20,q20,Saya merasa bingung (confused),3,3680
+dionisiuspa-stai-pre,19,1795767129528,q21,q21,Saya merasa stabil/tenang/seimbang (steady),2,2771
+dionisiuspa-stai-pre,20,1795767132299,q22,q22,Saya merasa menyenangkan (pleasant),4,2094

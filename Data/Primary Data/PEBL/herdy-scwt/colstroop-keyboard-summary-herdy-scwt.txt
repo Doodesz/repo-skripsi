@@ -1,0 +1,31 @@
+------------------------------------------
+PEBL Numerical Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller
+PEBL Version 2.4
+------------------------------------------
+Subject code: herdy-scwt
+Time:         Tue Dec  8 14:45:05 2026
+Response condition: keyboard
+------------------------------------------
+Total Errors:           11
+Incongruency Errors:    4
+Random Errors:          5
+Too Slow Errors:        2
+--------------------------------
+
+
+ [C]ongruent, [I]ncongruent, [N]eutral
+       Response time
+ Cond    Mean    N
+--------------------------------
+   C      727.554       56
+   I      812.446       56
+   N      849.411       56
+       Accuracy
+ Cond    Mean    N
+--------------------------------
+   C      0.982143       56
+   I      0.892857       56
+   N      0.928571       56
+--------------------------------

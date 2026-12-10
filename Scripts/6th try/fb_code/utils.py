@@ -171,7 +171,7 @@ def get_peak_freq(x, fs=8):
     peak_freq = psd_dict[max(psd_dict.keys())]
     return peak_freq
 
-def filterSignalFIR(eda, cutoff=0.4, numtaps=64):
+def filterSignalFIR(eda, cutoff=0.4, numtaps=64, fs=None):
     '''filter signal using finite impulse response (FIR)
 
     Function that filters a signal using the FIR method
@@ -188,12 +188,17 @@ def filterSignalFIR(eda, cutoff=0.4, numtaps=64):
     numtaps : float
         parameter in FIR filter
         default : 64
+    fs : float, optional
+        Sampling frequency of the input signal in Hz. Defaults to the
+        WESAD accelerometer rate in ``fs_dict`` for backward compatibility.
 
     Returns
     -------
     peak_freq : float
         peak frequency of the dataset
     '''
-    f = cutoff / (fs_dict['ACC'] / 2.0)
+    if fs is None:
+        fs = fs_dict['ACC']
+    f = cutoff / (fs / 2.0)
     FIR_coeff = scisig.firwin(numtaps, f)
     return scisig.lfilter(FIR_coeff, 1, eda)

@@ -1,0 +1,8 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+herdy-survey,1,1796714732234,q5,q5,Nama,Herdy Madani,6199
+herdy-survey,2,1796714738433,q7,q7,Umur,19,4287
+herdy-survey,3,1796714742720,q9,q9,Kelamin,1,1511
+herdy-survey,4,1796714744231,q1,q1,Apakah Anda penderita buta warna?,2,3171
+herdy-survey,5,1796714747402,q2,q2,Apakah Anda pernah didiagnosa gangguan Aritmia Kardiovaskular?,2,17740
+herdy-survey,6,1796714765142,q3,q3,"Apakah Anda mengonsumsi kafein, nikotin, atau minuman berenergi lainnya 3 jam terakhir?",2,5351
+herdy-survey,7,1796714770493,q4,q4,Apakah Anda setuju data biosinyal Anda (yang akan diambil pada studi ini) dijadikan publik sebagai kontribusi untuk studi kedepannya? (Opsional),2,8886

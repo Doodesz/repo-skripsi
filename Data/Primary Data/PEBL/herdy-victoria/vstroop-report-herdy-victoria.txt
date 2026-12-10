@@ -1,0 +1,22 @@
+------------------------------------------
+PEBL Victoria-Stroop Task, Version 1.0
+http://pebl.sf.net
+Shane T. Mueller & Arthur Kümmer
+PEBL Version 2.4
+------------------------------------------
+Response Order:[yellow, blue, green, red]
+Subject code: herdy-victoria
+Time:         Tue Dec  8 14:33:31 2026
+------------------------------------------
+
+
+
+(Round 1)   Time taken     Responses  Correct Errors  Intrusions
+--------------------------------------------------------------
+Part D:            29.8           25  24  1  0
+Part W:            31.54          25  24  1  0
+Part C:            33.11          24  24  0  0
+Efficiency(C/D):   1.11092        0.96   1  0
+Efficiency(C/W):   1.04991        0.96   1  0
+
+------------------------------------------

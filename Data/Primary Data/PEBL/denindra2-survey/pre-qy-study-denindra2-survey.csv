@@ -1,0 +1,8 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+denindra2-survey,1,1796720623539,q5,q5,Nama,Ridho Denindra Shobirin Cholil Soenarno,11062
+denindra2-survey,2,1796720634601,q7,q7,Umur,20,2430
+denindra2-survey,3,1796720637031,q9,q9,Kelamin,1,1472
+denindra2-survey,4,1796720638504,q1,q1,Apakah Anda penderita buta warna?,2,4637
+denindra2-survey,5,1796720643141,q2,q2,Apakah Anda pernah didiagnosa gangguan Aritmia Kardiovaskular?,2,4766
+denindra2-survey,6,1796720647907,q3,q3,"Apakah Anda mengonsumsi kafein, nikotin, atau minuman berenergi lainnya 3 jam terakhir?",2,2557
+denindra2-survey,7,1796720650465,q4,q4,Apakah Anda setuju data biosinyal Anda (yang akan diambil pada studi ini) dijadikan publik sebagai kontribusi untuk studi kedepannya? (Opsional),1,2898

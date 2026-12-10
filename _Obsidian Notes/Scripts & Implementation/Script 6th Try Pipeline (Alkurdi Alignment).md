@@ -50,7 +50,7 @@ Raw WESAD Data (S{id}.pkl & S{id}_quest.csv)
   ├── 1. Parser STAI-6 & Perumusan Ground Truth (Reverse Scoring Butir 1, 4, 6)
   │
   ├── 2. Pra-Pemrosesan Sinyal Fisiologis
-  │     ├── EDA: Butterworth Lowpass (1.0 Hz, Order 6) + NeuroKit2 Phasic/Tonic
+  │     ├── EDA: wrist Butterworth Lowpass (0.4 Hz), chest (1.0 Hz) + NeuroKit2 Phasic/Tonic
   │     ├── ACC: FIR Lowpass Filter (Cutoff 0.4, Numtaps 64) + Net Acceleration
   │     └── ECG, BVP, Resp, EMG, Temp
   │
@@ -100,7 +100,7 @@ Raw WESAD Data (S{id}.pkl & S{id}_quest.csv)
 Sebelum penggabungan multisensor, setiap kanal sinyal mentah dibersihkan secara terisolasi pada laju sampling aslinya (*native sampling rate*):
 
 1. **Electrodermal Activity (EDA):**
-   - Disaring menggunakan Butterworth Lowpass Filter orde 6 dengan frekuensi cut-off $f_c = 1.0\text{ Hz}$ untuk pergelangan ($4\text{ Hz}$) dan dada ($700\text{ Hz}$).
+   - Pada notebook 2-class yang diperbarui, EDA wrist menggunakan Butterworth Lowpass orde 6 dengan cut-off $0.4\text{ Hz}$ pada target rate 4 Hz; EDA chest tetap menggunakan cut-off $1.0\text{ Hz}$ pada 700 Hz. Rate filter harus mengikuti laju sinyal yang benar.
    - Didekomposisi menggunakan NeuroKit2 (`nk.eda_phasic`) setelah standardisasi, memisahkan sinyal menjadi komponen tonik lambat (`EDA_SCL`) dan respons fasik transien (`EDA_SCR`).
 2. **Akselerometer (ACC):**
    - Disaring menggunakan filter Finite Impulse Response (FIR) lowpass 64-tap dengan cut-off $0.4\text{ Hz}$ (`utils.filterSignalFIR`).
@@ -323,7 +323,16 @@ Pipeline Generasi Ke-6 (`6th try`) adalah iterasi paling kokoh, matang, dan vali
 
 ---
 
-## 7. Tautan Terkait
+## 7. Addendum: Rate Handling, Sensor Variants, and Primary-Data Evaluation
+
+- The full-sensor and sliced-sensor 2-class notebooks now distinguish `ORIGINAL_RAW_FS` from `TARGET_RAW_FS` and provide polyphase resampling when those rates differ. Their current WESAD source and target rates are equal, so the helper preserves the samples; this change adds rate configurability rather than changing the configured WESAD rates.
+- The sliced-sensor notebook is set to rebuild its outputs from the full-sensor cache, uses the corrected self-report condition selection, and writes sliced artifacts under the full-sensor model-data path. Full/sliced outputs and their evaluation files are inventoried in [[Data Artefacts Overview]] and [[Machine Learning Models & Evaluation]].
+- `filterSignalFIR` accepts an optional sampling rate and falls back to the original 32 Hz ACC default, preserving existing callers. Primary-data preprocessing may pass 25 Hz when filtering the 25 Hz watch ACC stream; this does not resample it to the WESAD 32 Hz rate.
+- The separate `Scripts/6th try/primary_data_processing/` path applies saved WESAD models to primary-data features. Its first STAI evaluation is incomplete-feature heavy and must be treated as diagnostic, not as the WESAD LOSO result or validated primary-data transfer performance. See [[2026-12-11 Research Note]] and [[2026-12-11 Primary Data STAI Evaluation Outputs]].
+
+---
+
+## 8. Tautan Terkait
 - Laporan validasi metodologi: [[Pipelines & Methodology]]
 - Laporan validasi model: [[Model Specs]]
 - Spesifikasi model biner: [[Model Output Specs 6th Try 2-Class]]

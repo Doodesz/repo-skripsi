@@ -1,0 +1,21 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+harun-stai-post,1,1796718964239,q1,q1,Saya merasa kalem (calm),2,4533
+harun-stai-post,2,1796718968772,q4,q4,Saya merasa aman (secure),2,6419
+harun-stai-post,3,1796718975191,q5,q5,Saya tegang (tense),3,3267
+harun-stai-post,4,1796718978458,q6,q6,Saya merasa terkekang (strained),1,5615
+harun-stai-post,5,1796718984074,q7,q7,Saya sedang merasa tenang/santai (at ease),2,3133
+harun-stai-post,6,1796718987208,q8,q8,Saya merasa kesal/kecewa (upset),1,2693
+harun-stai-post,7,1796718989901,q9,q9,Saya sedang cemas terhadap ketidakberuntungan yang dapat terjadi,1,3992
+harun-stai-post,8,1796718993893,q10,q10,Saya merasa puas (satisfied),4,2524
+harun-stai-post,9,1796718996418,q11,q11,Saya merasa takut (frightened),1,2413
+harun-stai-post,10,1796718998831,q12,q12,Saya merasa nyaman (comfortable),3,5551
+harun-stai-post,11,1796719004382,q13,q13,Saya merasa percaya diri (self-confident),3,3746
+harun-stai-post,12,1796719008128,q14,q14,Saya merasa gugup (nervous),2,4445
+harun-stai-post,13,1796719012573,q15,q15,Saya gelisah/gemetar (jittery),1,2686
+harun-stai-post,14,1796719015259,q16,q16,Saya merasa bimbang (indecisive),1,1990
+harun-stai-post,15,1796719017250,q17,q17,Saya merasa rileks (relaxed),2,2584
+harun-stai-post,16,1796719019835,q18,q18,Saya merasa terpenuhi (content),4,4395
+harun-stai-post,17,1796719024230,q19,q19,Saya cemas (worried),1,2316
+harun-stai-post,18,1796719026546,q20,q20,Saya merasa bingung (confused),1,1733
+harun-stai-post,19,1796719028280,q21,q21,Saya merasa stabil/tenang/seimbang (steady),3,4876
+harun-stai-post,20,1796719033157,q22,q22,Saya merasa menyenangkan (pleasant),4,7026

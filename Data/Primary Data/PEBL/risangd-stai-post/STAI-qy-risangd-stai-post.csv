@@ -1,0 +1,21 @@
+subnum,order,timestamp,question_id,text_key,question_text,response,rt
+risangd-stai-post,1,1795770511856,q1,q1,Saya merasa kalem (calm),3,8346
+risangd-stai-post,2,1795770520202,q4,q4,Saya merasa aman (secure),4,2302
+risangd-stai-post,3,1795770522504,q5,q5,Saya tegang (tense),4,4066
+risangd-stai-post,4,1795770526571,q6,q6,Saya merasa terkekang (strained),2,3093
+risangd-stai-post,5,1795770529664,q7,q7,Saya sedang merasa tenang/santai (at ease),4,3575
+risangd-stai-post,6,1795770533239,q8,q8,Saya merasa kesal/kecewa (upset),1,3072
+risangd-stai-post,7,1795770536312,q9,q9,Saya sedang cemas terhadap ketidakberuntungan yang dapat terjadi,1,4268
+risangd-stai-post,8,1795770540581,q10,q10,Saya merasa puas (satisfied),4,2220
+risangd-stai-post,9,1795770542801,q11,q11,Saya merasa takut (frightened),1,4577
+risangd-stai-post,10,1795770547378,q12,q12,Saya merasa nyaman (comfortable),4,1981
+risangd-stai-post,11,1795770549359,q13,q13,Saya merasa percaya diri (self-confident),4,1698
+risangd-stai-post,12,1795770551057,q14,q14,Saya merasa gugup (nervous),1,3148
+risangd-stai-post,13,1795770554206,q15,q15,Saya gelisah/gemetar (jittery),1,2725
+risangd-stai-post,14,1795770556931,q16,q16,Saya merasa bimbang (indecisive),1,3733
+risangd-stai-post,15,1795770560664,q17,q17,Saya merasa rileks (relaxed),2,5489
+risangd-stai-post,16,1795770566153,q18,q18,Saya merasa terpenuhi (content),4,2578
+risangd-stai-post,17,1795770568731,q19,q19,Saya cemas (worried),1,2087
+risangd-stai-post,18,1795770570818,q20,q20,Saya merasa bingung (confused),1,2157
+risangd-stai-post,19,1795770572976,q21,q21,Saya merasa stabil/tenang/seimbang (steady),4,2399
+risangd-stai-post,20,1795770575375,q22,q22,Saya merasa menyenangkan (pleasant),4,2957
