@@ -1,0 +1,15 @@
+subject_id,excluded_participant,candidate_windows,phase_contained_windows,accuracy_evaluation_windows,excluded_invalid_eda_windows,crosses_phase_boundary_dropped,not_fully_contained_dropped,evaluation_model_ready_windows,phase1_evaluation_windows,phase2_evaluation_windows,phase3_evaluation_windows
+FP_c360cbc2,False,42,37,37,0,4,1,0,8,26,3
+adwa,False,36,31,31,0,4,1,0,6,22,3
+adwama,False,42,37,37,0,4,1,1,3,29,5
+ajiw,False,42,37,37,0,4,1,3,9,26,2
+apadmai,False,41,36,36,0,4,1,3,7,27,2
+astrid,False,41,36,36,0,4,1,4,7,24,5
+denindra2,False,43,38,38,0,4,1,0,10,25,3
+dionisiuspa,True,44,36,0,36,4,4,0,0,0,0
+harun,False,40,35,35,0,4,1,0,6,27,2
+herdy,False,53,48,48,0,4,1,4,8,29,11
+lisbet,False,56,51,51,0,4,1,8,14,31,6
+peteraw,False,44,39,39,0,4,1,0,9,29,1
+rakhar,False,46,41,41,0,4,1,3,10,28,3
+risangd,True,43,38,0,38,4,1,0,0,0,0

@@ -1,0 +1,385 @@
+Target,Evaluation level,Phase group,Model,Class / average,Precision,Recall,F1-score,Support
+STAI-6,Window-level,All phases,KNN,No anxiety increase,0.0,0.0,0.0,61
+STAI-6,Window-level,All phases,KNN,Anxiety increased,0.8038585209003215,1.0,0.8912655971479501,250
+STAI-6,Window-level,All phases,KNN,macro avg,0.40192926045016075,0.5,0.44563279857397503,311
+STAI-6,Window-level,All phases,KNN,weighted avg,0.6461885216240527,0.8038585209003215,0.716451444652693,311
+STAI-6,Participant-phase majority vote,All phases,KNN,No anxiety increase,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,All phases,KNN,Anxiety increased,0.6666666666666666,1.0,0.8,16
+STAI-6,Participant-phase majority vote,All phases,KNN,macro avg,0.3333333333333333,0.5,0.4,24
+STAI-6,Participant-phase majority vote,All phases,KNN,weighted avg,0.4444444444444444,0.6666666666666666,0.5333333333333333,24
+STAI-6,Window-level,All phases,LDA,No anxiety increase,0.0,0.0,0.0,61
+STAI-6,Window-level,All phases,LDA,Anxiety increased,0.8038585209003215,1.0,0.8912655971479501,250
+STAI-6,Window-level,All phases,LDA,macro avg,0.40192926045016075,0.5,0.44563279857397503,311
+STAI-6,Window-level,All phases,LDA,weighted avg,0.6461885216240527,0.8038585209003215,0.716451444652693,311
+STAI-6,Participant-phase majority vote,All phases,LDA,No anxiety increase,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,All phases,LDA,Anxiety increased,0.6666666666666666,1.0,0.8,16
+STAI-6,Participant-phase majority vote,All phases,LDA,macro avg,0.3333333333333333,0.5,0.4,24
+STAI-6,Participant-phase majority vote,All phases,LDA,weighted avg,0.4444444444444444,0.6666666666666666,0.5333333333333333,24
+STAI-6,Window-level,All phases,Random Forest,No anxiety increase,0.32786885245901637,0.32786885245901637,0.32786885245901637,61
+STAI-6,Window-level,All phases,Random Forest,Anxiety increased,0.836,0.836,0.836,250
+STAI-6,Window-level,All phases,Random Forest,macro avg,0.5819344262295082,0.5819344262295082,0.5819344262295082,311
+STAI-6,Window-level,All phases,Random Forest,weighted avg,0.7363344051446945,0.7363344051446945,0.7363344051446945,311
+STAI-6,Participant-phase majority vote,All phases,Random Forest,No anxiety increase,1.0,0.375,0.5454545454545454,8
+STAI-6,Participant-phase majority vote,All phases,Random Forest,Anxiety increased,0.7619047619047619,1.0,0.8648648648648648,16
+STAI-6,Participant-phase majority vote,All phases,Random Forest,macro avg,0.8809523809523809,0.6875,0.7051597051597052,24
+STAI-6,Participant-phase majority vote,All phases,Random Forest,weighted avg,0.8412698412698413,0.7916666666666666,0.7583947583947582,24
+STAI-6,Window-level,All phases,SVM (RBF),No anxiety increase,0.0,0.0,0.0,61
+STAI-6,Window-level,All phases,SVM (RBF),Anxiety increased,0.8038585209003215,1.0,0.8912655971479501,250
+STAI-6,Window-level,All phases,SVM (RBF),macro avg,0.40192926045016075,0.5,0.44563279857397503,311
+STAI-6,Window-level,All phases,SVM (RBF),weighted avg,0.6461885216240527,0.8038585209003215,0.716451444652693,311
+STAI-6,Participant-phase majority vote,All phases,SVM (RBF),No anxiety increase,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,All phases,SVM (RBF),Anxiety increased,0.6666666666666666,1.0,0.8,16
+STAI-6,Participant-phase majority vote,All phases,SVM (RBF),macro avg,0.3333333333333333,0.5,0.4,24
+STAI-6,Participant-phase majority vote,All phases,SVM (RBF),weighted avg,0.4444444444444444,0.6666666666666666,0.5333333333333333,24
+STAI-6,Window-level,All phases,SVM (Linear),No anxiety increase,0.0,0.0,0.0,61
+STAI-6,Window-level,All phases,SVM (Linear),Anxiety increased,0.8038585209003215,1.0,0.8912655971479501,250
+STAI-6,Window-level,All phases,SVM (Linear),macro avg,0.40192926045016075,0.5,0.44563279857397503,311
+STAI-6,Window-level,All phases,SVM (Linear),weighted avg,0.6461885216240527,0.8038585209003215,0.716451444652693,311
+STAI-6,Participant-phase majority vote,All phases,SVM (Linear),No anxiety increase,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,All phases,SVM (Linear),Anxiety increased,0.6666666666666666,1.0,0.8,16
+STAI-6,Participant-phase majority vote,All phases,SVM (Linear),macro avg,0.3333333333333333,0.5,0.4,24
+STAI-6,Participant-phase majority vote,All phases,SVM (Linear),weighted avg,0.4444444444444444,0.6666666666666666,0.5333333333333333,24
+STAI-6,Window-level,All phases,XGBoost,No anxiety increase,0.22941176470588234,0.639344262295082,0.33766233766233766,61
+STAI-6,Window-level,All phases,XGBoost,Anxiety increased,0.8439716312056738,0.476,0.608695652173913,250
+STAI-6,Window-level,All phases,XGBoost,macro avg,0.5366916979557781,0.557672131147541,0.4731789949181253,311
+STAI-6,Window-level,All phases,XGBoost,weighted avg,0.7234309499951037,0.5080385852090032,0.5555347769803243,311
+STAI-6,Participant-phase majority vote,All phases,XGBoost,No anxiety increase,0.46153846153846156,0.75,0.5714285714285714,8
+STAI-6,Participant-phase majority vote,All phases,XGBoost,Anxiety increased,0.8181818181818182,0.5625,0.6666666666666666,16
+STAI-6,Participant-phase majority vote,All phases,XGBoost,macro avg,0.6398601398601399,0.65625,0.6190476190476191,24
+STAI-6,Participant-phase majority vote,All phases,XGBoost,weighted avg,0.6993006993006993,0.625,0.6349206349206349,24
+STAI-6,Window-level,Phase 1,KNN,No anxiety increase,0.0,0.0,0.0,61
+STAI-6,Window-level,Phase 1,KNN,Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 1,KNN,macro avg,0.0,0.0,0.0,61
+STAI-6,Window-level,Phase 1,KNN,weighted avg,0.0,0.0,0.0,61
+STAI-6,Participant-phase majority vote,Phase 1,KNN,No anxiety increase,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,Phase 1,KNN,Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 1,KNN,macro avg,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,Phase 1,KNN,weighted avg,0.0,0.0,0.0,8
+STAI-6,Window-level,Phase 1,LDA,No anxiety increase,0.0,0.0,0.0,61
+STAI-6,Window-level,Phase 1,LDA,Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 1,LDA,macro avg,0.0,0.0,0.0,61
+STAI-6,Window-level,Phase 1,LDA,weighted avg,0.0,0.0,0.0,61
+STAI-6,Participant-phase majority vote,Phase 1,LDA,No anxiety increase,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,Phase 1,LDA,Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 1,LDA,macro avg,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,Phase 1,LDA,weighted avg,0.0,0.0,0.0,8
+STAI-6,Window-level,Phase 1,Random Forest,No anxiety increase,1.0,0.32786885245901637,0.49382716049382713,61
+STAI-6,Window-level,Phase 1,Random Forest,Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 1,Random Forest,macro avg,0.5,0.16393442622950818,0.24691358024691357,61
+STAI-6,Window-level,Phase 1,Random Forest,weighted avg,1.0,0.32786885245901637,0.49382716049382713,61
+STAI-6,Participant-phase majority vote,Phase 1,Random Forest,No anxiety increase,1.0,0.375,0.5454545454545454,8
+STAI-6,Participant-phase majority vote,Phase 1,Random Forest,Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 1,Random Forest,macro avg,0.5,0.1875,0.2727272727272727,8
+STAI-6,Participant-phase majority vote,Phase 1,Random Forest,weighted avg,1.0,0.375,0.5454545454545454,8
+STAI-6,Window-level,Phase 1,SVM (RBF),No anxiety increase,0.0,0.0,0.0,61
+STAI-6,Window-level,Phase 1,SVM (RBF),Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 1,SVM (RBF),macro avg,0.0,0.0,0.0,61
+STAI-6,Window-level,Phase 1,SVM (RBF),weighted avg,0.0,0.0,0.0,61
+STAI-6,Participant-phase majority vote,Phase 1,SVM (RBF),No anxiety increase,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,Phase 1,SVM (RBF),Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 1,SVM (RBF),macro avg,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,Phase 1,SVM (RBF),weighted avg,0.0,0.0,0.0,8
+STAI-6,Window-level,Phase 1,SVM (Linear),No anxiety increase,0.0,0.0,0.0,61
+STAI-6,Window-level,Phase 1,SVM (Linear),Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 1,SVM (Linear),macro avg,0.0,0.0,0.0,61
+STAI-6,Window-level,Phase 1,SVM (Linear),weighted avg,0.0,0.0,0.0,61
+STAI-6,Participant-phase majority vote,Phase 1,SVM (Linear),No anxiety increase,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,Phase 1,SVM (Linear),Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 1,SVM (Linear),macro avg,0.0,0.0,0.0,8
+STAI-6,Participant-phase majority vote,Phase 1,SVM (Linear),weighted avg,0.0,0.0,0.0,8
+STAI-6,Window-level,Phase 1,XGBoost,No anxiety increase,1.0,0.639344262295082,0.78,61
+STAI-6,Window-level,Phase 1,XGBoost,Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 1,XGBoost,macro avg,0.5,0.319672131147541,0.39,61
+STAI-6,Window-level,Phase 1,XGBoost,weighted avg,1.0,0.639344262295082,0.78,61
+STAI-6,Participant-phase majority vote,Phase 1,XGBoost,No anxiety increase,1.0,0.75,0.8571428571428571,8
+STAI-6,Participant-phase majority vote,Phase 1,XGBoost,Anxiety increased,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 1,XGBoost,macro avg,0.5,0.375,0.42857142857142855,8
+STAI-6,Participant-phase majority vote,Phase 1,XGBoost,weighted avg,1.0,0.75,0.8571428571428571,8
+STAI-6,Window-level,Phase 2,KNN,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 2,KNN,Anxiety increased,1.0,1.0,1.0,220
+STAI-6,Window-level,Phase 2,KNN,macro avg,0.5,0.5,0.5,220
+STAI-6,Window-level,Phase 2,KNN,weighted avg,1.0,1.0,1.0,220
+STAI-6,Participant-phase majority vote,Phase 2,KNN,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 2,KNN,Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 2,KNN,macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 2,KNN,weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 2,LDA,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 2,LDA,Anxiety increased,1.0,1.0,1.0,220
+STAI-6,Window-level,Phase 2,LDA,macro avg,0.5,0.5,0.5,220
+STAI-6,Window-level,Phase 2,LDA,weighted avg,1.0,1.0,1.0,220
+STAI-6,Participant-phase majority vote,Phase 2,LDA,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 2,LDA,Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 2,LDA,macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 2,LDA,weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 2,Random Forest,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 2,Random Forest,Anxiety increased,1.0,0.8272727272727273,0.9054726368159205,220
+STAI-6,Window-level,Phase 2,Random Forest,macro avg,0.5,0.41363636363636364,0.45273631840796025,220
+STAI-6,Window-level,Phase 2,Random Forest,weighted avg,1.0,0.8272727272727273,0.9054726368159205,220
+STAI-6,Participant-phase majority vote,Phase 2,Random Forest,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 2,Random Forest,Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 2,Random Forest,macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 2,Random Forest,weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 2,SVM (RBF),No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 2,SVM (RBF),Anxiety increased,1.0,1.0,1.0,220
+STAI-6,Window-level,Phase 2,SVM (RBF),macro avg,0.5,0.5,0.5,220
+STAI-6,Window-level,Phase 2,SVM (RBF),weighted avg,1.0,1.0,1.0,220
+STAI-6,Participant-phase majority vote,Phase 2,SVM (RBF),No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 2,SVM (RBF),Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 2,SVM (RBF),macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 2,SVM (RBF),weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 2,SVM (Linear),No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 2,SVM (Linear),Anxiety increased,1.0,1.0,1.0,220
+STAI-6,Window-level,Phase 2,SVM (Linear),macro avg,0.5,0.5,0.5,220
+STAI-6,Window-level,Phase 2,SVM (Linear),weighted avg,1.0,1.0,1.0,220
+STAI-6,Participant-phase majority vote,Phase 2,SVM (Linear),No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 2,SVM (Linear),Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 2,SVM (Linear),macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 2,SVM (Linear),weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 2,XGBoost,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 2,XGBoost,Anxiety increased,1.0,0.45,0.6206896551724138,220
+STAI-6,Window-level,Phase 2,XGBoost,macro avg,0.5,0.225,0.3103448275862069,220
+STAI-6,Window-level,Phase 2,XGBoost,weighted avg,1.0,0.45,0.6206896551724138,220
+STAI-6,Participant-phase majority vote,Phase 2,XGBoost,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 2,XGBoost,Anxiety increased,1.0,0.375,0.5454545454545454,8
+STAI-6,Participant-phase majority vote,Phase 2,XGBoost,macro avg,0.5,0.1875,0.2727272727272727,8
+STAI-6,Participant-phase majority vote,Phase 2,XGBoost,weighted avg,1.0,0.375,0.5454545454545454,8
+STAI-6,Window-level,Phase 3,KNN,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 3,KNN,Anxiety increased,1.0,1.0,1.0,30
+STAI-6,Window-level,Phase 3,KNN,macro avg,0.5,0.5,0.5,30
+STAI-6,Window-level,Phase 3,KNN,weighted avg,1.0,1.0,1.0,30
+STAI-6,Participant-phase majority vote,Phase 3,KNN,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 3,KNN,Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 3,KNN,macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 3,KNN,weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 3,LDA,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 3,LDA,Anxiety increased,1.0,1.0,1.0,30
+STAI-6,Window-level,Phase 3,LDA,macro avg,0.5,0.5,0.5,30
+STAI-6,Window-level,Phase 3,LDA,weighted avg,1.0,1.0,1.0,30
+STAI-6,Participant-phase majority vote,Phase 3,LDA,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 3,LDA,Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 3,LDA,macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 3,LDA,weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 3,Random Forest,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 3,Random Forest,Anxiety increased,1.0,0.9,0.9473684210526316,30
+STAI-6,Window-level,Phase 3,Random Forest,macro avg,0.5,0.45,0.4736842105263158,30
+STAI-6,Window-level,Phase 3,Random Forest,weighted avg,1.0,0.9,0.9473684210526316,30
+STAI-6,Participant-phase majority vote,Phase 3,Random Forest,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 3,Random Forest,Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 3,Random Forest,macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 3,Random Forest,weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 3,SVM (RBF),No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 3,SVM (RBF),Anxiety increased,1.0,1.0,1.0,30
+STAI-6,Window-level,Phase 3,SVM (RBF),macro avg,0.5,0.5,0.5,30
+STAI-6,Window-level,Phase 3,SVM (RBF),weighted avg,1.0,1.0,1.0,30
+STAI-6,Participant-phase majority vote,Phase 3,SVM (RBF),No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 3,SVM (RBF),Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 3,SVM (RBF),macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 3,SVM (RBF),weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 3,SVM (Linear),No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 3,SVM (Linear),Anxiety increased,1.0,1.0,1.0,30
+STAI-6,Window-level,Phase 3,SVM (Linear),macro avg,0.5,0.5,0.5,30
+STAI-6,Window-level,Phase 3,SVM (Linear),weighted avg,1.0,1.0,1.0,30
+STAI-6,Participant-phase majority vote,Phase 3,SVM (Linear),No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 3,SVM (Linear),Anxiety increased,1.0,1.0,1.0,8
+STAI-6,Participant-phase majority vote,Phase 3,SVM (Linear),macro avg,0.5,0.5,0.5,8
+STAI-6,Participant-phase majority vote,Phase 3,SVM (Linear),weighted avg,1.0,1.0,1.0,8
+STAI-6,Window-level,Phase 3,XGBoost,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Window-level,Phase 3,XGBoost,Anxiety increased,1.0,0.6666666666666666,0.8,30
+STAI-6,Window-level,Phase 3,XGBoost,macro avg,0.5,0.3333333333333333,0.4,30
+STAI-6,Window-level,Phase 3,XGBoost,weighted avg,1.0,0.6666666666666666,0.8,30
+STAI-6,Participant-phase majority vote,Phase 3,XGBoost,No anxiety increase,0.0,0.0,0.0,0
+STAI-6,Participant-phase majority vote,Phase 3,XGBoost,Anxiety increased,1.0,0.75,0.8571428571428571,8
+STAI-6,Participant-phase majority vote,Phase 3,XGBoost,macro avg,0.5,0.375,0.42857142857142855,8
+STAI-6,Participant-phase majority vote,Phase 3,XGBoost,weighted avg,1.0,0.75,0.8571428571428571,8
+STAI-20,Window-level,All phases,KNN,No anxiety increase,0.0,0.0,0.0,54
+STAI-20,Window-level,All phases,KNN,Anxiety increased,0.8036363636363636,1.0,0.8911290322580644,221
+STAI-20,Window-level,All phases,KNN,macro avg,0.4018181818181818,0.5,0.4455645161290322,275
+STAI-20,Window-level,All phases,KNN,weighted avg,0.6458314049586776,0.8036363636363636,0.7161436950146627,275
+STAI-20,Participant-phase majority vote,All phases,KNN,No anxiety increase,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,All phases,KNN,Anxiety increased,0.6666666666666666,1.0,0.8,14
+STAI-20,Participant-phase majority vote,All phases,KNN,macro avg,0.3333333333333333,0.5,0.4,21
+STAI-20,Participant-phase majority vote,All phases,KNN,weighted avg,0.44444444444444436,0.6666666666666666,0.5333333333333334,21
+STAI-20,Window-level,All phases,LDA,No anxiety increase,0.0,0.0,0.0,54
+STAI-20,Window-level,All phases,LDA,Anxiety increased,0.8036363636363636,1.0,0.8911290322580644,221
+STAI-20,Window-level,All phases,LDA,macro avg,0.4018181818181818,0.5,0.4455645161290322,275
+STAI-20,Window-level,All phases,LDA,weighted avg,0.6458314049586776,0.8036363636363636,0.7161436950146627,275
+STAI-20,Participant-phase majority vote,All phases,LDA,No anxiety increase,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,All phases,LDA,Anxiety increased,0.6666666666666666,1.0,0.8,14
+STAI-20,Participant-phase majority vote,All phases,LDA,macro avg,0.3333333333333333,0.5,0.4,21
+STAI-20,Participant-phase majority vote,All phases,LDA,weighted avg,0.44444444444444436,0.6666666666666666,0.5333333333333334,21
+STAI-20,Window-level,All phases,Random Forest,No anxiety increase,0.34615384615384615,0.3333333333333333,0.33962264150943394,54
+STAI-20,Window-level,All phases,Random Forest,Anxiety increased,0.8385650224215246,0.8461538461538461,0.8423423423423423,221
+STAI-20,Window-level,All phases,Random Forest,macro avg,0.5923594342876854,0.5897435897435898,0.5909824919258881,275
+STAI-20,Window-level,All phases,Random Forest,weighted avg,0.7418733732635077,0.7454545454545455,0.743626473815153,275
+STAI-20,Participant-phase majority vote,All phases,Random Forest,No anxiety increase,1.0,0.42857142857142855,0.6,7
+STAI-20,Participant-phase majority vote,All phases,Random Forest,Anxiety increased,0.7777777777777778,1.0,0.8750000000000001,14
+STAI-20,Participant-phase majority vote,All phases,Random Forest,macro avg,0.8888888888888888,0.7142857142857143,0.7375,21
+STAI-20,Participant-phase majority vote,All phases,Random Forest,weighted avg,0.8518518518518519,0.8095238095238095,0.7833333333333334,21
+STAI-20,Window-level,All phases,SVM (RBF),No anxiety increase,0.0,0.0,0.0,54
+STAI-20,Window-level,All phases,SVM (RBF),Anxiety increased,0.8036363636363636,1.0,0.8911290322580644,221
+STAI-20,Window-level,All phases,SVM (RBF),macro avg,0.4018181818181818,0.5,0.4455645161290322,275
+STAI-20,Window-level,All phases,SVM (RBF),weighted avg,0.6458314049586776,0.8036363636363636,0.7161436950146627,275
+STAI-20,Participant-phase majority vote,All phases,SVM (RBF),No anxiety increase,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,All phases,SVM (RBF),Anxiety increased,0.6666666666666666,1.0,0.8,14
+STAI-20,Participant-phase majority vote,All phases,SVM (RBF),macro avg,0.3333333333333333,0.5,0.4,21
+STAI-20,Participant-phase majority vote,All phases,SVM (RBF),weighted avg,0.44444444444444436,0.6666666666666666,0.5333333333333334,21
+STAI-20,Window-level,All phases,SVM (Linear),No anxiety increase,0.0,0.0,0.0,54
+STAI-20,Window-level,All phases,SVM (Linear),Anxiety increased,0.8036363636363636,1.0,0.8911290322580644,221
+STAI-20,Window-level,All phases,SVM (Linear),macro avg,0.4018181818181818,0.5,0.4455645161290322,275
+STAI-20,Window-level,All phases,SVM (Linear),weighted avg,0.6458314049586776,0.8036363636363636,0.7161436950146627,275
+STAI-20,Participant-phase majority vote,All phases,SVM (Linear),No anxiety increase,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,All phases,SVM (Linear),Anxiety increased,0.6666666666666666,1.0,0.8,14
+STAI-20,Participant-phase majority vote,All phases,SVM (Linear),macro avg,0.3333333333333333,0.5,0.4,21
+STAI-20,Participant-phase majority vote,All phases,SVM (Linear),weighted avg,0.44444444444444436,0.6666666666666666,0.5333333333333334,21
+STAI-20,Window-level,All phases,XGBoost,No anxiety increase,0.21621621621621623,0.5925925925925926,0.31683168316831684,54
+STAI-20,Window-level,All phases,XGBoost,Anxiety increased,0.8267716535433071,0.4751131221719457,0.603448275862069,221
+STAI-20,Window-level,All phases,XGBoost,macro avg,0.5214939348797616,0.5338528573822692,0.4601399795151929,275
+STAI-20,Window-level,All phases,XGBoost,weighted avg,0.7068807676681693,0.49818181818181817,0.5471671994785685,275
+STAI-20,Participant-phase majority vote,All phases,XGBoost,No anxiety increase,0.45454545454545453,0.7142857142857143,0.5555555555555556,7
+STAI-20,Participant-phase majority vote,All phases,XGBoost,Anxiety increased,0.8,0.5714285714285714,0.6666666666666666,14
+STAI-20,Participant-phase majority vote,All phases,XGBoost,macro avg,0.6272727272727273,0.6428571428571428,0.6111111111111112,21
+STAI-20,Participant-phase majority vote,All phases,XGBoost,weighted avg,0.6848484848484849,0.6190476190476191,0.6296296296296295,21
+STAI-20,Window-level,Phase 1,KNN,No anxiety increase,0.0,0.0,0.0,54
+STAI-20,Window-level,Phase 1,KNN,Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 1,KNN,macro avg,0.0,0.0,0.0,54
+STAI-20,Window-level,Phase 1,KNN,weighted avg,0.0,0.0,0.0,54
+STAI-20,Participant-phase majority vote,Phase 1,KNN,No anxiety increase,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,Phase 1,KNN,Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 1,KNN,macro avg,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,Phase 1,KNN,weighted avg,0.0,0.0,0.0,7
+STAI-20,Window-level,Phase 1,LDA,No anxiety increase,0.0,0.0,0.0,54
+STAI-20,Window-level,Phase 1,LDA,Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 1,LDA,macro avg,0.0,0.0,0.0,54
+STAI-20,Window-level,Phase 1,LDA,weighted avg,0.0,0.0,0.0,54
+STAI-20,Participant-phase majority vote,Phase 1,LDA,No anxiety increase,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,Phase 1,LDA,Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 1,LDA,macro avg,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,Phase 1,LDA,weighted avg,0.0,0.0,0.0,7
+STAI-20,Window-level,Phase 1,Random Forest,No anxiety increase,1.0,0.3333333333333333,0.5,54
+STAI-20,Window-level,Phase 1,Random Forest,Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 1,Random Forest,macro avg,0.5,0.16666666666666666,0.25,54
+STAI-20,Window-level,Phase 1,Random Forest,weighted avg,1.0,0.3333333333333333,0.5,54
+STAI-20,Participant-phase majority vote,Phase 1,Random Forest,No anxiety increase,1.0,0.42857142857142855,0.6,7
+STAI-20,Participant-phase majority vote,Phase 1,Random Forest,Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 1,Random Forest,macro avg,0.5,0.21428571428571427,0.3,7
+STAI-20,Participant-phase majority vote,Phase 1,Random Forest,weighted avg,1.0,0.42857142857142855,0.6,7
+STAI-20,Window-level,Phase 1,SVM (RBF),No anxiety increase,0.0,0.0,0.0,54
+STAI-20,Window-level,Phase 1,SVM (RBF),Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 1,SVM (RBF),macro avg,0.0,0.0,0.0,54
+STAI-20,Window-level,Phase 1,SVM (RBF),weighted avg,0.0,0.0,0.0,54
+STAI-20,Participant-phase majority vote,Phase 1,SVM (RBF),No anxiety increase,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,Phase 1,SVM (RBF),Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 1,SVM (RBF),macro avg,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,Phase 1,SVM (RBF),weighted avg,0.0,0.0,0.0,7
+STAI-20,Window-level,Phase 1,SVM (Linear),No anxiety increase,0.0,0.0,0.0,54
+STAI-20,Window-level,Phase 1,SVM (Linear),Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 1,SVM (Linear),macro avg,0.0,0.0,0.0,54
+STAI-20,Window-level,Phase 1,SVM (Linear),weighted avg,0.0,0.0,0.0,54
+STAI-20,Participant-phase majority vote,Phase 1,SVM (Linear),No anxiety increase,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,Phase 1,SVM (Linear),Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 1,SVM (Linear),macro avg,0.0,0.0,0.0,7
+STAI-20,Participant-phase majority vote,Phase 1,SVM (Linear),weighted avg,0.0,0.0,0.0,7
+STAI-20,Window-level,Phase 1,XGBoost,No anxiety increase,1.0,0.5925925925925926,0.7441860465116279,54
+STAI-20,Window-level,Phase 1,XGBoost,Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 1,XGBoost,macro avg,0.5,0.2962962962962963,0.37209302325581395,54
+STAI-20,Window-level,Phase 1,XGBoost,weighted avg,1.0,0.5925925925925926,0.7441860465116279,54
+STAI-20,Participant-phase majority vote,Phase 1,XGBoost,No anxiety increase,1.0,0.7142857142857143,0.8333333333333333,7
+STAI-20,Participant-phase majority vote,Phase 1,XGBoost,Anxiety increased,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 1,XGBoost,macro avg,0.5,0.35714285714285715,0.41666666666666663,7
+STAI-20,Participant-phase majority vote,Phase 1,XGBoost,weighted avg,1.0,0.7142857142857143,0.8333333333333333,7
+STAI-20,Window-level,Phase 2,KNN,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 2,KNN,Anxiety increased,1.0,1.0,1.0,193
+STAI-20,Window-level,Phase 2,KNN,macro avg,0.5,0.5,0.5,193
+STAI-20,Window-level,Phase 2,KNN,weighted avg,1.0,1.0,1.0,193
+STAI-20,Participant-phase majority vote,Phase 2,KNN,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 2,KNN,Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 2,KNN,macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 2,KNN,weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 2,LDA,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 2,LDA,Anxiety increased,1.0,1.0,1.0,193
+STAI-20,Window-level,Phase 2,LDA,macro avg,0.5,0.5,0.5,193
+STAI-20,Window-level,Phase 2,LDA,weighted avg,1.0,1.0,1.0,193
+STAI-20,Participant-phase majority vote,Phase 2,LDA,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 2,LDA,Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 2,LDA,macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 2,LDA,weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 2,Random Forest,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 2,Random Forest,Anxiety increased,1.0,0.8393782383419689,0.9126760563380282,193
+STAI-20,Window-level,Phase 2,Random Forest,macro avg,0.5,0.41968911917098445,0.4563380281690141,193
+STAI-20,Window-level,Phase 2,Random Forest,weighted avg,1.0,0.8393782383419689,0.9126760563380282,193
+STAI-20,Participant-phase majority vote,Phase 2,Random Forest,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 2,Random Forest,Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 2,Random Forest,macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 2,Random Forest,weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 2,SVM (RBF),No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 2,SVM (RBF),Anxiety increased,1.0,1.0,1.0,193
+STAI-20,Window-level,Phase 2,SVM (RBF),macro avg,0.5,0.5,0.5,193
+STAI-20,Window-level,Phase 2,SVM (RBF),weighted avg,1.0,1.0,1.0,193
+STAI-20,Participant-phase majority vote,Phase 2,SVM (RBF),No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 2,SVM (RBF),Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 2,SVM (RBF),macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 2,SVM (RBF),weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 2,SVM (Linear),No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 2,SVM (Linear),Anxiety increased,1.0,1.0,1.0,193
+STAI-20,Window-level,Phase 2,SVM (Linear),macro avg,0.5,0.5,0.5,193
+STAI-20,Window-level,Phase 2,SVM (Linear),weighted avg,1.0,1.0,1.0,193
+STAI-20,Participant-phase majority vote,Phase 2,SVM (Linear),No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 2,SVM (Linear),Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 2,SVM (Linear),macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 2,SVM (Linear),weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 2,XGBoost,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 2,XGBoost,Anxiety increased,1.0,0.45077720207253885,0.6214285714285714,193
+STAI-20,Window-level,Phase 2,XGBoost,macro avg,0.5,0.22538860103626943,0.3107142857142857,193
+STAI-20,Window-level,Phase 2,XGBoost,weighted avg,1.0,0.45077720207253885,0.6214285714285714,193
+STAI-20,Participant-phase majority vote,Phase 2,XGBoost,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 2,XGBoost,Anxiety increased,1.0,0.42857142857142855,0.6,7
+STAI-20,Participant-phase majority vote,Phase 2,XGBoost,macro avg,0.5,0.21428571428571427,0.3,7
+STAI-20,Participant-phase majority vote,Phase 2,XGBoost,weighted avg,1.0,0.42857142857142855,0.6,7
+STAI-20,Window-level,Phase 3,KNN,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 3,KNN,Anxiety increased,1.0,1.0,1.0,28
+STAI-20,Window-level,Phase 3,KNN,macro avg,0.5,0.5,0.5,28
+STAI-20,Window-level,Phase 3,KNN,weighted avg,1.0,1.0,1.0,28
+STAI-20,Participant-phase majority vote,Phase 3,KNN,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 3,KNN,Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 3,KNN,macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 3,KNN,weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 3,LDA,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 3,LDA,Anxiety increased,1.0,1.0,1.0,28
+STAI-20,Window-level,Phase 3,LDA,macro avg,0.5,0.5,0.5,28
+STAI-20,Window-level,Phase 3,LDA,weighted avg,1.0,1.0,1.0,28
+STAI-20,Participant-phase majority vote,Phase 3,LDA,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 3,LDA,Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 3,LDA,macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 3,LDA,weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 3,Random Forest,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 3,Random Forest,Anxiety increased,1.0,0.8928571428571429,0.9433962264150945,28
+STAI-20,Window-level,Phase 3,Random Forest,macro avg,0.5,0.44642857142857145,0.47169811320754723,28
+STAI-20,Window-level,Phase 3,Random Forest,weighted avg,1.0,0.8928571428571429,0.9433962264150945,28
+STAI-20,Participant-phase majority vote,Phase 3,Random Forest,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 3,Random Forest,Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 3,Random Forest,macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 3,Random Forest,weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 3,SVM (RBF),No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 3,SVM (RBF),Anxiety increased,1.0,1.0,1.0,28
+STAI-20,Window-level,Phase 3,SVM (RBF),macro avg,0.5,0.5,0.5,28
+STAI-20,Window-level,Phase 3,SVM (RBF),weighted avg,1.0,1.0,1.0,28
+STAI-20,Participant-phase majority vote,Phase 3,SVM (RBF),No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 3,SVM (RBF),Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 3,SVM (RBF),macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 3,SVM (RBF),weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 3,SVM (Linear),No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 3,SVM (Linear),Anxiety increased,1.0,1.0,1.0,28
+STAI-20,Window-level,Phase 3,SVM (Linear),macro avg,0.5,0.5,0.5,28
+STAI-20,Window-level,Phase 3,SVM (Linear),weighted avg,1.0,1.0,1.0,28
+STAI-20,Participant-phase majority vote,Phase 3,SVM (Linear),No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 3,SVM (Linear),Anxiety increased,1.0,1.0,1.0,7
+STAI-20,Participant-phase majority vote,Phase 3,SVM (Linear),macro avg,0.5,0.5,0.5,7
+STAI-20,Participant-phase majority vote,Phase 3,SVM (Linear),weighted avg,1.0,1.0,1.0,7
+STAI-20,Window-level,Phase 3,XGBoost,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Window-level,Phase 3,XGBoost,Anxiety increased,1.0,0.6428571428571429,0.782608695652174,28
+STAI-20,Window-level,Phase 3,XGBoost,macro avg,0.5,0.32142857142857145,0.391304347826087,28
+STAI-20,Window-level,Phase 3,XGBoost,weighted avg,1.0,0.6428571428571429,0.782608695652174,28
+STAI-20,Participant-phase majority vote,Phase 3,XGBoost,No anxiety increase,0.0,0.0,0.0,0
+STAI-20,Participant-phase majority vote,Phase 3,XGBoost,Anxiety increased,1.0,0.7142857142857143,0.8333333333333333,7
+STAI-20,Participant-phase majority vote,Phase 3,XGBoost,macro avg,0.5,0.35714285714285715,0.41666666666666663,7
+STAI-20,Participant-phase majority vote,Phase 3,XGBoost,weighted avg,1.0,0.7142857142857143,0.8333333333333333,7

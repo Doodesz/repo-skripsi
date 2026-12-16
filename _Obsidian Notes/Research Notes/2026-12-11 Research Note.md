@@ -140,3 +140,101 @@ This inventory records the working tree **before this documentation update**. Gi
 - The primary-data evaluation artifact is recorded in [[2026-12-11 Primary Data STAI Evaluation Outputs]]. Its headline limitation remains that 2,344 of 2,346 metric windows are incomplete and predictions were still produced after non-finite features were replaced with zero; treat the reported scores as preliminary diagnostics, not validated transfer performance.
 - [[2026-12-10 Research Note]] records FIR-rate adaptation, ACC timestamp-gap measurements, and distinctions between the WESAD, primary-data, and watch-windowing paths.
 - See [[Scripts Pipeline Evolution (1st to 6th Try)]] and [[Data Artefacts Overview]] for the updated source and output inventories.
+
+## 9. Final A–E Comparison and Research Interpretation
+
+This section supersedes earlier recommendations in this note to make complete/model-ready windows the primary result. The final research decision is **not** to run another ready-only accuracy analysis. All results below use the existing phase-aware protocol, which scores every eligible window and retains the `model_ready` flag for interpretation.
+
+### Final modality comparisons
+
+The TEMP target for the final A–E comparison is 1/30 Hz. A and B use the three-modality WESAD model; B differs by reconstructing ACC gaps with PCHIP. C–E are separately trained minimum-modality models:
+
+| Variant | Modalities | Best STAI-6 window result | Best STAI-20 window result | Eligible windows marked model-ready |
+| --- | --- | --- | --- | ---: |
+| A | ACC + EDA + TEMP | 0.532 accuracy (KNN; balanced accuracy 0.500) | 0.529 accuracy (RBF SVM; balanced accuracy 0.500) | 48 / 2,346 |
+| B | ACC + EDA + TEMP; ACC gaps reconstructed with PCHIP | 0.532 accuracy (KNN; balanced accuracy 0.500) | 0.529 accuracy (RBF SVM; balanced accuracy 0.500) | 2,110 / 2,346 |
+| C | EDA + TEMP (no ACC) | 0.603 accuracy / 0.605 balanced accuracy (LDA) | 0.565 accuracy / 0.564 balanced accuracy (LDA) | 2,110 / 2,346 |
+| D | ACC + TEMP (no EDA) | 0.532 accuracy (constant-class KNN; balanced accuracy 0.500); best balanced accuracy 0.503 (XGBoost) | 0.531 accuracy (XGBoost; balanced accuracy 0.506) | 118 / 2,346 |
+| E | ACC + EDA (no TEMP) | 0.544 accuracy / 0.521 balanced accuracy (Random Forest) | 0.545 accuracy / 0.537 balanced accuracy (XGBoost) | 54 / 2,346 |
+
+These are **window-level** estimates over 2,346 eligible windows from 12 participants; 374 phase-contained windows are excluded for invalid EDA in `dionisiuspa` and `risangd`. Each person contributes many overlapping windows, so the window count does not represent independent participants. On C's participant-phase majority-vote results, LDA achieves 0.722 accuracy / 0.731 balanced accuracy for STAI-6 and 0.667 / 0.688 for STAI-20. Each target has only 36 participant-phase units (12 people × 3 phases), so these remain repeated observations rather than 36 independent participants.
+
+### Findings and limits
+
+1. **C is the strongest observed primary-data variant.** EDA+TEMP performs better than A/B and the other pairs on these stored metrics. This is consistent with ACC adding little useful information, or adding domain-mismatched signal, for the current seated SCWT protocol. It does not isolate a causal effect: C uses a separately trained two-modality model, so both modality set and fitted model change.
+2. **ACC PCHIP improves the completeness flag, not the measured all-window accuracy.** B raises model-ready eligible windows from 48 to 2,110 while A/B accuracy and balanced-accuracy results remain very similar. This suggests artificially filling ACC gaps did not materially improve the current all-window scores. Since the evaluator scores not-ready windows too, this is not proof that interpolation has zero value for fully observed inputs, and it is not a controlled ready-only test.
+3. **The cross-protocol explanation is plausible, not proven.** WESAD's anxiety-related labels arise in a dataset collected around the Trier Social Stress Test (TSST); the primary study uses a computerized Stroop Color-Word Test (SCWT). In the user's protocol, participants remain seated and some keep the wrist/hand nearly still, unlike a presentation-style task that can involve standing and gestures. That difference could cause ACC feature distribution shift. It could also contribute to participants reporting no STAI increase, but the current results do not prove either mechanism. Avoid describing SCWT as universally non-stressful; its effect can differ by participant.
+4. **STAI change is heterogeneous.** Several participants did not report an increase, and the post-versus-pre labels are participant-level self-report labels assigned to many windows. Sensor patterns need not align with every participant's perceived stress/anxiety response.
+5. **The evaluation is exploratory transfer evidence, not clinical or deployment validation.** The 12 evaluated participants, repeated overlapping windows, two correlated STAI targets, phase-1 all-class-0 baseline labels, and possible WESAD-to-SCWT domain shift constrain interpretation. Pooled window accuracy alone can hide class collapse; balanced accuracy, per-subject tables, and participant-phase outputs should be read alongside it.
+6. **No further ready-only score is planned for this thesis analysis.** The B result is considered sufficient evidence for the practical conclusion that reconstructing missing ACC intervals does not meaningfully improve the present all-window model scores.
+
+### Signal-processing rationale (final pipeline)
+
+- **Frequency/time alignment:** `1_fs_sync.ipynb` merges each participant's raw CSVs and reconstructs nominal 25 Hz ACC timestamps within HAL-delivered batches. The WESAD training pipeline separately resamples sensor signals to the chosen target rates. In the final TEMP model bundle, the raw WESAD TEMP samples are resampled to exactly `Fraction(1, 30)`, matching the primary-data 30-second grid.
+- **TEMP:** Primary TEMP is approximately one reading per 60 seconds. Linear interpolation onto a 30-second grid inserts a midpoint so a nominal 60-second window can contain at least two TEMP samples. This is a grid-density choice; it does **not** add independent physiological information. Interpolation does not extrapolate beyond recorded endpoints.
+- **EDA:** The primary pipeline uses PCHIP for internal gaps created by TDM sensor scheduling. It is chosen as a shape-preserving method to reduce the risk of cubic overshoot; reconstructed values remain estimates, not measured data. It does not extrapolate beyond the first/last recorded EDA sample.
+- **ACC:** A leaves raw ACC gaps as observed; B applies PCHIP to the ACC axes to form a comparison variant. Other missing signal gaps remain observed/flagged rather than universally receiving artificial values.
+- **Windowing and evaluation:** 60-second windows advance every 6 seconds. Windows that straddle phase boundaries are removed. Phase 1 uses pre-STAI, phases 2 and 3 use post-versus-pre STAI. `EXCLUDED_PARTICIPANTS` keeps `dionisiuspa` and `risangd` visible in audit output but excludes them from performance metrics.
+
+### Recommendations for future studies
+
+1. **Test continuous acquisition for the chosen sensors.** If the hardware and study design permit, acquire a single sensor (or a smaller simultaneous sensor set) continuously rather than cycling modalities with TDM. This may reduce scheduling gaps and simplify alignment; validate battery, SDK, and device constraints before choosing it.
+2. **Compare elicitation protocols under a controlled design.** If scientifically and ethically appropriate, compare SCWT and a TSST-style protocol with matched participants, synchronized measurements, and pre/post STAI. Record seated/standing posture and task events so the ACC hypothesis can be tested rather than inferred.
+3. **For future model transfer, collect data representative of intended deployment.** Include participant diversity, task intensity, sensor placement, and repeated sessions; use participant-disjoint validation and report uncertainty at the participant level.
+
+### Reproducible result check
+
+[`7_conclusions_n_findings.ipynb`](../../Scripts/6th%20try/primary_data_processing/7_conclusions_n_findings.ipynb) reads the saved A–E metrics, phase-window audits, WESAD LOSO summaries, and TEMP-grid outputs; it asserts shared evaluation counts, exclusions, participant totals, and 30-second TEMP spacing. It intentionally does not calculate accuracy restricted to model-ready rows.
+
+See [[Research Summary]] for the full repository map, 6th-try workflow, final findings, and artifact paths.
+
+## 10. 50% Window-Overlap Experiment
+
+A separate A–E pipeline was run with the window length unchanged at 60 seconds and the hop increased from 6 to 30 seconds. This changes overlap from 90% to 50%. Four new WESAD model sets were trained: A/B share the three-modality model because B changes only primary ACC reconstruction; C, D, and E use their respective modality-pair models. The primary signals, filters, feature definitions, labels, exclusions, standardization approach, and all-eligible-window evaluation were otherwise kept aligned with the previous pipeline.
+
+The primary evaluation produced **613 candidate windows**, **540 phase-contained windows**, and **466 scored windows from 12 participants** per variant. The prior 6-second-hop run scored 2,346 windows, so the new run has about 80% fewer scored windows. Seventy-four windows were excluded for invalid EDA; readiness counts were A 11, B 422, C 422, D 26, and E 12. As before, scores include not-ready windows; this is not a ready-only evaluation.
+
+| Variant | STAI-6 best accuracy / best balanced accuracy | STAI-20 best accuracy / best balanced accuracy |
+| --- | --- | --- |
+| A | 0.543 RF / 0.520 RF | 0.511 RF / 0.527 RF |
+| B | 0.545 RF / 0.521 RF | 0.504 RF / 0.521 RF |
+| C | 0.633 XGBoost / 0.628 XGBoost | 0.601 XGBoost / 0.605 XGBoost |
+| D | 0.537 KNN / 0.500 KNN | 0.526 RBF SVM / 0.500 KNN |
+| E | 0.571 XGBoost / 0.549 XGBoost | 0.509 RF / 0.526 RF |
+
+C (EDA+TEMP) remains the strongest pairwise result under 50% overlap. Relative to the 6-second-hop comparison, its best window-level accuracy and balanced accuracy both increase for STAI-6 and STAI-20. A/B remain near chance, and B's ACC PCHIP still does not materially change the all-window score compared with A. Readiness for B/C remains much higher than A because of ACC-gap reconstruction, not because the windows are independently more informative.
+
+The C participant-phase majority-vote results are 0.722 accuracy / 0.738 balanced accuracy for STAI-6 and 0.667 / 0.701 for STAI-20, based on 36 participant-phase units from 12 people. These are repeated observations, not 36 independent participants.
+
+Interpretation caveat: this is a retrained-windowing sensitivity experiment, not just a re-scoring of the previous models. Both the WESAD training windows and primary-data windows use a 30-second hop in the new run. Fewer overlapping windows reduce redundant examples, but primary-data performance can change due to the new training samples, changed evaluation sample set, and small-cohort variability; the score differences do not establish that 50% overlap is intrinsically superior.
+
+The reproducible outputs and 6-second-hop comparison are saved in [`7_conclusions_n_findings_shift_50.ipynb`](../../Scripts/6th%20try/primary_data_processing_window_shift_50/7_conclusions_n_findings_shift_50.ipynb). The new training notebooks and all A–E primary pipeline notebooks are under `Scripts/6th try/2class_window_shift_50/` and `Scripts/6th try/primary_data_processing_window_shift_50/`.
+
+## 11. STAI-increase-only participant evaluation
+
+An additional evaluation cell was added and executed in all ten A–E evaluation notebooks: the original 6-second-hop pipeline and the 50%-overlap pipeline. For each target separately, participants with a zero post-versus-pre STAI delta were removed from **all** their phases. The post-delta label is used for both phases 2 and 3. This is an outcome-conditioned responder subgroup analysis, not a replacement for the all-participant results above.
+
+The STAI-6 cohort retains 8 participants (1,566 windows in the original pipeline; 311 at 50% overlap). The STAI-20 cohort retains 7 participants (1,385 and 275 windows, respectively). The no-increase lists are `adwa`, `ajiw`, `astrid`, and `lisbet` for STAI-6; STAI-20 additionally excludes `apadmai`. `dionisiuspa` is also labeled no-increase but was already omitted from the metric cohort because of invalid EDA.
+
+| Pipeline | Variant | STAI-6 best window accuracy (model) / best balanced accuracy (model) | STAI-20 best window accuracy (model) / best balanced accuracy (model) |
+| --- | --- | --- | --- |
+| Original | A | 0.798 KNN / 0.521 Random Forest | 0.798 KNN / 0.545 Random Forest |
+| Original | B | 0.798 KNN / 0.522 Random Forest | 0.798 KNN / 0.542 Random Forest |
+| Original | C (EDA+TEMP) | 0.750 RBF SVM / 0.703 LDA | 0.748 Linear SVM / 0.680 LDA |
+| Original | D | 0.798 KNN / 0.528 XGBoost | 0.798 KNN / 0.529 XGBoost |
+| Original | E | 0.798 KNN / 0.592 XGBoost | 0.798 KNN / 0.594 XGBoost |
+| 50% overlap | A | 0.804 KNN / 0.582 Random Forest | 0.804 KNN / 0.590 Random Forest |
+| 50% overlap | B | 0.804 KNN / 0.588 Random Forest | 0.804 KNN / 0.592 Random Forest |
+| 50% overlap | C (EDA+TEMP) | 0.775 LDA / 0.758 XGBoost | 0.775 LDA / 0.742 XGBoost |
+| 50% overlap | D | 0.804 KNN / 0.500 KNN | 0.804 KNN / 0.500 KNN |
+| 50% overlap | E | 0.804 KNN / 0.629 XGBoost | 0.804 KNN / 0.627 XGBoost |
+
+### Interpretation
+
+The raw-accuracy increase is not, by itself, evidence that the models improved. In the filtered window cohorts, class 1 makes up 79.8% of original-pipeline windows and 80.4% of 50%-overlap windows. For A, B, D, and E, the highest raw accuracy is a constant class-1 KNN prediction and exactly matches that prevalence; its balanced accuracy is 0.500 in most of these cases. Report class balance and balanced accuracy alongside raw accuracy.
+
+C (EDA+TEMP) is the noteworthy subgroup result: its best all-phase window balanced accuracy is 0.703/0.680 for STAI-6/STAI-20 in the original pipeline and 0.758/0.742 at 50% overlap. Its participant-phase majority-vote results are 0.833 accuracy / 0.844 balanced accuracy and 0.810 / 0.821 in the original pipeline; at 50% overlap they are 0.875 / 0.875 and 0.857 / 0.857. These results suggest possible phase discrimination among participants who reported an increase, but the filtered cohorts contain only 8 and 7 people, and their repeated windows/phases are not independent. This does not establish improved performance on the full participant population.
+
+By construction, phase 1 in this responder cohort has only class 0, while phases 2 and 3 have only class 1. Per-phase balanced accuracy therefore reduces to recall for that phase's sole class; use all-phase balanced accuracy for two-class subgroup discrimination. The warnings about predictions from a class absent in a phase's ground truth are expected under this setup.
+
+Each notebook saves six filtered evaluation CSVs in a new `stai_increase_only/` subfolder inside its existing variant output directory. The original evaluation CSVs were verified unchanged. The ten notebook cells and their rendered tables are under `Scripts/6th try/primary_data_processing/` and `Scripts/6th try/primary_data_processing_window_shift_50/`.

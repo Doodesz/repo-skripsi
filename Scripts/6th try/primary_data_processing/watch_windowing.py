@@ -330,7 +330,9 @@ def _extract_subject(
         ]
 
     output_dir.mkdir(parents=True, exist_ok=True)
-    output_path = output_dir / f"{csv_path.stem}_60s_shift6s.pkl"
+    output_path = output_dir / (
+        f"{csv_path.stem}_{window_length_s:g}s_shift{window_shift_s:g}s.pkl"
+    )
     results.to_pickle(output_path)
     return results, output_path
 

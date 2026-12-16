@@ -956,3 +956,65 @@ The notebook's full per-window outputs are preserved in CSV rather than duplicat
 - `Data/Primary Data/Evaluation/subject_phase_boundaries.csv` — selected phase-boundary timestamps and elapsed-time intervals.
 
 These are the canonical full-resolution records; the tables above summarize the notebook outputs in a readable form.
+
+## TEMP 1/30 Hz retraining and A/B primary-data rerun
+
+The TEMP target was changed from 1/5 Hz to exactly `Fraction(1, 30)` in a separate sliced-sensor WESAD training notebook. The new training data and six saved model artifacts are isolated under `Data/6th try/2class_F_S/Sliced_sensor_modals_TEMP_1_30/` and `Models/6th try/2class_F_S/Sliced_sensor_modals_TEMP_1_30/`; the previous 1/5 Hz model bundle remains separate.
+
+Both primary-data variants now linearly interpolate TEMP onto a 30-second grid, without extrapolating beyond observed samples:
+
+- A (existing ACC handling): `Reconstructed_TEMP_1_30/`, `Filtered_TEMP_1_30/`, `Windowed_TEMP_1_30/`, `Standardized_TEMP_1_30/`, and `Inference/TEMP_1_30/`.
+- B (ACC PCHIP): `Reconstructed_ACC_PCHIP_TEMP_1_30/`, `Filtered_ACC_PCHIP_TEMP_1_30/`, `Windowed_ACC_PCHIP_TEMP_1_30/`, `Standardized_ACC_PCHIP_TEMP_1_30/`, and `Inference/ACC_PCHIP_TEMP_1_30/`.
+
+The reconstructed files for all 14 participants have 30,000 ms TEMP spacing; each has 34–54 TEMP samples. The evaluation audit contains 3,033 candidate windows, 2,720 phase-contained windows, and 2,346 eligible accuracy windows after 374 invalid-EDA windows were removed. The existing participant exclusions (`dionisiuspa`, `risangd`) remain in effect.
+
+| Variant | Model-ready eligible windows | STAI-6 window accuracy (RF / XGBoost) | STAI-20 window accuracy (RF / XGBoost) |
+| --- | ---: | ---: | ---: |
+| A: existing ACC handling | 48 / 2,346 | 0.4676 / 0.4668 | 0.5188 / 0.4906 |
+| B: ACC PCHIP | 2,110 / 2,346 | 0.4714 / 0.4663 | 0.5175 / 0.4902 |
+
+These are the notebook's all-phase, window-level metrics. **They include every eligible window regardless of `model_ready`**; predictions are also produced for incomplete rows. Thus the A/B scores are not a complete-feature-only comparison. B substantially increases complete-feature coverage, but 236 eligible windows remain not model-ready, mostly because EDA does not extend to those window boundaries. Use the `model_ready` flag when interpreting these scores.
+
+| Variant | Target | Model | Accuracy | Balanced accuracy | Macro F1 |
+| --- | --- | --- | ---: | ---: | ---: |
+| A | STAI-6 | KNN | 0.5324 | 0.5000 | 0.3474 |
+| A | STAI-6 | LDA | 0.5324 | 0.5000 | 0.3474 |
+| A | STAI-6 | Random Forest | 0.4676 | 0.4544 | 0.4370 |
+| A | STAI-6 | SVM (RBF) | 0.4676 | 0.5000 | 0.3186 |
+| A | STAI-6 | SVM (Linear) | 0.5324 | 0.5000 | 0.3474 |
+| A | STAI-6 | XGBoost | 0.4668 | 0.4601 | 0.4572 |
+| A | STAI-20 | KNN | 0.4710 | 0.5000 | 0.3202 |
+| A | STAI-20 | LDA | 0.4710 | 0.5000 | 0.3202 |
+| A | STAI-20 | Random Forest | 0.5188 | 0.5305 | 0.5041 |
+| A | STAI-20 | SVM (RBF) | 0.5290 | 0.5000 | 0.3460 |
+| A | STAI-20 | SVM (Linear) | 0.4710 | 0.5000 | 0.3202 |
+| A | STAI-20 | XGBoost | 0.4906 | 0.4964 | 0.4880 |
+| B | STAI-6 | KNN | 0.5324 | 0.5000 | 0.3474 |
+| B | STAI-6 | LDA | 0.5324 | 0.5000 | 0.3474 |
+| B | STAI-6 | Random Forest | 0.4714 | 0.4581 | 0.4402 |
+| B | STAI-6 | SVM (RBF) | 0.4676 | 0.5000 | 0.3186 |
+| B | STAI-6 | SVM (Linear) | 0.5324 | 0.5000 | 0.3474 |
+| B | STAI-6 | XGBoost | 0.4663 | 0.4599 | 0.4573 |
+| B | STAI-20 | KNN | 0.4710 | 0.5000 | 0.3202 |
+| B | STAI-20 | LDA | 0.4710 | 0.5000 | 0.3202 |
+| B | STAI-20 | Random Forest | 0.5175 | 0.5294 | 0.5023 |
+| B | STAI-20 | SVM (RBF) | 0.5290 | 0.5000 | 0.3460 |
+| B | STAI-20 | SVM (Linear) | 0.4710 | 0.5000 | 0.3202 |
+| B | STAI-20 | XGBoost | 0.4902 | 0.4958 | 0.4879 |
+
+The metrics barely change between A and B despite the large increase in model-ready windows. This means the current evaluation output should not be read as evidence that complete-window features improved accuracy; a separate evaluation restricted to `model_ready=True` would be needed for that comparison.
+
+Full evaluation CSVs are saved separately for each run:
+
+- A: `Data/Primary Data/Evaluation/TEMP_1_30/`
+- B: `Data/Primary Data/Evaluation/ACC_PCHIP_TEMP_1_30/`
+
+Each directory contains the full metrics, classification reports, confusion matrices, phase/window audit, participant-level summaries, Scheme B-style macro-subject accuracy, and per-subject accuracy tables.
+
+## STAI-increase-only subgroup evaluation
+
+The evaluation notebooks now contain a second cell that excludes, for each STAI target independently, participants whose post score did not exceed their pre score. Such participants are removed from all phases. The original and 50%-overlap results are saved separately under `stai_increase_only/`; this does not overwrite the all-participant CSVs listed above.
+
+For the A variant recorded in this note, the filtered window accuracy is 0.798 for both STAI-6 and STAI-20, while balanced accuracy is 0.500 for the top-accuracy KNN. The selected cohort's class-1 window prevalence is also 0.798, so the raw accuracy matches an always-class-1 prediction. For this reason, the increase should not be interpreted as a general model improvement. See the 2026-12-11 research note for the full A–E comparison, target-specific cohort sizes, balanced-accuracy results, and interpretation caveats.
+
+Filtered artifacts for this A evaluation are in `Data/Primary Data/Evaluation/TEMP_1_30/stai_increase_only/`; the corresponding 50%-overlap A artifacts are in `Data/Primary Data/Evaluation/TEMP_1_30_WINDOW_SHIFT_50/stai_increase_only/`. The same subfolder pattern is used for the other A–E variant directories.

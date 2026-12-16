@@ -1,0 +1,433 @@
+subject_id,phase,phase_name,ground_truth_period,target,model,true_class,predicted_class,class_1_window_fraction,windows
+FP_c360cbc2,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-6,KNN,1,1,1.0,131
+FP_c360cbc2,3,Phase 3,post,STAI-6,KNN,1,1,1.0,16
+adwa,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,34
+adwa,2,Phase 2,post,STAI-6,KNN,0,1,1.0,108
+adwa,3,Phase 3,post,STAI-6,KNN,0,1,1.0,15
+adwama,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,17
+adwama,2,Phase 2,post,STAI-6,KNN,1,1,1.0,143
+adwama,3,Phase 3,post,STAI-6,KNN,1,1,1.0,27
+ajiw,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,42
+ajiw,2,Phase 2,post,STAI-6,KNN,0,1,1.0,132
+ajiw,3,Phase 3,post,STAI-6,KNN,0,1,1.0,11
+apadmai,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,37
+apadmai,2,Phase 2,post,STAI-6,KNN,1,1,1.0,135
+apadmai,3,Phase 3,post,STAI-6,KNN,1,1,1.0,9
+astrid,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,36
+astrid,2,Phase 2,post,STAI-6,KNN,0,1,1.0,120
+astrid,3,Phase 3,post,STAI-6,KNN,0,1,1.0,25
+denindra2,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,51
+denindra2,2,Phase 2,post,STAI-6,KNN,1,1,1.0,126
+denindra2,3,Phase 3,post,STAI-6,KNN,1,1,1.0,13
+harun,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,33
+harun,2,Phase 2,post,STAI-6,KNN,1,1,1.0,133
+harun,3,Phase 3,post,STAI-6,KNN,1,1,1.0,11
+herdy,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,41
+herdy,2,Phase 2,post,STAI-6,KNN,1,1,1.0,144
+herdy,3,Phase 3,post,STAI-6,KNN,1,1,1.0,57
+lisbet,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,73
+lisbet,2,Phase 2,post,STAI-6,KNN,0,1,1.0,156
+lisbet,3,Phase 3,post,STAI-6,KNN,0,1,1.0,28
+peteraw,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,47
+peteraw,2,Phase 2,post,STAI-6,KNN,1,1,1.0,144
+peteraw,3,Phase 3,post,STAI-6,KNN,1,1,1.0,6
+rakhar,1,Phase 1,pre,STAI-6,KNN,0,1,1.0,51
+rakhar,2,Phase 2,post,STAI-6,KNN,1,1,1.0,142
+rakhar,3,Phase 3,post,STAI-6,KNN,1,1,1.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-6,LDA,1,1,1.0,131
+FP_c360cbc2,3,Phase 3,post,STAI-6,LDA,1,1,1.0,16
+adwa,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,34
+adwa,2,Phase 2,post,STAI-6,LDA,0,1,1.0,108
+adwa,3,Phase 3,post,STAI-6,LDA,0,1,1.0,15
+adwama,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,17
+adwama,2,Phase 2,post,STAI-6,LDA,1,1,1.0,143
+adwama,3,Phase 3,post,STAI-6,LDA,1,1,1.0,27
+ajiw,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,42
+ajiw,2,Phase 2,post,STAI-6,LDA,0,1,1.0,132
+ajiw,3,Phase 3,post,STAI-6,LDA,0,1,1.0,11
+apadmai,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,37
+apadmai,2,Phase 2,post,STAI-6,LDA,1,1,1.0,135
+apadmai,3,Phase 3,post,STAI-6,LDA,1,1,1.0,9
+astrid,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,36
+astrid,2,Phase 2,post,STAI-6,LDA,0,1,1.0,120
+astrid,3,Phase 3,post,STAI-6,LDA,0,1,1.0,25
+denindra2,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,51
+denindra2,2,Phase 2,post,STAI-6,LDA,1,1,1.0,126
+denindra2,3,Phase 3,post,STAI-6,LDA,1,1,1.0,13
+harun,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,33
+harun,2,Phase 2,post,STAI-6,LDA,1,1,1.0,133
+harun,3,Phase 3,post,STAI-6,LDA,1,1,1.0,11
+herdy,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,41
+herdy,2,Phase 2,post,STAI-6,LDA,1,1,1.0,144
+herdy,3,Phase 3,post,STAI-6,LDA,1,1,1.0,57
+lisbet,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,73
+lisbet,2,Phase 2,post,STAI-6,LDA,0,1,1.0,156
+lisbet,3,Phase 3,post,STAI-6,LDA,0,1,1.0,28
+peteraw,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,47
+peteraw,2,Phase 2,post,STAI-6,LDA,1,1,1.0,144
+peteraw,3,Phase 3,post,STAI-6,LDA,1,1,1.0,6
+rakhar,1,Phase 1,pre,STAI-6,LDA,0,1,1.0,51
+rakhar,2,Phase 2,post,STAI-6,LDA,1,1,1.0,142
+rakhar,3,Phase 3,post,STAI-6,LDA,1,1,1.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-6,Random Forest,0,0,0.35,40
+FP_c360cbc2,2,Phase 2,post,STAI-6,Random Forest,1,1,0.6335877862595419,131
+FP_c360cbc2,3,Phase 3,post,STAI-6,Random Forest,1,1,0.6875,16
+adwa,1,Phase 1,pre,STAI-6,Random Forest,0,1,0.8529411764705882,34
+adwa,2,Phase 2,post,STAI-6,Random Forest,0,1,0.9537037037037037,108
+adwa,3,Phase 3,post,STAI-6,Random Forest,0,1,0.9333333333333333,15
+adwama,1,Phase 1,pre,STAI-6,Random Forest,0,1,0.6470588235294118,17
+adwama,2,Phase 2,post,STAI-6,Random Forest,1,1,1.0,143
+adwama,3,Phase 3,post,STAI-6,Random Forest,1,1,1.0,27
+ajiw,1,Phase 1,pre,STAI-6,Random Forest,0,0,0.35714285714285715,42
+ajiw,2,Phase 2,post,STAI-6,Random Forest,0,1,0.7424242424242424,132
+ajiw,3,Phase 3,post,STAI-6,Random Forest,0,1,0.9090909090909091,11
+apadmai,1,Phase 1,pre,STAI-6,Random Forest,0,0,0.40540540540540543,37
+apadmai,2,Phase 2,post,STAI-6,Random Forest,1,0,0.05925925925925926,135
+apadmai,3,Phase 3,post,STAI-6,Random Forest,1,0,0.4444444444444444,9
+astrid,1,Phase 1,pre,STAI-6,Random Forest,0,1,0.75,36
+astrid,2,Phase 2,post,STAI-6,Random Forest,0,1,0.6333333333333333,120
+astrid,3,Phase 3,post,STAI-6,Random Forest,0,1,1.0,25
+denindra2,1,Phase 1,pre,STAI-6,Random Forest,0,1,0.7647058823529411,51
+denindra2,2,Phase 2,post,STAI-6,Random Forest,1,1,0.6031746031746031,126
+denindra2,3,Phase 3,post,STAI-6,Random Forest,1,1,1.0,13
+harun,1,Phase 1,pre,STAI-6,Random Forest,0,1,0.7878787878787878,33
+harun,2,Phase 2,post,STAI-6,Random Forest,1,1,0.7819548872180451,133
+harun,3,Phase 3,post,STAI-6,Random Forest,1,1,0.8181818181818182,11
+herdy,1,Phase 1,pre,STAI-6,Random Forest,0,1,0.5609756097560976,41
+herdy,2,Phase 2,post,STAI-6,Random Forest,1,0,0.3125,144
+herdy,3,Phase 3,post,STAI-6,Random Forest,1,0,0.45614035087719296,57
+lisbet,1,Phase 1,pre,STAI-6,Random Forest,0,1,0.8082191780821918,73
+lisbet,2,Phase 2,post,STAI-6,Random Forest,0,1,0.9166666666666666,156
+lisbet,3,Phase 3,post,STAI-6,Random Forest,0,1,1.0,28
+peteraw,1,Phase 1,pre,STAI-6,Random Forest,0,1,0.5957446808510638,47
+peteraw,2,Phase 2,post,STAI-6,Random Forest,1,1,0.8263888888888888,144
+peteraw,3,Phase 3,post,STAI-6,Random Forest,1,1,1.0,6
+rakhar,1,Phase 1,pre,STAI-6,Random Forest,0,1,0.7647058823529411,51
+rakhar,2,Phase 2,post,STAI-6,Random Forest,1,1,0.9577464788732394,142
+rakhar,3,Phase 3,post,STAI-6,Random Forest,1,1,1.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-6,SVM (RBF),1,0,0.0,131
+FP_c360cbc2,3,Phase 3,post,STAI-6,SVM (RBF),1,0,0.0,16
+adwa,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,34
+adwa,2,Phase 2,post,STAI-6,SVM (RBF),0,0,0.0,108
+adwa,3,Phase 3,post,STAI-6,SVM (RBF),0,0,0.0,15
+adwama,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,17
+adwama,2,Phase 2,post,STAI-6,SVM (RBF),1,0,0.0,143
+adwama,3,Phase 3,post,STAI-6,SVM (RBF),1,0,0.0,27
+ajiw,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,42
+ajiw,2,Phase 2,post,STAI-6,SVM (RBF),0,0,0.0,132
+ajiw,3,Phase 3,post,STAI-6,SVM (RBF),0,0,0.0,11
+apadmai,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,37
+apadmai,2,Phase 2,post,STAI-6,SVM (RBF),1,0,0.0,135
+apadmai,3,Phase 3,post,STAI-6,SVM (RBF),1,0,0.0,9
+astrid,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,36
+astrid,2,Phase 2,post,STAI-6,SVM (RBF),0,0,0.0,120
+astrid,3,Phase 3,post,STAI-6,SVM (RBF),0,0,0.0,25
+denindra2,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,51
+denindra2,2,Phase 2,post,STAI-6,SVM (RBF),1,0,0.0,126
+denindra2,3,Phase 3,post,STAI-6,SVM (RBF),1,0,0.0,13
+harun,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,33
+harun,2,Phase 2,post,STAI-6,SVM (RBF),1,0,0.0,133
+harun,3,Phase 3,post,STAI-6,SVM (RBF),1,0,0.0,11
+herdy,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,41
+herdy,2,Phase 2,post,STAI-6,SVM (RBF),1,0,0.0,144
+herdy,3,Phase 3,post,STAI-6,SVM (RBF),1,0,0.0,57
+lisbet,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,73
+lisbet,2,Phase 2,post,STAI-6,SVM (RBF),0,0,0.0,156
+lisbet,3,Phase 3,post,STAI-6,SVM (RBF),0,0,0.0,28
+peteraw,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,47
+peteraw,2,Phase 2,post,STAI-6,SVM (RBF),1,0,0.0,144
+peteraw,3,Phase 3,post,STAI-6,SVM (RBF),1,0,0.0,6
+rakhar,1,Phase 1,pre,STAI-6,SVM (RBF),0,0,0.0,51
+rakhar,2,Phase 2,post,STAI-6,SVM (RBF),1,0,0.0,142
+rakhar,3,Phase 3,post,STAI-6,SVM (RBF),1,0,0.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-6,SVM (Linear),1,1,1.0,131
+FP_c360cbc2,3,Phase 3,post,STAI-6,SVM (Linear),1,1,1.0,16
+adwa,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,34
+adwa,2,Phase 2,post,STAI-6,SVM (Linear),0,1,1.0,108
+adwa,3,Phase 3,post,STAI-6,SVM (Linear),0,1,1.0,15
+adwama,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,17
+adwama,2,Phase 2,post,STAI-6,SVM (Linear),1,1,1.0,143
+adwama,3,Phase 3,post,STAI-6,SVM (Linear),1,1,1.0,27
+ajiw,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,42
+ajiw,2,Phase 2,post,STAI-6,SVM (Linear),0,1,1.0,132
+ajiw,3,Phase 3,post,STAI-6,SVM (Linear),0,1,1.0,11
+apadmai,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,37
+apadmai,2,Phase 2,post,STAI-6,SVM (Linear),1,1,1.0,135
+apadmai,3,Phase 3,post,STAI-6,SVM (Linear),1,1,1.0,9
+astrid,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,36
+astrid,2,Phase 2,post,STAI-6,SVM (Linear),0,1,1.0,120
+astrid,3,Phase 3,post,STAI-6,SVM (Linear),0,1,1.0,25
+denindra2,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,51
+denindra2,2,Phase 2,post,STAI-6,SVM (Linear),1,1,1.0,126
+denindra2,3,Phase 3,post,STAI-6,SVM (Linear),1,1,1.0,13
+harun,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,33
+harun,2,Phase 2,post,STAI-6,SVM (Linear),1,1,1.0,133
+harun,3,Phase 3,post,STAI-6,SVM (Linear),1,1,1.0,11
+herdy,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,41
+herdy,2,Phase 2,post,STAI-6,SVM (Linear),1,1,1.0,144
+herdy,3,Phase 3,post,STAI-6,SVM (Linear),1,1,1.0,57
+lisbet,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,73
+lisbet,2,Phase 2,post,STAI-6,SVM (Linear),0,1,1.0,156
+lisbet,3,Phase 3,post,STAI-6,SVM (Linear),0,1,1.0,28
+peteraw,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,47
+peteraw,2,Phase 2,post,STAI-6,SVM (Linear),1,1,1.0,144
+peteraw,3,Phase 3,post,STAI-6,SVM (Linear),1,1,1.0,6
+rakhar,1,Phase 1,pre,STAI-6,SVM (Linear),0,1,1.0,51
+rakhar,2,Phase 2,post,STAI-6,SVM (Linear),1,1,1.0,142
+rakhar,3,Phase 3,post,STAI-6,SVM (Linear),1,1,1.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-6,XGBoost,0,0,0.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-6,XGBoost,1,1,0.8244274809160306,131
+FP_c360cbc2,3,Phase 3,post,STAI-6,XGBoost,1,1,0.75,16
+adwa,1,Phase 1,pre,STAI-6,XGBoost,0,0,0.2647058823529412,34
+adwa,2,Phase 2,post,STAI-6,XGBoost,0,1,0.8518518518518519,108
+adwa,3,Phase 3,post,STAI-6,XGBoost,0,0,0.2,15
+adwama,1,Phase 1,pre,STAI-6,XGBoost,0,1,0.5294117647058824,17
+adwama,2,Phase 2,post,STAI-6,XGBoost,1,0,0.46153846153846156,143
+adwama,3,Phase 3,post,STAI-6,XGBoost,1,1,0.7407407407407407,27
+ajiw,1,Phase 1,pre,STAI-6,XGBoost,0,1,0.6428571428571429,42
+ajiw,2,Phase 2,post,STAI-6,XGBoost,0,1,0.6439393939393939,132
+ajiw,3,Phase 3,post,STAI-6,XGBoost,0,1,1.0,11
+apadmai,1,Phase 1,pre,STAI-6,XGBoost,0,1,0.6216216216216216,37
+apadmai,2,Phase 2,post,STAI-6,XGBoost,1,0,0.32592592592592595,135
+apadmai,3,Phase 3,post,STAI-6,XGBoost,1,0,0.0,9
+astrid,1,Phase 1,pre,STAI-6,XGBoost,0,1,0.8888888888888888,36
+astrid,2,Phase 2,post,STAI-6,XGBoost,0,1,0.6583333333333333,120
+astrid,3,Phase 3,post,STAI-6,XGBoost,0,0,0.4,25
+denindra2,1,Phase 1,pre,STAI-6,XGBoost,0,1,1.0,51
+denindra2,2,Phase 2,post,STAI-6,XGBoost,1,0,0.5,126
+denindra2,3,Phase 3,post,STAI-6,XGBoost,1,0,0.0,13
+harun,1,Phase 1,pre,STAI-6,XGBoost,0,1,0.7878787878787878,33
+harun,2,Phase 2,post,STAI-6,XGBoost,1,1,0.7894736842105263,133
+harun,3,Phase 3,post,STAI-6,XGBoost,1,1,0.9090909090909091,11
+herdy,1,Phase 1,pre,STAI-6,XGBoost,0,1,0.8536585365853658,41
+herdy,2,Phase 2,post,STAI-6,XGBoost,1,1,0.625,144
+herdy,3,Phase 3,post,STAI-6,XGBoost,1,1,1.0,57
+lisbet,1,Phase 1,pre,STAI-6,XGBoost,0,1,0.5616438356164384,73
+lisbet,2,Phase 2,post,STAI-6,XGBoost,0,1,0.5192307692307693,156
+lisbet,3,Phase 3,post,STAI-6,XGBoost,0,1,0.6071428571428571,28
+peteraw,1,Phase 1,pre,STAI-6,XGBoost,0,1,0.7872340425531915,47
+peteraw,2,Phase 2,post,STAI-6,XGBoost,1,0,0.4236111111111111,144
+peteraw,3,Phase 3,post,STAI-6,XGBoost,1,0,0.3333333333333333,6
+rakhar,1,Phase 1,pre,STAI-6,XGBoost,0,1,0.7254901960784313,51
+rakhar,2,Phase 2,post,STAI-6,XGBoost,1,0,0.45774647887323944,142
+rakhar,3,Phase 3,post,STAI-6,XGBoost,1,0,0.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-20,KNN,1,1,1.0,131
+FP_c360cbc2,3,Phase 3,post,STAI-20,KNN,1,1,1.0,16
+adwa,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,34
+adwa,2,Phase 2,post,STAI-20,KNN,0,1,1.0,108
+adwa,3,Phase 3,post,STAI-20,KNN,0,1,1.0,15
+adwama,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,17
+adwama,2,Phase 2,post,STAI-20,KNN,1,1,1.0,143
+adwama,3,Phase 3,post,STAI-20,KNN,1,1,1.0,27
+ajiw,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,42
+ajiw,2,Phase 2,post,STAI-20,KNN,0,1,1.0,132
+ajiw,3,Phase 3,post,STAI-20,KNN,0,1,1.0,11
+apadmai,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,37
+apadmai,2,Phase 2,post,STAI-20,KNN,0,1,1.0,135
+apadmai,3,Phase 3,post,STAI-20,KNN,0,1,1.0,9
+astrid,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,36
+astrid,2,Phase 2,post,STAI-20,KNN,0,1,1.0,120
+astrid,3,Phase 3,post,STAI-20,KNN,0,1,1.0,25
+denindra2,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,51
+denindra2,2,Phase 2,post,STAI-20,KNN,1,1,1.0,126
+denindra2,3,Phase 3,post,STAI-20,KNN,1,1,1.0,13
+harun,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,33
+harun,2,Phase 2,post,STAI-20,KNN,1,1,1.0,133
+harun,3,Phase 3,post,STAI-20,KNN,1,1,1.0,11
+herdy,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,41
+herdy,2,Phase 2,post,STAI-20,KNN,1,1,1.0,144
+herdy,3,Phase 3,post,STAI-20,KNN,1,1,1.0,57
+lisbet,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,73
+lisbet,2,Phase 2,post,STAI-20,KNN,0,1,1.0,156
+lisbet,3,Phase 3,post,STAI-20,KNN,0,1,1.0,28
+peteraw,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,47
+peteraw,2,Phase 2,post,STAI-20,KNN,1,1,1.0,144
+peteraw,3,Phase 3,post,STAI-20,KNN,1,1,1.0,6
+rakhar,1,Phase 1,pre,STAI-20,KNN,0,1,1.0,51
+rakhar,2,Phase 2,post,STAI-20,KNN,1,1,1.0,142
+rakhar,3,Phase 3,post,STAI-20,KNN,1,1,1.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-20,LDA,1,1,1.0,131
+FP_c360cbc2,3,Phase 3,post,STAI-20,LDA,1,1,1.0,16
+adwa,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,34
+adwa,2,Phase 2,post,STAI-20,LDA,0,1,1.0,108
+adwa,3,Phase 3,post,STAI-20,LDA,0,1,1.0,15
+adwama,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,17
+adwama,2,Phase 2,post,STAI-20,LDA,1,1,1.0,143
+adwama,3,Phase 3,post,STAI-20,LDA,1,1,1.0,27
+ajiw,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,42
+ajiw,2,Phase 2,post,STAI-20,LDA,0,1,1.0,132
+ajiw,3,Phase 3,post,STAI-20,LDA,0,1,1.0,11
+apadmai,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,37
+apadmai,2,Phase 2,post,STAI-20,LDA,0,1,1.0,135
+apadmai,3,Phase 3,post,STAI-20,LDA,0,1,1.0,9
+astrid,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,36
+astrid,2,Phase 2,post,STAI-20,LDA,0,1,1.0,120
+astrid,3,Phase 3,post,STAI-20,LDA,0,1,1.0,25
+denindra2,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,51
+denindra2,2,Phase 2,post,STAI-20,LDA,1,1,1.0,126
+denindra2,3,Phase 3,post,STAI-20,LDA,1,1,1.0,13
+harun,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,33
+harun,2,Phase 2,post,STAI-20,LDA,1,1,1.0,133
+harun,3,Phase 3,post,STAI-20,LDA,1,1,1.0,11
+herdy,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,41
+herdy,2,Phase 2,post,STAI-20,LDA,1,1,1.0,144
+herdy,3,Phase 3,post,STAI-20,LDA,1,1,1.0,57
+lisbet,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,73
+lisbet,2,Phase 2,post,STAI-20,LDA,0,1,1.0,156
+lisbet,3,Phase 3,post,STAI-20,LDA,0,1,1.0,28
+peteraw,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,47
+peteraw,2,Phase 2,post,STAI-20,LDA,1,1,1.0,144
+peteraw,3,Phase 3,post,STAI-20,LDA,1,1,1.0,6
+rakhar,1,Phase 1,pre,STAI-20,LDA,0,1,1.0,51
+rakhar,2,Phase 2,post,STAI-20,LDA,1,1,1.0,142
+rakhar,3,Phase 3,post,STAI-20,LDA,1,1,1.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-20,Random Forest,0,0,0.35,40
+FP_c360cbc2,2,Phase 2,post,STAI-20,Random Forest,1,1,0.6335877862595419,131
+FP_c360cbc2,3,Phase 3,post,STAI-20,Random Forest,1,1,0.6875,16
+adwa,1,Phase 1,pre,STAI-20,Random Forest,0,1,0.8529411764705882,34
+adwa,2,Phase 2,post,STAI-20,Random Forest,0,1,0.9537037037037037,108
+adwa,3,Phase 3,post,STAI-20,Random Forest,0,1,0.9333333333333333,15
+adwama,1,Phase 1,pre,STAI-20,Random Forest,0,1,0.6470588235294118,17
+adwama,2,Phase 2,post,STAI-20,Random Forest,1,1,1.0,143
+adwama,3,Phase 3,post,STAI-20,Random Forest,1,1,1.0,27
+ajiw,1,Phase 1,pre,STAI-20,Random Forest,0,0,0.35714285714285715,42
+ajiw,2,Phase 2,post,STAI-20,Random Forest,0,1,0.7424242424242424,132
+ajiw,3,Phase 3,post,STAI-20,Random Forest,0,1,0.9090909090909091,11
+apadmai,1,Phase 1,pre,STAI-20,Random Forest,0,0,0.40540540540540543,37
+apadmai,2,Phase 2,post,STAI-20,Random Forest,0,0,0.05925925925925926,135
+apadmai,3,Phase 3,post,STAI-20,Random Forest,0,0,0.4444444444444444,9
+astrid,1,Phase 1,pre,STAI-20,Random Forest,0,1,0.75,36
+astrid,2,Phase 2,post,STAI-20,Random Forest,0,1,0.6333333333333333,120
+astrid,3,Phase 3,post,STAI-20,Random Forest,0,1,1.0,25
+denindra2,1,Phase 1,pre,STAI-20,Random Forest,0,1,0.7647058823529411,51
+denindra2,2,Phase 2,post,STAI-20,Random Forest,1,1,0.6031746031746031,126
+denindra2,3,Phase 3,post,STAI-20,Random Forest,1,1,1.0,13
+harun,1,Phase 1,pre,STAI-20,Random Forest,0,1,0.7878787878787878,33
+harun,2,Phase 2,post,STAI-20,Random Forest,1,1,0.7819548872180451,133
+harun,3,Phase 3,post,STAI-20,Random Forest,1,1,0.8181818181818182,11
+herdy,1,Phase 1,pre,STAI-20,Random Forest,0,1,0.5609756097560976,41
+herdy,2,Phase 2,post,STAI-20,Random Forest,1,0,0.3125,144
+herdy,3,Phase 3,post,STAI-20,Random Forest,1,0,0.45614035087719296,57
+lisbet,1,Phase 1,pre,STAI-20,Random Forest,0,1,0.8082191780821918,73
+lisbet,2,Phase 2,post,STAI-20,Random Forest,0,1,0.9166666666666666,156
+lisbet,3,Phase 3,post,STAI-20,Random Forest,0,1,1.0,28
+peteraw,1,Phase 1,pre,STAI-20,Random Forest,0,1,0.5957446808510638,47
+peteraw,2,Phase 2,post,STAI-20,Random Forest,1,1,0.8263888888888888,144
+peteraw,3,Phase 3,post,STAI-20,Random Forest,1,1,1.0,6
+rakhar,1,Phase 1,pre,STAI-20,Random Forest,0,1,0.7647058823529411,51
+rakhar,2,Phase 2,post,STAI-20,Random Forest,1,1,0.9577464788732394,142
+rakhar,3,Phase 3,post,STAI-20,Random Forest,1,1,1.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-20,SVM (RBF),1,0,0.0,131
+FP_c360cbc2,3,Phase 3,post,STAI-20,SVM (RBF),1,0,0.0,16
+adwa,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,34
+adwa,2,Phase 2,post,STAI-20,SVM (RBF),0,0,0.0,108
+adwa,3,Phase 3,post,STAI-20,SVM (RBF),0,0,0.0,15
+adwama,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,17
+adwama,2,Phase 2,post,STAI-20,SVM (RBF),1,0,0.0,143
+adwama,3,Phase 3,post,STAI-20,SVM (RBF),1,0,0.0,27
+ajiw,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,42
+ajiw,2,Phase 2,post,STAI-20,SVM (RBF),0,0,0.0,132
+ajiw,3,Phase 3,post,STAI-20,SVM (RBF),0,0,0.0,11
+apadmai,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,37
+apadmai,2,Phase 2,post,STAI-20,SVM (RBF),0,0,0.0,135
+apadmai,3,Phase 3,post,STAI-20,SVM (RBF),0,0,0.0,9
+astrid,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,36
+astrid,2,Phase 2,post,STAI-20,SVM (RBF),0,0,0.0,120
+astrid,3,Phase 3,post,STAI-20,SVM (RBF),0,0,0.0,25
+denindra2,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,51
+denindra2,2,Phase 2,post,STAI-20,SVM (RBF),1,0,0.0,126
+denindra2,3,Phase 3,post,STAI-20,SVM (RBF),1,0,0.0,13
+harun,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,33
+harun,2,Phase 2,post,STAI-20,SVM (RBF),1,0,0.0,133
+harun,3,Phase 3,post,STAI-20,SVM (RBF),1,0,0.0,11
+herdy,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,41
+herdy,2,Phase 2,post,STAI-20,SVM (RBF),1,0,0.0,144
+herdy,3,Phase 3,post,STAI-20,SVM (RBF),1,0,0.0,57
+lisbet,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,73
+lisbet,2,Phase 2,post,STAI-20,SVM (RBF),0,0,0.0,156
+lisbet,3,Phase 3,post,STAI-20,SVM (RBF),0,0,0.0,28
+peteraw,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,47
+peteraw,2,Phase 2,post,STAI-20,SVM (RBF),1,0,0.0,144
+peteraw,3,Phase 3,post,STAI-20,SVM (RBF),1,0,0.0,6
+rakhar,1,Phase 1,pre,STAI-20,SVM (RBF),0,0,0.0,51
+rakhar,2,Phase 2,post,STAI-20,SVM (RBF),1,0,0.0,142
+rakhar,3,Phase 3,post,STAI-20,SVM (RBF),1,0,0.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-20,SVM (Linear),1,1,1.0,131
+FP_c360cbc2,3,Phase 3,post,STAI-20,SVM (Linear),1,1,1.0,16
+adwa,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,34
+adwa,2,Phase 2,post,STAI-20,SVM (Linear),0,1,1.0,108
+adwa,3,Phase 3,post,STAI-20,SVM (Linear),0,1,1.0,15
+adwama,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,17
+adwama,2,Phase 2,post,STAI-20,SVM (Linear),1,1,1.0,143
+adwama,3,Phase 3,post,STAI-20,SVM (Linear),1,1,1.0,27
+ajiw,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,42
+ajiw,2,Phase 2,post,STAI-20,SVM (Linear),0,1,1.0,132
+ajiw,3,Phase 3,post,STAI-20,SVM (Linear),0,1,1.0,11
+apadmai,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,37
+apadmai,2,Phase 2,post,STAI-20,SVM (Linear),0,1,1.0,135
+apadmai,3,Phase 3,post,STAI-20,SVM (Linear),0,1,1.0,9
+astrid,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,36
+astrid,2,Phase 2,post,STAI-20,SVM (Linear),0,1,1.0,120
+astrid,3,Phase 3,post,STAI-20,SVM (Linear),0,1,1.0,25
+denindra2,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,51
+denindra2,2,Phase 2,post,STAI-20,SVM (Linear),1,1,1.0,126
+denindra2,3,Phase 3,post,STAI-20,SVM (Linear),1,1,1.0,13
+harun,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,33
+harun,2,Phase 2,post,STAI-20,SVM (Linear),1,1,1.0,133
+harun,3,Phase 3,post,STAI-20,SVM (Linear),1,1,1.0,11
+herdy,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,41
+herdy,2,Phase 2,post,STAI-20,SVM (Linear),1,1,1.0,144
+herdy,3,Phase 3,post,STAI-20,SVM (Linear),1,1,1.0,57
+lisbet,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,73
+lisbet,2,Phase 2,post,STAI-20,SVM (Linear),0,1,1.0,156
+lisbet,3,Phase 3,post,STAI-20,SVM (Linear),0,1,1.0,28
+peteraw,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,47
+peteraw,2,Phase 2,post,STAI-20,SVM (Linear),1,1,1.0,144
+peteraw,3,Phase 3,post,STAI-20,SVM (Linear),1,1,1.0,6
+rakhar,1,Phase 1,pre,STAI-20,SVM (Linear),0,1,1.0,51
+rakhar,2,Phase 2,post,STAI-20,SVM (Linear),1,1,1.0,142
+rakhar,3,Phase 3,post,STAI-20,SVM (Linear),1,1,1.0,12
+FP_c360cbc2,1,Phase 1,pre,STAI-20,XGBoost,0,0,0.0,40
+FP_c360cbc2,2,Phase 2,post,STAI-20,XGBoost,1,1,0.8244274809160306,131
+FP_c360cbc2,3,Phase 3,post,STAI-20,XGBoost,1,1,0.75,16
+adwa,1,Phase 1,pre,STAI-20,XGBoost,0,0,0.2647058823529412,34
+adwa,2,Phase 2,post,STAI-20,XGBoost,0,1,0.8518518518518519,108
+adwa,3,Phase 3,post,STAI-20,XGBoost,0,0,0.2,15
+adwama,1,Phase 1,pre,STAI-20,XGBoost,0,1,0.5294117647058824,17
+adwama,2,Phase 2,post,STAI-20,XGBoost,1,0,0.46153846153846156,143
+adwama,3,Phase 3,post,STAI-20,XGBoost,1,1,0.7407407407407407,27
+ajiw,1,Phase 1,pre,STAI-20,XGBoost,0,1,0.6428571428571429,42
+ajiw,2,Phase 2,post,STAI-20,XGBoost,0,1,0.6439393939393939,132
+ajiw,3,Phase 3,post,STAI-20,XGBoost,0,1,1.0,11
+apadmai,1,Phase 1,pre,STAI-20,XGBoost,0,1,0.6216216216216216,37
+apadmai,2,Phase 2,post,STAI-20,XGBoost,0,0,0.32592592592592595,135
+apadmai,3,Phase 3,post,STAI-20,XGBoost,0,0,0.0,9
+astrid,1,Phase 1,pre,STAI-20,XGBoost,0,1,0.8888888888888888,36
+astrid,2,Phase 2,post,STAI-20,XGBoost,0,1,0.6583333333333333,120
+astrid,3,Phase 3,post,STAI-20,XGBoost,0,0,0.4,25
+denindra2,1,Phase 1,pre,STAI-20,XGBoost,0,1,1.0,51
+denindra2,2,Phase 2,post,STAI-20,XGBoost,1,0,0.5,126
+denindra2,3,Phase 3,post,STAI-20,XGBoost,1,0,0.0,13
+harun,1,Phase 1,pre,STAI-20,XGBoost,0,1,0.7878787878787878,33
+harun,2,Phase 2,post,STAI-20,XGBoost,1,1,0.7894736842105263,133
+harun,3,Phase 3,post,STAI-20,XGBoost,1,1,0.9090909090909091,11
+herdy,1,Phase 1,pre,STAI-20,XGBoost,0,1,0.8536585365853658,41
+herdy,2,Phase 2,post,STAI-20,XGBoost,1,1,0.625,144
+herdy,3,Phase 3,post,STAI-20,XGBoost,1,1,1.0,57
+lisbet,1,Phase 1,pre,STAI-20,XGBoost,0,1,0.5616438356164384,73
+lisbet,2,Phase 2,post,STAI-20,XGBoost,0,1,0.5192307692307693,156
+lisbet,3,Phase 3,post,STAI-20,XGBoost,0,1,0.6071428571428571,28
+peteraw,1,Phase 1,pre,STAI-20,XGBoost,0,1,0.7872340425531915,47
+peteraw,2,Phase 2,post,STAI-20,XGBoost,1,0,0.4236111111111111,144
+peteraw,3,Phase 3,post,STAI-20,XGBoost,1,0,0.3333333333333333,6
+rakhar,1,Phase 1,pre,STAI-20,XGBoost,0,1,0.7254901960784313,51
+rakhar,2,Phase 2,post,STAI-20,XGBoost,1,0,0.45774647887323944,142
+rakhar,3,Phase 3,post,STAI-20,XGBoost,1,0,0.0,12

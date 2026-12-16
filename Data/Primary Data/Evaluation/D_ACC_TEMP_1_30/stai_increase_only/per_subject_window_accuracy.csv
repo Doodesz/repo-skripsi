@@ -1,0 +1,361 @@
+Target,Phase group,Model,subject_id,Windows,Correct windows,Accuracy
+STAI-6,All phases,KNN,FP_c360cbc2,187,147,0.786096256684492
+STAI-6,All phases,KNN,adwama,187,170,0.9090909090909091
+STAI-6,All phases,KNN,apadmai,181,144,0.7955801104972375
+STAI-6,All phases,KNN,denindra2,190,139,0.7315789473684211
+STAI-6,All phases,KNN,harun,177,144,0.8135593220338984
+STAI-6,All phases,KNN,herdy,242,201,0.8305785123966942
+STAI-6,All phases,KNN,peteraw,197,150,0.7614213197969543
+STAI-6,All phases,KNN,rakhar,205,154,0.751219512195122
+STAI-6,All phases,LDA,FP_c360cbc2,187,147,0.786096256684492
+STAI-6,All phases,LDA,adwama,187,170,0.9090909090909091
+STAI-6,All phases,LDA,apadmai,181,144,0.7955801104972375
+STAI-6,All phases,LDA,denindra2,190,139,0.7315789473684211
+STAI-6,All phases,LDA,harun,177,144,0.8135593220338984
+STAI-6,All phases,LDA,herdy,242,201,0.8305785123966942
+STAI-6,All phases,LDA,peteraw,197,150,0.7614213197969543
+STAI-6,All phases,LDA,rakhar,205,154,0.751219512195122
+STAI-6,All phases,Random Forest,FP_c360cbc2,187,57,0.3048128342245989
+STAI-6,All phases,Random Forest,adwama,187,19,0.10160427807486631
+STAI-6,All phases,Random Forest,apadmai,181,42,0.23204419889502761
+STAI-6,All phases,Random Forest,denindra2,190,37,0.19473684210526315
+STAI-6,All phases,Random Forest,harun,177,20,0.11299435028248588
+STAI-6,All phases,Random Forest,herdy,242,45,0.1859504132231405
+STAI-6,All phases,Random Forest,peteraw,197,46,0.233502538071066
+STAI-6,All phases,Random Forest,rakhar,205,51,0.24878048780487805
+STAI-6,All phases,SVM (RBF),FP_c360cbc2,187,40,0.21390374331550802
+STAI-6,All phases,SVM (RBF),adwama,187,17,0.09090909090909091
+STAI-6,All phases,SVM (RBF),apadmai,181,37,0.20441988950276244
+STAI-6,All phases,SVM (RBF),denindra2,190,51,0.26842105263157895
+STAI-6,All phases,SVM (RBF),harun,177,33,0.1864406779661017
+STAI-6,All phases,SVM (RBF),herdy,242,41,0.16942148760330578
+STAI-6,All phases,SVM (RBF),peteraw,197,47,0.23857868020304568
+STAI-6,All phases,SVM (RBF),rakhar,205,51,0.24878048780487805
+STAI-6,All phases,SVM (Linear),FP_c360cbc2,187,147,0.786096256684492
+STAI-6,All phases,SVM (Linear),adwama,187,170,0.9090909090909091
+STAI-6,All phases,SVM (Linear),apadmai,181,144,0.7955801104972375
+STAI-6,All phases,SVM (Linear),denindra2,190,139,0.7315789473684211
+STAI-6,All phases,SVM (Linear),harun,177,144,0.8135593220338984
+STAI-6,All phases,SVM (Linear),herdy,242,201,0.8305785123966942
+STAI-6,All phases,SVM (Linear),peteraw,197,150,0.7614213197969543
+STAI-6,All phases,SVM (Linear),rakhar,205,154,0.751219512195122
+STAI-6,All phases,XGBoost,FP_c360cbc2,187,49,0.2620320855614973
+STAI-6,All phases,XGBoost,adwama,187,34,0.18181818181818182
+STAI-6,All phases,XGBoost,apadmai,181,43,0.23756906077348067
+STAI-6,All phases,XGBoost,denindra2,190,51,0.26842105263157895
+STAI-6,All phases,XGBoost,harun,177,47,0.2655367231638418
+STAI-6,All phases,XGBoost,herdy,242,60,0.24793388429752067
+STAI-6,All phases,XGBoost,peteraw,197,56,0.28426395939086296
+STAI-6,All phases,XGBoost,rakhar,205,52,0.25365853658536586
+STAI-6,Phase 1,KNN,FP_c360cbc2,40,0,0.0
+STAI-6,Phase 1,KNN,adwama,17,0,0.0
+STAI-6,Phase 1,KNN,apadmai,37,0,0.0
+STAI-6,Phase 1,KNN,denindra2,51,0,0.0
+STAI-6,Phase 1,KNN,harun,33,0,0.0
+STAI-6,Phase 1,KNN,herdy,41,0,0.0
+STAI-6,Phase 1,KNN,peteraw,47,0,0.0
+STAI-6,Phase 1,KNN,rakhar,51,0,0.0
+STAI-6,Phase 1,LDA,FP_c360cbc2,40,0,0.0
+STAI-6,Phase 1,LDA,adwama,17,0,0.0
+STAI-6,Phase 1,LDA,apadmai,37,0,0.0
+STAI-6,Phase 1,LDA,denindra2,51,0,0.0
+STAI-6,Phase 1,LDA,harun,33,0,0.0
+STAI-6,Phase 1,LDA,herdy,41,0,0.0
+STAI-6,Phase 1,LDA,peteraw,47,0,0.0
+STAI-6,Phase 1,LDA,rakhar,51,0,0.0
+STAI-6,Phase 1,Random Forest,FP_c360cbc2,40,40,1.0
+STAI-6,Phase 1,Random Forest,adwama,17,17,1.0
+STAI-6,Phase 1,Random Forest,apadmai,37,37,1.0
+STAI-6,Phase 1,Random Forest,denindra2,51,37,0.7254901960784313
+STAI-6,Phase 1,Random Forest,harun,33,17,0.5151515151515151
+STAI-6,Phase 1,Random Forest,herdy,41,41,1.0
+STAI-6,Phase 1,Random Forest,peteraw,47,46,0.9787234042553191
+STAI-6,Phase 1,Random Forest,rakhar,51,51,1.0
+STAI-6,Phase 1,SVM (RBF),FP_c360cbc2,40,40,1.0
+STAI-6,Phase 1,SVM (RBF),adwama,17,17,1.0
+STAI-6,Phase 1,SVM (RBF),apadmai,37,37,1.0
+STAI-6,Phase 1,SVM (RBF),denindra2,51,51,1.0
+STAI-6,Phase 1,SVM (RBF),harun,33,33,1.0
+STAI-6,Phase 1,SVM (RBF),herdy,41,41,1.0
+STAI-6,Phase 1,SVM (RBF),peteraw,47,47,1.0
+STAI-6,Phase 1,SVM (RBF),rakhar,51,51,1.0
+STAI-6,Phase 1,SVM (Linear),FP_c360cbc2,40,0,0.0
+STAI-6,Phase 1,SVM (Linear),adwama,17,0,0.0
+STAI-6,Phase 1,SVM (Linear),apadmai,37,0,0.0
+STAI-6,Phase 1,SVM (Linear),denindra2,51,0,0.0
+STAI-6,Phase 1,SVM (Linear),harun,33,0,0.0
+STAI-6,Phase 1,SVM (Linear),herdy,41,0,0.0
+STAI-6,Phase 1,SVM (Linear),peteraw,47,0,0.0
+STAI-6,Phase 1,SVM (Linear),rakhar,51,0,0.0
+STAI-6,Phase 1,XGBoost,FP_c360cbc2,40,40,1.0
+STAI-6,Phase 1,XGBoost,adwama,17,17,1.0
+STAI-6,Phase 1,XGBoost,apadmai,37,37,1.0
+STAI-6,Phase 1,XGBoost,denindra2,51,51,1.0
+STAI-6,Phase 1,XGBoost,harun,33,31,0.9393939393939394
+STAI-6,Phase 1,XGBoost,herdy,41,41,1.0
+STAI-6,Phase 1,XGBoost,peteraw,47,47,1.0
+STAI-6,Phase 1,XGBoost,rakhar,51,51,1.0
+STAI-6,Phase 2,KNN,FP_c360cbc2,131,131,1.0
+STAI-6,Phase 2,KNN,adwama,143,143,1.0
+STAI-6,Phase 2,KNN,apadmai,135,135,1.0
+STAI-6,Phase 2,KNN,denindra2,126,126,1.0
+STAI-6,Phase 2,KNN,harun,133,133,1.0
+STAI-6,Phase 2,KNN,herdy,144,144,1.0
+STAI-6,Phase 2,KNN,peteraw,144,144,1.0
+STAI-6,Phase 2,KNN,rakhar,142,142,1.0
+STAI-6,Phase 2,LDA,FP_c360cbc2,131,131,1.0
+STAI-6,Phase 2,LDA,adwama,143,143,1.0
+STAI-6,Phase 2,LDA,apadmai,135,135,1.0
+STAI-6,Phase 2,LDA,denindra2,126,126,1.0
+STAI-6,Phase 2,LDA,harun,133,133,1.0
+STAI-6,Phase 2,LDA,herdy,144,144,1.0
+STAI-6,Phase 2,LDA,peteraw,144,144,1.0
+STAI-6,Phase 2,LDA,rakhar,142,142,1.0
+STAI-6,Phase 2,Random Forest,FP_c360cbc2,131,14,0.10687022900763359
+STAI-6,Phase 2,Random Forest,adwama,143,0,0.0
+STAI-6,Phase 2,Random Forest,apadmai,135,5,0.037037037037037035
+STAI-6,Phase 2,Random Forest,denindra2,126,0,0.0
+STAI-6,Phase 2,Random Forest,harun,133,1,0.007518796992481203
+STAI-6,Phase 2,Random Forest,herdy,144,4,0.027777777777777776
+STAI-6,Phase 2,Random Forest,peteraw,144,0,0.0
+STAI-6,Phase 2,Random Forest,rakhar,142,0,0.0
+STAI-6,Phase 2,SVM (RBF),FP_c360cbc2,131,0,0.0
+STAI-6,Phase 2,SVM (RBF),adwama,143,0,0.0
+STAI-6,Phase 2,SVM (RBF),apadmai,135,0,0.0
+STAI-6,Phase 2,SVM (RBF),denindra2,126,0,0.0
+STAI-6,Phase 2,SVM (RBF),harun,133,0,0.0
+STAI-6,Phase 2,SVM (RBF),herdy,144,0,0.0
+STAI-6,Phase 2,SVM (RBF),peteraw,144,0,0.0
+STAI-6,Phase 2,SVM (RBF),rakhar,142,0,0.0
+STAI-6,Phase 2,SVM (Linear),FP_c360cbc2,131,131,1.0
+STAI-6,Phase 2,SVM (Linear),adwama,143,143,1.0
+STAI-6,Phase 2,SVM (Linear),apadmai,135,135,1.0
+STAI-6,Phase 2,SVM (Linear),denindra2,126,126,1.0
+STAI-6,Phase 2,SVM (Linear),harun,133,133,1.0
+STAI-6,Phase 2,SVM (Linear),herdy,144,144,1.0
+STAI-6,Phase 2,SVM (Linear),peteraw,144,144,1.0
+STAI-6,Phase 2,SVM (Linear),rakhar,142,142,1.0
+STAI-6,Phase 2,XGBoost,FP_c360cbc2,131,9,0.06870229007633588
+STAI-6,Phase 2,XGBoost,adwama,143,17,0.11888111888111888
+STAI-6,Phase 2,XGBoost,apadmai,135,6,0.044444444444444446
+STAI-6,Phase 2,XGBoost,denindra2,126,0,0.0
+STAI-6,Phase 2,XGBoost,harun,133,16,0.12030075187969924
+STAI-6,Phase 2,XGBoost,herdy,144,12,0.08333333333333333
+STAI-6,Phase 2,XGBoost,peteraw,144,9,0.0625
+STAI-6,Phase 2,XGBoost,rakhar,142,1,0.007042253521126761
+STAI-6,Phase 3,KNN,FP_c360cbc2,16,16,1.0
+STAI-6,Phase 3,KNN,adwama,27,27,1.0
+STAI-6,Phase 3,KNN,apadmai,9,9,1.0
+STAI-6,Phase 3,KNN,denindra2,13,13,1.0
+STAI-6,Phase 3,KNN,harun,11,11,1.0
+STAI-6,Phase 3,KNN,herdy,57,57,1.0
+STAI-6,Phase 3,KNN,peteraw,6,6,1.0
+STAI-6,Phase 3,KNN,rakhar,12,12,1.0
+STAI-6,Phase 3,LDA,FP_c360cbc2,16,16,1.0
+STAI-6,Phase 3,LDA,adwama,27,27,1.0
+STAI-6,Phase 3,LDA,apadmai,9,9,1.0
+STAI-6,Phase 3,LDA,denindra2,13,13,1.0
+STAI-6,Phase 3,LDA,harun,11,11,1.0
+STAI-6,Phase 3,LDA,herdy,57,57,1.0
+STAI-6,Phase 3,LDA,peteraw,6,6,1.0
+STAI-6,Phase 3,LDA,rakhar,12,12,1.0
+STAI-6,Phase 3,Random Forest,FP_c360cbc2,16,3,0.1875
+STAI-6,Phase 3,Random Forest,adwama,27,2,0.07407407407407407
+STAI-6,Phase 3,Random Forest,apadmai,9,0,0.0
+STAI-6,Phase 3,Random Forest,denindra2,13,0,0.0
+STAI-6,Phase 3,Random Forest,harun,11,2,0.18181818181818182
+STAI-6,Phase 3,Random Forest,herdy,57,0,0.0
+STAI-6,Phase 3,Random Forest,peteraw,6,0,0.0
+STAI-6,Phase 3,Random Forest,rakhar,12,0,0.0
+STAI-6,Phase 3,SVM (RBF),FP_c360cbc2,16,0,0.0
+STAI-6,Phase 3,SVM (RBF),adwama,27,0,0.0
+STAI-6,Phase 3,SVM (RBF),apadmai,9,0,0.0
+STAI-6,Phase 3,SVM (RBF),denindra2,13,0,0.0
+STAI-6,Phase 3,SVM (RBF),harun,11,0,0.0
+STAI-6,Phase 3,SVM (RBF),herdy,57,0,0.0
+STAI-6,Phase 3,SVM (RBF),peteraw,6,0,0.0
+STAI-6,Phase 3,SVM (RBF),rakhar,12,0,0.0
+STAI-6,Phase 3,SVM (Linear),FP_c360cbc2,16,16,1.0
+STAI-6,Phase 3,SVM (Linear),adwama,27,27,1.0
+STAI-6,Phase 3,SVM (Linear),apadmai,9,9,1.0
+STAI-6,Phase 3,SVM (Linear),denindra2,13,13,1.0
+STAI-6,Phase 3,SVM (Linear),harun,11,11,1.0
+STAI-6,Phase 3,SVM (Linear),herdy,57,57,1.0
+STAI-6,Phase 3,SVM (Linear),peteraw,6,6,1.0
+STAI-6,Phase 3,SVM (Linear),rakhar,12,12,1.0
+STAI-6,Phase 3,XGBoost,FP_c360cbc2,16,0,0.0
+STAI-6,Phase 3,XGBoost,adwama,27,0,0.0
+STAI-6,Phase 3,XGBoost,apadmai,9,0,0.0
+STAI-6,Phase 3,XGBoost,denindra2,13,0,0.0
+STAI-6,Phase 3,XGBoost,harun,11,0,0.0
+STAI-6,Phase 3,XGBoost,herdy,57,7,0.12280701754385964
+STAI-6,Phase 3,XGBoost,peteraw,6,0,0.0
+STAI-6,Phase 3,XGBoost,rakhar,12,0,0.0
+STAI-20,All phases,KNN,FP_c360cbc2,187,147,0.786096256684492
+STAI-20,All phases,KNN,adwama,187,170,0.9090909090909091
+STAI-20,All phases,KNN,denindra2,190,139,0.7315789473684211
+STAI-20,All phases,KNN,harun,177,144,0.8135593220338984
+STAI-20,All phases,KNN,herdy,242,201,0.8305785123966942
+STAI-20,All phases,KNN,peteraw,197,150,0.7614213197969543
+STAI-20,All phases,KNN,rakhar,205,154,0.751219512195122
+STAI-20,All phases,LDA,FP_c360cbc2,187,147,0.786096256684492
+STAI-20,All phases,LDA,adwama,187,170,0.9090909090909091
+STAI-20,All phases,LDA,denindra2,190,139,0.7315789473684211
+STAI-20,All phases,LDA,harun,177,144,0.8135593220338984
+STAI-20,All phases,LDA,herdy,242,201,0.8305785123966942
+STAI-20,All phases,LDA,peteraw,197,150,0.7614213197969543
+STAI-20,All phases,LDA,rakhar,205,154,0.751219512195122
+STAI-20,All phases,Random Forest,FP_c360cbc2,187,57,0.3048128342245989
+STAI-20,All phases,Random Forest,adwama,187,19,0.10160427807486631
+STAI-20,All phases,Random Forest,denindra2,190,37,0.19473684210526315
+STAI-20,All phases,Random Forest,harun,177,20,0.11299435028248588
+STAI-20,All phases,Random Forest,herdy,242,45,0.1859504132231405
+STAI-20,All phases,Random Forest,peteraw,197,46,0.233502538071066
+STAI-20,All phases,Random Forest,rakhar,205,51,0.24878048780487805
+STAI-20,All phases,SVM (RBF),FP_c360cbc2,187,40,0.21390374331550802
+STAI-20,All phases,SVM (RBF),adwama,187,17,0.09090909090909091
+STAI-20,All phases,SVM (RBF),denindra2,190,51,0.26842105263157895
+STAI-20,All phases,SVM (RBF),harun,177,33,0.1864406779661017
+STAI-20,All phases,SVM (RBF),herdy,242,41,0.16942148760330578
+STAI-20,All phases,SVM (RBF),peteraw,197,47,0.23857868020304568
+STAI-20,All phases,SVM (RBF),rakhar,205,51,0.24878048780487805
+STAI-20,All phases,SVM (Linear),FP_c360cbc2,187,147,0.786096256684492
+STAI-20,All phases,SVM (Linear),adwama,187,170,0.9090909090909091
+STAI-20,All phases,SVM (Linear),denindra2,190,139,0.7315789473684211
+STAI-20,All phases,SVM (Linear),harun,177,144,0.8135593220338984
+STAI-20,All phases,SVM (Linear),herdy,242,201,0.8305785123966942
+STAI-20,All phases,SVM (Linear),peteraw,197,150,0.7614213197969543
+STAI-20,All phases,SVM (Linear),rakhar,205,154,0.751219512195122
+STAI-20,All phases,XGBoost,FP_c360cbc2,187,49,0.2620320855614973
+STAI-20,All phases,XGBoost,adwama,187,34,0.18181818181818182
+STAI-20,All phases,XGBoost,denindra2,190,51,0.26842105263157895
+STAI-20,All phases,XGBoost,harun,177,47,0.2655367231638418
+STAI-20,All phases,XGBoost,herdy,242,60,0.24793388429752067
+STAI-20,All phases,XGBoost,peteraw,197,56,0.28426395939086296
+STAI-20,All phases,XGBoost,rakhar,205,52,0.25365853658536586
+STAI-20,Phase 1,KNN,FP_c360cbc2,40,0,0.0
+STAI-20,Phase 1,KNN,adwama,17,0,0.0
+STAI-20,Phase 1,KNN,denindra2,51,0,0.0
+STAI-20,Phase 1,KNN,harun,33,0,0.0
+STAI-20,Phase 1,KNN,herdy,41,0,0.0
+STAI-20,Phase 1,KNN,peteraw,47,0,0.0
+STAI-20,Phase 1,KNN,rakhar,51,0,0.0
+STAI-20,Phase 1,LDA,FP_c360cbc2,40,0,0.0
+STAI-20,Phase 1,LDA,adwama,17,0,0.0
+STAI-20,Phase 1,LDA,denindra2,51,0,0.0
+STAI-20,Phase 1,LDA,harun,33,0,0.0
+STAI-20,Phase 1,LDA,herdy,41,0,0.0
+STAI-20,Phase 1,LDA,peteraw,47,0,0.0
+STAI-20,Phase 1,LDA,rakhar,51,0,0.0
+STAI-20,Phase 1,Random Forest,FP_c360cbc2,40,40,1.0
+STAI-20,Phase 1,Random Forest,adwama,17,17,1.0
+STAI-20,Phase 1,Random Forest,denindra2,51,37,0.7254901960784313
+STAI-20,Phase 1,Random Forest,harun,33,17,0.5151515151515151
+STAI-20,Phase 1,Random Forest,herdy,41,41,1.0
+STAI-20,Phase 1,Random Forest,peteraw,47,46,0.9787234042553191
+STAI-20,Phase 1,Random Forest,rakhar,51,51,1.0
+STAI-20,Phase 1,SVM (RBF),FP_c360cbc2,40,40,1.0
+STAI-20,Phase 1,SVM (RBF),adwama,17,17,1.0
+STAI-20,Phase 1,SVM (RBF),denindra2,51,51,1.0
+STAI-20,Phase 1,SVM (RBF),harun,33,33,1.0
+STAI-20,Phase 1,SVM (RBF),herdy,41,41,1.0
+STAI-20,Phase 1,SVM (RBF),peteraw,47,47,1.0
+STAI-20,Phase 1,SVM (RBF),rakhar,51,51,1.0
+STAI-20,Phase 1,SVM (Linear),FP_c360cbc2,40,0,0.0
+STAI-20,Phase 1,SVM (Linear),adwama,17,0,0.0
+STAI-20,Phase 1,SVM (Linear),denindra2,51,0,0.0
+STAI-20,Phase 1,SVM (Linear),harun,33,0,0.0
+STAI-20,Phase 1,SVM (Linear),herdy,41,0,0.0
+STAI-20,Phase 1,SVM (Linear),peteraw,47,0,0.0
+STAI-20,Phase 1,SVM (Linear),rakhar,51,0,0.0
+STAI-20,Phase 1,XGBoost,FP_c360cbc2,40,40,1.0
+STAI-20,Phase 1,XGBoost,adwama,17,17,1.0
+STAI-20,Phase 1,XGBoost,denindra2,51,51,1.0
+STAI-20,Phase 1,XGBoost,harun,33,31,0.9393939393939394
+STAI-20,Phase 1,XGBoost,herdy,41,41,1.0
+STAI-20,Phase 1,XGBoost,peteraw,47,47,1.0
+STAI-20,Phase 1,XGBoost,rakhar,51,51,1.0
+STAI-20,Phase 2,KNN,FP_c360cbc2,131,131,1.0
+STAI-20,Phase 2,KNN,adwama,143,143,1.0
+STAI-20,Phase 2,KNN,denindra2,126,126,1.0
+STAI-20,Phase 2,KNN,harun,133,133,1.0
+STAI-20,Phase 2,KNN,herdy,144,144,1.0
+STAI-20,Phase 2,KNN,peteraw,144,144,1.0
+STAI-20,Phase 2,KNN,rakhar,142,142,1.0
+STAI-20,Phase 2,LDA,FP_c360cbc2,131,131,1.0
+STAI-20,Phase 2,LDA,adwama,143,143,1.0
+STAI-20,Phase 2,LDA,denindra2,126,126,1.0
+STAI-20,Phase 2,LDA,harun,133,133,1.0
+STAI-20,Phase 2,LDA,herdy,144,144,1.0
+STAI-20,Phase 2,LDA,peteraw,144,144,1.0
+STAI-20,Phase 2,LDA,rakhar,142,142,1.0
+STAI-20,Phase 2,Random Forest,FP_c360cbc2,131,14,0.10687022900763359
+STAI-20,Phase 2,Random Forest,adwama,143,0,0.0
+STAI-20,Phase 2,Random Forest,denindra2,126,0,0.0
+STAI-20,Phase 2,Random Forest,harun,133,1,0.007518796992481203
+STAI-20,Phase 2,Random Forest,herdy,144,4,0.027777777777777776
+STAI-20,Phase 2,Random Forest,peteraw,144,0,0.0
+STAI-20,Phase 2,Random Forest,rakhar,142,0,0.0
+STAI-20,Phase 2,SVM (RBF),FP_c360cbc2,131,0,0.0
+STAI-20,Phase 2,SVM (RBF),adwama,143,0,0.0
+STAI-20,Phase 2,SVM (RBF),denindra2,126,0,0.0
+STAI-20,Phase 2,SVM (RBF),harun,133,0,0.0
+STAI-20,Phase 2,SVM (RBF),herdy,144,0,0.0
+STAI-20,Phase 2,SVM (RBF),peteraw,144,0,0.0
+STAI-20,Phase 2,SVM (RBF),rakhar,142,0,0.0
+STAI-20,Phase 2,SVM (Linear),FP_c360cbc2,131,131,1.0
+STAI-20,Phase 2,SVM (Linear),adwama,143,143,1.0
+STAI-20,Phase 2,SVM (Linear),denindra2,126,126,1.0
+STAI-20,Phase 2,SVM (Linear),harun,133,133,1.0
+STAI-20,Phase 2,SVM (Linear),herdy,144,144,1.0
+STAI-20,Phase 2,SVM (Linear),peteraw,144,144,1.0
+STAI-20,Phase 2,SVM (Linear),rakhar,142,142,1.0
+STAI-20,Phase 2,XGBoost,FP_c360cbc2,131,9,0.06870229007633588
+STAI-20,Phase 2,XGBoost,adwama,143,17,0.11888111888111888
+STAI-20,Phase 2,XGBoost,denindra2,126,0,0.0
+STAI-20,Phase 2,XGBoost,harun,133,16,0.12030075187969924
+STAI-20,Phase 2,XGBoost,herdy,144,12,0.08333333333333333
+STAI-20,Phase 2,XGBoost,peteraw,144,9,0.0625
+STAI-20,Phase 2,XGBoost,rakhar,142,1,0.007042253521126761
+STAI-20,Phase 3,KNN,FP_c360cbc2,16,16,1.0
+STAI-20,Phase 3,KNN,adwama,27,27,1.0
+STAI-20,Phase 3,KNN,denindra2,13,13,1.0
+STAI-20,Phase 3,KNN,harun,11,11,1.0
+STAI-20,Phase 3,KNN,herdy,57,57,1.0
+STAI-20,Phase 3,KNN,peteraw,6,6,1.0
+STAI-20,Phase 3,KNN,rakhar,12,12,1.0
+STAI-20,Phase 3,LDA,FP_c360cbc2,16,16,1.0
+STAI-20,Phase 3,LDA,adwama,27,27,1.0
+STAI-20,Phase 3,LDA,denindra2,13,13,1.0
+STAI-20,Phase 3,LDA,harun,11,11,1.0
+STAI-20,Phase 3,LDA,herdy,57,57,1.0
+STAI-20,Phase 3,LDA,peteraw,6,6,1.0
+STAI-20,Phase 3,LDA,rakhar,12,12,1.0
+STAI-20,Phase 3,Random Forest,FP_c360cbc2,16,3,0.1875
+STAI-20,Phase 3,Random Forest,adwama,27,2,0.07407407407407407
+STAI-20,Phase 3,Random Forest,denindra2,13,0,0.0
+STAI-20,Phase 3,Random Forest,harun,11,2,0.18181818181818182
+STAI-20,Phase 3,Random Forest,herdy,57,0,0.0
+STAI-20,Phase 3,Random Forest,peteraw,6,0,0.0
+STAI-20,Phase 3,Random Forest,rakhar,12,0,0.0
+STAI-20,Phase 3,SVM (RBF),FP_c360cbc2,16,0,0.0
+STAI-20,Phase 3,SVM (RBF),adwama,27,0,0.0
+STAI-20,Phase 3,SVM (RBF),denindra2,13,0,0.0
+STAI-20,Phase 3,SVM (RBF),harun,11,0,0.0
+STAI-20,Phase 3,SVM (RBF),herdy,57,0,0.0
+STAI-20,Phase 3,SVM (RBF),peteraw,6,0,0.0
+STAI-20,Phase 3,SVM (RBF),rakhar,12,0,0.0
+STAI-20,Phase 3,SVM (Linear),FP_c360cbc2,16,16,1.0
+STAI-20,Phase 3,SVM (Linear),adwama,27,27,1.0
+STAI-20,Phase 3,SVM (Linear),denindra2,13,13,1.0
+STAI-20,Phase 3,SVM (Linear),harun,11,11,1.0
+STAI-20,Phase 3,SVM (Linear),herdy,57,57,1.0
+STAI-20,Phase 3,SVM (Linear),peteraw,6,6,1.0
+STAI-20,Phase 3,SVM (Linear),rakhar,12,12,1.0
+STAI-20,Phase 3,XGBoost,FP_c360cbc2,16,0,0.0
+STAI-20,Phase 3,XGBoost,adwama,27,0,0.0
+STAI-20,Phase 3,XGBoost,denindra2,13,0,0.0
+STAI-20,Phase 3,XGBoost,harun,11,0,0.0
+STAI-20,Phase 3,XGBoost,herdy,57,7,0.12280701754385964
+STAI-20,Phase 3,XGBoost,peteraw,6,0,0.0
+STAI-20,Phase 3,XGBoost,rakhar,12,0,0.0
