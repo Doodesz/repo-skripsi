@@ -4,7 +4,7 @@
       "accuracy": 0.7766
     },
     "Random Forest": {
-      "accuracy": 0.9963
+      "accuracy": 0.8718
     },
     "SVM Linear": {
       "accuracy": 0.7851
@@ -33,14 +33,14 @@
     },
     {
       "Model": "Random Forest (max_depth=25)",
-      "Pooled Accuracy": 0.694993894993895,
-      "Pooled Balanced Acc": 0.6991596638655462,
-      "Pooled Macro F1": 0.6939946939946939,
-      "Class 0 F1 (No Anxiety)": 0.6765086765086764,
-      "Class 1 F1 (Anxiety Inc)": 0.7114807114807116,
-      "Macro-Subject Accuracy": 0.6957633518508224,
-      "Macro-Subject Balanced Acc": 0.7321497454555934,
-      "Macro-Subject Macro F1": 0.6844033831730963
+      "Pooled Accuracy": 0.6798534798534799,
+      "Pooled Balanced Acc": 0.6812197606315253,
+      "Pooled Macro F1": 0.6779599973102072,
+      "Class 0 F1 (No Anxiety)": 0.6532663316582914,
+      "Class 1 F1 (Anxiety Inc)": 0.702653662962123,
+      "Macro-Subject Accuracy": 0.6809174942807892,
+      "Macro-Subject Balanced Acc": 0.7331531726555868,
+      "Macro-Subject Macro F1": 0.6676129478280933
     },
     {
       "Model": "XGBoost",

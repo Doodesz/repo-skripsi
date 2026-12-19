@@ -1,0 +1,112 @@
+{
+  "validation_scheme_a": {
+    "LDA": {
+      "accuracy": 0.6747
+    },
+    "Random Forest": {
+      "accuracy": 0.8253
+    },
+    "SVM Linear": {
+      "accuracy": 0.6506
+    },
+    "SVM": {
+      "accuracy": 0.7831
+    },
+    "XGBoost": {
+      "accuracy": 0.9277
+    },
+    "KNN": {
+      "accuracy": 0.8735
+    }
+  },
+  "validation_scheme_b": [
+    {
+      "Model": "Random Forest (max_depth=4)",
+      "Pooled Accuracy": 0.6029055690072639,
+      "Pooled Balanced Acc": 0.5900766812726234,
+      "Pooled Macro F1": 0.5900992495763737,
+      "Class 0 F1 (No Anxiety)": 0.5176470588235293,
+      "Class 1 F1 (Anxiety Inc)": 0.6625514403292182,
+      "Macro-Subject Accuracy": 0.6035412223462537,
+      "Macro-Subject Balanced Acc": 0.6023032545338369,
+      "Macro-Subject Macro F1": 0.5720151542196513
+    },
+    {
+      "Model": "Random Forest (max_depth=25)",
+      "Pooled Accuracy": 0.6029055690072639,
+      "Pooled Balanced Acc": 0.5900766812726234,
+      "Pooled Macro F1": 0.5900992495763737,
+      "Class 0 F1 (No Anxiety)": 0.5176470588235293,
+      "Class 1 F1 (Anxiety Inc)": 0.6625514403292182,
+      "Macro-Subject Accuracy": 0.6035412223462537,
+      "Macro-Subject Balanced Acc": 0.6023032545338369,
+      "Macro-Subject Macro F1": 0.5720151542196513
+    },
+    {
+      "Model": "XGBoost",
+      "Pooled Accuracy": 0.5883777239709443,
+      "Pooled Balanced Acc": 0.5756275004762812,
+      "Pooled Macro F1": 0.5754754058711492,
+      "Class 0 F1 (No Anxiety)": 0.5014662756598242,
+      "Class 1 F1 (Anxiety Inc)": 0.6494845360824743,
+      "Macro-Subject Accuracy": 0.5877046102964674,
+      "Macro-Subject Balanced Acc": 0.5882638709985564,
+      "Macro-Subject Macro F1": 0.5475060780666922
+    },
+    {
+      "Model": "SVM (RBF)",
+      "Pooled Accuracy": 0.6331719128329297,
+      "Pooled Balanced Acc": 0.6267324728519719,
+      "Pooled Macro F1": 0.6269112602802214,
+      "Class 0 F1 (No Anxiety)": 0.5785813630041725,
+      "Class 1 F1 (Anxiety Inc)": 0.6752411575562701,
+      "Macro-Subject Accuracy": 0.6326301873736497,
+      "Macro-Subject Balanced Acc": 0.6511870348027323,
+      "Macro-Subject Macro F1": 0.6105456165458318
+    },
+    {
+      "Model": "KNN (k=5)",
+      "Pooled Accuracy": 0.5786924939467313,
+      "Pooled Balanced Acc": 0.5645777767193751,
+      "Pooled Macro F1": 0.5639256521818281,
+      "Class 0 F1 (No Anxiety)": 0.4836795252225519,
+      "Class 1 F1 (Anxiety Inc)": 0.6441717791411044,
+      "Macro-Subject Accuracy": 0.5779689233247659,
+      "Macro-Subject Balanced Acc": 0.5793104522065153,
+      "Macro-Subject Macro F1": 0.5461526406336563
+    },
+    {
+      "Model": "SVM Linear (C=1.0)",
+      "Pooled Accuracy": 0.5605326876513317,
+      "Pooled Balanced Acc": 0.5529684225566774,
+      "Pooled Macro F1": 0.5530323019198691,
+      "Class 0 F1 (No Anxiety)": 0.49513212795549383,
+      "Class 1 F1 (Anxiety Inc)": 0.6109324758842443,
+      "Macro-Subject Accuracy": 0.5609185174676734,
+      "Macro-Subject Balanced Acc": 0.5755900913175931,
+      "Macro-Subject Macro F1": 0.537522855002909
+    },
+    {
+      "Model": "SVM Linear (C=0.9)",
+      "Pooled Accuracy": 0.559322033898305,
+      "Pooled Balanced Acc": 0.5518908363497809,
+      "Pooled Macro F1": 0.5519432522651406,
+      "Class 0 F1 (No Anxiety)": 0.49444444444444446,
+      "Class 1 F1 (Anxiety Inc)": 0.6094420600858369,
+      "Macro-Subject Accuracy": 0.5597063962555521,
+      "Macro-Subject Balanced Acc": 0.5748605267644991,
+      "Macro-Subject Macro F1": 0.5362598291418406
+    },
+    {
+      "Model": "LDA",
+      "Pooled Accuracy": 0.6150121065375302,
+      "Pooled Balanced Acc": 0.6066214993332063,
+      "Pooled Macro F1": 0.6069915254237288,
+      "Class 0 F1 (No Anxiety)": 0.5508474576271187,
+      "Class 1 F1 (Anxiety Inc)": 0.663135593220339,
+      "Macro-Subject Accuracy": 0.6149436078284141,
+      "Macro-Subject Balanced Acc": 0.6307580816565177,
+      "Macro-Subject Macro F1": 0.5858953288757303
+    }
+  ]
+}

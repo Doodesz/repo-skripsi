@@ -1,112 +1,112 @@
 {
   "validation_scheme_a": {
     "LDA": {
-      "accuracy": 0.7952
+      "accuracy": 0.7831
     },
     "Random Forest": {
-      "accuracy": 0.9518
+      "accuracy": 0.8675
     },
     "SVM Linear": {
-      "accuracy": 0.7771
+      "accuracy": 0.8193
     },
     "SVM": {
-      "accuracy": 0.7892
+      "accuracy": 0.8072
     },
     "XGBoost": {
-      "accuracy": 0.9639
+      "accuracy": 0.9819
     },
     "KNN": {
-      "accuracy": 0.9277
+      "accuracy": 0.9337
     }
   },
   "validation_scheme_b": [
     {
       "Model": "Random Forest (max_depth=4)",
-      "Pooled Accuracy": 0.7106537530266344,
-      "Pooled Balanced Acc": 0.7172556677462374,
-      "Pooled Macro F1": 0.7102966533858697,
-      "Class 0 F1 (No Anxiety)": 0.7001254705144292,
-      "Class 1 F1 (Anxiety Inc)": 0.72046783625731,
-      "Macro-Subject Accuracy": 0.7103421488095437,
-      "Macro-Subject Balanced Acc": 0.7652094530355832,
-      "Macro-Subject Macro F1": 0.7047511621689229
+      "Pooled Accuracy": 0.6997578692493946,
+      "Pooled Balanced Acc": 0.7054319870451514,
+      "Pooled Macro F1": 0.6992482969227154,
+      "Class 0 F1 (No Anxiety)": 0.6868686868686869,
+      "Class 1 F1 (Anxiety Inc)": 0.711627906976744,
+      "Macro-Subject Accuracy": 0.6993600122216476,
+      "Macro-Subject Balanced Acc": 0.7538803090668151,
+      "Macro-Subject Macro F1": 0.6927654159185249
     },
     {
       "Model": "Random Forest (max_depth=25)",
-      "Pooled Accuracy": 0.6852300242130751,
-      "Pooled Balanced Acc": 0.6879465136216423,
-      "Pooled Macro F1": 0.6839775623480662,
-      "Class 0 F1 (No Anxiety)": 0.6640826873385013,
-      "Class 1 F1 (Anxiety Inc)": 0.7038724373576309,
-      "Macro-Subject Accuracy": 0.6848514280109778,
-      "Macro-Subject Balanced Acc": 0.7302631224029532,
-      "Macro-Subject Macro F1": 0.6739085355912716
+      "Pooled Accuracy": 0.6997578692493946,
+      "Pooled Balanced Acc": 0.7054319870451514,
+      "Pooled Macro F1": 0.6992482969227154,
+      "Class 0 F1 (No Anxiety)": 0.6868686868686869,
+      "Class 1 F1 (Anxiety Inc)": 0.711627906976744,
+      "Macro-Subject Accuracy": 0.6993600122216476,
+      "Macro-Subject Balanced Acc": 0.7538803090668151,
+      "Macro-Subject Macro F1": 0.6927654159185249
     },
     {
       "Model": "XGBoost",
-      "Pooled Accuracy": 0.652542372881356,
-      "Pooled Balanced Acc": 0.645795627738617,
-      "Pooled Macro F1": 0.646152353516281,
-      "Class 0 F1 (No Anxiety)": 0.5986013986013986,
-      "Class 1 F1 (Anxiety Inc)": 0.6937033084311633,
-      "Macro-Subject Accuracy": 0.6527319911811802,
-      "Macro-Subject Balanced Acc": 0.6830994134555439,
-      "Macro-Subject Macro F1": 0.6225425215149417
+      "Pooled Accuracy": 0.6585956416464891,
+      "Pooled Balanced Acc": 0.656041626976567,
+      "Pooled Macro F1": 0.6550279908770476,
+      "Class 0 F1 (No Anxiety)": 0.6199460916442049,
+      "Class 1 F1 (Anxiety Inc)": 0.6901098901098901,
+      "Macro-Subject Accuracy": 0.6587293562665956,
+      "Macro-Subject Balanced Acc": 0.6944748749257598,
+      "Macro-Subject Macro F1": 0.63814420259637
     },
     {
       "Model": "SVM (RBF)",
-      "Pooled Accuracy": 0.6598062953995157,
-      "Pooled Balanced Acc": 0.663799056963231,
-      "Pooled Macro F1": 0.6589660517635304,
-      "Class 0 F1 (No Anxiety)": 0.6420382165605095,
-      "Class 1 F1 (Anxiety Inc)": 0.6758938869665513,
-      "Macro-Subject Accuracy": 0.6588917874700727,
-      "Macro-Subject Balanced Acc": 0.723643834967278,
-      "Macro-Subject Macro F1": 0.6424412995134368
+      "Pooled Accuracy": 0.6900726392251816,
+      "Pooled Balanced Acc": 0.6952931510763956,
+      "Pooled Macro F1": 0.6894828041939558,
+      "Class 0 F1 (No Anxiety)": 0.6759493670886076,
+      "Class 1 F1 (Anxiety Inc)": 0.703016241299304,
+      "Macro-Subject Accuracy": 0.6895481803740658,
+      "Macro-Subject Balanced Acc": 0.7498663347524971,
+      "Macro-Subject Macro F1": 0.6762345829305986
     },
     {
       "Model": "KNN (k=5)",
-      "Pooled Accuracy": 0.6598062953995157,
-      "Pooled Balanced Acc": 0.6522611449799962,
-      "Pooled Macro F1": 0.6528409915239155,
-      "Class 0 F1 (No Anxiety)": 0.6036671368124119,
-      "Class 1 F1 (Anxiety Inc)": 0.702014846235419,
-      "Macro-Subject Accuracy": 0.6593007381868685,
-      "Macro-Subject Balanced Acc": 0.6536308370134848,
-      "Macro-Subject Macro F1": 0.6208405446685935
+      "Pooled Accuracy": 0.6755447941888619,
+      "Pooled Balanced Acc": 0.6711278338731187,
+      "Pooled Macro F1": 0.6709124209124211,
+      "Class 0 F1 (No Anxiety)": 0.631868131868132,
+      "Class 1 F1 (Anxiety Inc)": 0.7099567099567101,
+      "Macro-Subject Accuracy": 0.6752862112080912,
+      "Macro-Subject Balanced Acc": 0.675934804686186,
+      "Macro-Subject Macro F1": 0.6384171467557612
     },
     {
       "Model": "SVM Linear (C=1.0)",
-      "Pooled Accuracy": 0.6888619854721549,
-      "Pooled Balanced Acc": 0.6984663745475328,
-      "Pooled Macro F1": 0.6888396384194704,
-      "Class 0 F1 (No Anxiety)": 0.6862026862026862,
-      "Class 1 F1 (Anxiety Inc)": 0.6914765906362544,
-      "Macro-Subject Accuracy": 0.6869738422353451,
-      "Macro-Subject Balanced Acc": 0.7520371723268723,
-      "Macro-Subject Macro F1": 0.6708315336600962
+      "Pooled Accuracy": 0.7276029055690073,
+      "Pooled Balanced Acc": 0.7359854257953896,
+      "Pooled Macro F1": 0.7274587008644773,
+      "Class 0 F1 (No Anxiety)": 0.721189591078067,
+      "Class 1 F1 (Anxiety Inc)": 0.7337278106508877,
+      "Macro-Subject Accuracy": 0.7267831870827568,
+      "Macro-Subject Balanced Acc": 0.786315965007516,
+      "Macro-Subject Macro F1": 0.7160177232719583
     },
     {
       "Model": "SVM Linear (C=0.9)",
-      "Pooled Accuracy": 0.6888619854721549,
-      "Pooled Balanced Acc": 0.6984663745475328,
-      "Pooled Macro F1": 0.6888396384194704,
-      "Class 0 F1 (No Anxiety)": 0.6862026862026862,
-      "Class 1 F1 (Anxiety Inc)": 0.6914765906362544,
-      "Macro-Subject Accuracy": 0.6869738422353451,
-      "Macro-Subject Balanced Acc": 0.7520371723268723,
-      "Macro-Subject Macro F1": 0.6708315336600962
+      "Pooled Accuracy": 0.7263922518159807,
+      "Pooled Balanced Acc": 0.7346042103257764,
+      "Pooled Macro F1": 0.7262317488810283,
+      "Class 0 F1 (No Anxiety)": 0.7196029776674938,
+      "Class 1 F1 (Anxiety Inc)": 0.7328605200945627,
+      "Macro-Subject Accuracy": 0.7255927108922806,
+      "Macro-Subject Balanced Acc": 0.7853635840551351,
+      "Macro-Subject Macro F1": 0.714877295445619
     },
     {
       "Model": "LDA",
-      "Pooled Accuracy": 0.7082324455205811,
-      "Pooled Balanced Acc": 0.7217803391122118,
-      "Pooled Macro F1": 0.7081088055930684,
-      "Class 0 F1 (No Anxiety)": 0.7141162514827994,
-      "Class 1 F1 (Anxiety Inc)": 0.7021013597033373,
-      "Macro-Subject Accuracy": 0.7065163233667041,
-      "Macro-Subject Balanced Acc": 0.7660077783711714,
-      "Macro-Subject Macro F1": 0.6932001540426364
+      "Pooled Accuracy": 0.7046004842615012,
+      "Pooled Balanced Acc": 0.7142967708134883,
+      "Pooled Macro F1": 0.7045727721001682,
+      "Class 0 F1 (No Anxiety)": 0.7017114914425427,
+      "Class 1 F1 (Anxiety Inc)": 0.7074340527577938,
+      "Macro-Subject Accuracy": 0.7032970895251598,
+      "Macro-Subject Balanced Acc": 0.7585934235922771,
+      "Macro-Subject Macro F1": 0.6909792553735803
     }
   ]
 }

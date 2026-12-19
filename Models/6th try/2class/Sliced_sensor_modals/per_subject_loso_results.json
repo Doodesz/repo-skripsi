@@ -124,51 +124,51 @@
   "Random Forest (max_depth=25)": {
     "S2": {
       "windows": 257,
-      "accuracy": 0.9416,
-      "balanced_accuracy": 0.9548,
-      "f1_macro": 0.9383,
-      "f1_class0": 0.9527,
-      "f1_class1": 0.9239
+      "accuracy": 0.9883,
+      "balanced_accuracy": 0.991,
+      "f1_macro": 0.9873,
+      "f1_class0": 0.9909,
+      "f1_class1": 0.9838
     },
     "S3": {
       "windows": 260,
-      "accuracy": 0.6731,
-      "balanced_accuracy": 0.7995,
-      "f1_macro": 0.6398,
-      "f1_class0": 0.5304,
-      "f1_class1": 0.7493
+      "accuracy": 0.6654,
+      "balanced_accuracy": 0.7948,
+      "f1_macro": 0.6332,
+      "f1_class0": 0.5246,
+      "f1_class1": 0.7418
     },
     "S4": {
       "windows": 272,
-      "accuracy": 0.7904,
-      "balanced_accuracy": 0.8687,
-      "f1_macro": 0.7537,
-      "f1_class0": 0.6587,
-      "f1_class1": 0.8488
+      "accuracy": 0.7316,
+      "balanced_accuracy": 0.8318,
+      "f1_macro": 0.6994,
+      "f1_class0": 0.6011,
+      "f1_class1": 0.7978
     },
     "S5": {
       "windows": 270,
-      "accuracy": 0.6519,
-      "balanced_accuracy": 0.6535,
-      "f1_macro": 0.6486,
-      "f1_class0": 0.6148,
-      "f1_class1": 0.6824
+      "accuracy": 0.6667,
+      "balanced_accuracy": 0.6687,
+      "f1_macro": 0.6635,
+      "f1_class0": 0.6311,
+      "f1_class1": 0.6959
     },
     "S6": {
       "windows": 269,
-      "accuracy": 0.6283,
-      "balanced_accuracy": 0.6246,
-      "f1_macro": 0.6219,
-      "f1_class0": 0.5726,
-      "f1_class1": 0.6711
+      "accuracy": 0.632,
+      "balanced_accuracy": 0.6291,
+      "f1_macro": 0.626,
+      "f1_class0": 0.5787,
+      "f1_class1": 0.6733
     },
     "S7": {
       "windows": 275,
-      "accuracy": 0.5491,
-      "balanced_accuracy": 0.6504,
-      "f1_macro": 0.5273,
-      "f1_class0": 0.4259,
-      "f1_class1": 0.6287
+      "accuracy": 0.5673,
+      "balanced_accuracy": 0.6951,
+      "f1_macro": 0.5499,
+      "f1_class0": 0.4615,
+      "f1_class1": 0.6383
     },
     "S8": {
       "windows": 263,
@@ -188,43 +188,43 @@
     },
     "S10": {
       "windows": 289,
-      "accuracy": 0.8062,
-      "balanced_accuracy": 0.8436,
-      "f1_macro": 0.8058,
-      "f1_class0": 0.7971,
-      "f1_class1": 0.8146
+      "accuracy": 0.827,
+      "balanced_accuracy": 0.8603,
+      "f1_macro": 0.8262,
+      "f1_class0": 0.8148,
+      "f1_class1": 0.8377
     },
     "S11": {
       "windows": 285,
-      "accuracy": 0.4105,
-      "balanced_accuracy": 0.5281,
-      "f1_macro": 0.3333,
-      "f1_class0": 0.1064,
-      "f1_class1": 0.5602
+      "accuracy": 0.4912,
+      "balanced_accuracy": 0.5927,
+      "f1_macro": 0.4544,
+      "f1_class0": 0.3128,
+      "f1_class1": 0.5961
     },
     "S13": {
       "windows": 280,
-      "accuracy": 0.6071,
-      "balanced_accuracy": 0.5965,
+      "accuracy": 0.6107,
+      "balanced_accuracy": 0.5958,
       "f1_macro": 0.5962,
-      "f1_class0": 0.5299,
-      "f1_class1": 0.6626
+      "f1_class0": 0.5198,
+      "f1_class1": 0.6727
     },
     "S14": {
       "windows": 282,
-      "accuracy": 0.6631,
-      "balanced_accuracy": 0.7132,
-      "f1_macro": 0.6629,
-      "f1_class0": 0.6545,
-      "f1_class1": 0.6713
+      "accuracy": 0.4113,
+      "balanced_accuracy": 0.5228,
+      "f1_macro": 0.3446,
+      "f1_class0": 0.1354,
+      "f1_class1": 0.5538
     },
     "S15": {
       "windows": 282,
-      "accuracy": 0.7518,
-      "balanced_accuracy": 0.7989,
-      "f1_macro": 0.7517,
-      "f1_class0": 0.7482,
-      "f1_class1": 0.7552
+      "accuracy": 0.734,
+      "balanced_accuracy": 0.7845,
+      "f1_macro": 0.7338,
+      "f1_class0": 0.7253,
+      "f1_class1": 0.7423
     },
     "S16": {
       "windows": 274,
@@ -236,11 +236,11 @@
     },
     "S17": {
       "windows": 275,
-      "accuracy": 0.5309,
-      "balanced_accuracy": 0.5065,
-      "f1_macro": 0.5058,
-      "f1_class0": 0.3944,
-      "f1_class1": 0.6172
+      "accuracy": 0.5418,
+      "balanced_accuracy": 0.5151,
+      "f1_macro": 0.5147,
+      "f1_class0": 0.4,
+      "f1_class1": 0.6294
     }
   },
   "XGBoost": {
